@@ -1,0 +1,103 @@
+{
+  "slug": "activities",
+  "capturedAt": "2026-10-27T13:26:33.044Z",
+  "views": [
+    {
+      "view": "index",
+      "label": "หน้าหลัก",
+      "items": [
+        {
+          "id": "index-01",
+          "kind": "select",
+          "label": "รายการกิจกรรม",
+          "images": [
+            "activities/ui/index-01"
+          ],
+          "text": "ทุกประเภท | ฟุตบอล | หวย | มวย",
+          "options": [
+            "ทุกประเภท",
+            "ฟุตบอล",
+            "หวย",
+            "มวย"
+          ]
+        },
+        {
+          "id": "index-02",
+          "kind": "select",
+          "label": "รายการกิจกรรม",
+          "images": [
+            "activities/ui/index-02"
+          ],
+          "text": "ทุกสถานะ | ร่าง | เปิดรับทาย | รอกดจ่ายรางวัล | จ่ายแล้ว | ดึงคืนแล้ว | โมฆะ",
+          "options": [
+            "ทุกสถานะ",
+            "ร่าง",
+            "เปิดรับทาย",
+            "รอกดจ่ายรางวัล",
+            "จ่ายแล้ว",
+            "ดึงคืนแล้ว",
+            "โมฆะ"
+          ]
+        },
+        {
+          "id": "index-03",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "activities/ui/index-03"
+          ],
+          "text": "10 | 20 | 50 | 100",
+          "options": [
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "index-04",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-05",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-06",
+          "kind": "action",
+          "label": "สร้างกิจกรรม",
+          "images": [
+            "activities/ui/index-06-dialog",
+            "activities/ui/index-06-zoom",
+            "activities/ui/index-06-sel1",
+            "activities/ui/index-06-sel2",
+            "activities/ui/index-06-sel3",
+            "activities/ui/index-06-sel4"
+          ],
+          "text": "- dialog \"สร้างกิจกรรมทายผล\":\n  - banner:\n    - heading \"สร้างกิจกรรมทายผล\" [level=2]\n    - paragraph: ตั้งคู่แข่ง เวลาปิดรับ ช่วงนับเทิร์น และรางวัล — กิจกรรมจะถูกสร้างเป็นร่างจนกว่าจะกดเผยแพร่\n  - heading \"ข้อมูลกิจกรรม\" [level=4]\n  - group:\n    - text: ประเภท\n    - button \"คำอธิบาย\"\n    - combobox \"ประเภท คำอธิบาย\": ฟุตบอล\n  - group:\n    - text: ชื่อกิจกรรม\n    - textbox \"ชื่อกิจกรรม\":\n      - /placeholder: ทายผลคู่ ไทย พบ เวียดนาม\n  - group:\n    - text: คำโปรย\n    - textbox \"คำโปรย\":\n      - /placeholder: ทายถูกรับเครดิตทันที (ไม่บังคับ)\n  - group:\n    - text: รูปปก (URL)\n    - button \"คำอธิบาย\"\n    - textbox \"รูปปก (URL) คำอธิบาย\":\n      - /placeholder: https://...\n  - heading \"คู่แข่งขัน\" [level=4]\n  - group:\n    - text: ชื่อฝั่ง A\n    - textbox \"ชื่อฝั่ง A\":\n      - /placeholder: ทีมเหย้า\n  - group:\n    - text: ชื่อฝั่ง B\n    - textbox \"ชื่อฝั่ง B\":\n      - /placeholder: ทีมเยือน\n  - group:\n    - text: รูปฝั่ง A (URL)\n    - textbox \"รูปฝั่ง A (URL)\":\n      - /placeholder: https://...\n  - group:\n    - text: รูปฝั่ง B (URL)\n    - textbox \"รูปฝั่ง B (URL)\":\n      - /placeholder: https://...\n  - paragraph:\n    - text: ให้ทายฝั่งที่ทำแต้มแรกด้วย\n    - button \"คำอธิบาย\"\n  - paragraph: สมาชิกทายเฉพาะสกอร์\n  - switch \"ให้ทายฝั่งที่ทำแต้มแรกด้วย\"\n  - group:\n    - text: เงื่อนไขกิจกรรม\n    - textbox \"เงื่อนไขกิจกรรม\":\n      - /placeholder: ข้อความเงื่อนไขที่ผู้เล่นเห็นในหน้ากิจกรรม\n  - heading \"เวลาและเงื่อนไขการเข้าร่วม\" [level=4]\n  - group:\n    - text: เวลาแข่ง\n    - group:\n      - textbox \"เวลาแข่ง\":\n        - /placeholder: เลือกวันและเวลา\n      - group:\n        - button \"เปิดปฏิทิน\"\n  - group:\n    - text: ปิดรับทายผล\n    - button \"คำอธิบาย\"\n    - group:\n      - textbox \"ปิดรับทายผล คำอธิบาย\":\n        - /placeholder: เลือกวันและเวลา\n      - group:\n        - button \"เปิดปฏิทิน\"\n  - group:\n    - text: ช่วงนับเทิร์น\n    - button \"คำอธิบาย\"\n    - group:\n      - textbox \"เลือกช่วงวันและเวลา\"\n      - group:\n        - button \"เลือกวันที่\": เปิดปฏิทิน\n  - group:\n    - text: เทิร์นขั้นต่ำ\n    - button \"คำอธิบาย\"\n    - textbox \"เทิร์นขั้นต่ำ คำอธิบาย\": \"0\"\n  - heading \"รางวัล\" [level=4]\n  - combobox: ทายสกอร์ตรง\n  - button \"ลบรางวัลนี้\" [disabled]\n  - group:\n    - text: จ่ายเป็น\n    - combobox \"จ่ายเป็น\": เครดิต\n  - group:\n    - text: มูลค่า\n    - button \"คำอธิบาย\"\n    - textbox \"มูลค่า คำอธิบาย\": \"100\"\n  - group:\n    - text: การแบ่งรางวัล\n    - combobox \"การแบ่งรางวัล\": จ่ายเต็มทุกคน\n  - group:\n    - text: ผู้ชนะสูงสุด\n    - button \"คำอธิบาย\"\n    - spinbutton \"ผู้ชนะสูงสุด คำอธิบาย\": \"0\"\n  - button \"เพิ่มรางวัล\" [disabled]\n  - button \"ยกเลิก\"\n  - button \"สร้างกิจกรรม\"\n  - button \"Close\"",
+          "options": [
+            "ฟุตบอล: ฟุตบอล | หวย | มวย",
+            "ทายสกอร์ตรง: ทายสกอร์ตรง",
+            "เครดิต: เครดิต | เพชร | ตั๋วอีเว้น",
+            "จ่ายเต็มทุกคน: จ่ายเต็มทุกคน | แบ่งกองกลาง"
+          ]
+        },
+        {
+          "id": "index-card01",
+          "kind": "region",
+          "label": "รายการกิจกรรม",
+          "images": [
+            "activities/ui/index-card01"
+          ],
+          "text": "รายการกิจกรรม\nรีเฟรช\nสร้างกิจกรรม\nทุกประเภท\nทุกสถานะ\nประเภท\n\t\nกิจกรรม\n\t\nเวลาแข่ง / ปิดรับ\n\tผู้ทาย\tรางวัล\t\nสถานะ\n\t\nยังไม่มีกิจกรรมทายผล\n0-0 of 0\n20"
+        }
+      ]
+    }
+  ]
+}

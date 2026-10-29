@@ -1,0 +1,943 @@
+{
+  "slug": "banks",
+  "capturedAt": "2026-10-29T06:43:09.643Z",
+  "views": [
+    {
+      "view": "index",
+      "label": "หน้าหลัก",
+      "items": [
+        {
+          "id": "index-01",
+          "kind": "select",
+          "label": "รายการบัญชีธนาคาร",
+          "images": [
+            "banks/ui/index-01"
+          ],
+          "text": "ทุกประเภท | รับเงิน | ถอนเงิน | พักเงิน",
+          "options": [
+            "ทุกประเภท",
+            "รับเงิน",
+            "ถอนเงิน",
+            "พักเงิน"
+          ]
+        },
+        {
+          "id": "index-02",
+          "kind": "select",
+          "label": "รายการบัญชีธนาคาร",
+          "images": [
+            "banks/ui/index-02"
+          ],
+          "text": "ทุกระบบ | สลิป | SMS | GATEWAY | บอท | แมนนวล | API",
+          "options": [
+            "ทุกระบบ",
+            "สลิป",
+            "SMS",
+            "GATEWAY",
+            "บอท",
+            "แมนนวล",
+            "API"
+          ]
+        },
+        {
+          "id": "index-03",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "banks/ui/index-03"
+          ],
+          "text": "10 | 20 | 50 | 100",
+          "options": [
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "index-04",
+          "kind": "menu",
+          "label": "เมนู ธนาคารกสิกรไทย 9990001001",
+          "images": [
+            "banks/ui/index-04"
+          ],
+          "text": "ดูรายละเอียด | แก้ไข | ปรับยอดคงเหลือ | สเตทเม้นต์ | จัดเก็บ | ปิดใช้งานก่อนจึงจัดเก็บได้",
+          "options": [
+            "ดูรายละเอียด",
+            "แก้ไข",
+            "ปรับยอดคงเหลือ",
+            "สเตทเม้นต์",
+            "จัดเก็บ ปิดใช้งานก่อนจึงจัดเก็บได้"
+          ]
+        },
+        {
+          "id": "index-05",
+          "kind": "menu",
+          "label": "เมนู ธนาคารไทยพาณิชย์ 9990001002",
+          "images": [
+            "banks/ui/index-05"
+          ],
+          "text": "ดูรายละเอียด | แก้ไข | ปรับยอดคงเหลือ | สเตทเม้นต์ | จัดเก็บ | ปิดใช้งานก่อนจึงจัดเก็บได้",
+          "options": [
+            "ดูรายละเอียด",
+            "แก้ไข",
+            "ปรับยอดคงเหลือ",
+            "สเตทเม้นต์",
+            "จัดเก็บ ปิดใช้งานก่อนจึงจัดเก็บได้"
+          ]
+        },
+        {
+          "id": "index-06",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "banks/ui/index-06"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-10",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-11",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-12",
+          "kind": "switch",
+          "label": "แสดงผล ธนาคารกสิกรไทย 9990001001",
+          "images": [
+            "banks/ui/index-12"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-13",
+          "kind": "switch",
+          "label": "แสดงผล ธนาคารไทยพาณิชย์ 9990001002",
+          "images": [
+            "banks/ui/index-13"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-14",
+          "kind": "switch",
+          "label": "แสดงผล ธนาคารกรุงไทย 9990001003",
+          "images": [
+            "banks/ui/index-14"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-15",
+          "kind": "action",
+          "label": "เพิ่มบัญชี",
+          "images": [
+            "banks/ui/index-15-dialog",
+            "banks/ui/index-15-zoom"
+          ],
+          "text": "- dialog \"เพิ่มบัญชี\":\n  - banner:\n    - heading \"เพิ่มบัญชี\" [level=2]\n    - paragraph: บัญชีธนาคารของบริษัทสำหรับรับเงินฝาก จ่ายเงินถอน หรือพักเงิน\n  - heading \"ประเภทบัญชี\" [level=4]\n  - radiogroup \"ประเภทบัญชี\":\n    - radio \"รับเงิน รับเงินฝากจากลูกค้า\" [checked]\n    - radio \"ถอนเงิน จ่ายเงินถอนให้ลูกค้า\"\n    - radio \"พักเงิน พักเงินระหว่างบัญชี ไม่แสดงให้ลูกค้า\"\n  - heading \"ธนาคาร\" [level=4]\n  - button \"ธนาคารไทยพาณิชย์ SCB\":\n    - img \"ธนาคารไทยพาณิชย์\"\n    - text: SCB\n  - button \"ธนาคารกสิกรไทย KBANK\":\n    - img \"ธนาคารกสิกรไทย\"\n    - text: KBANK\n  - button \"ธนาคารกรุงไทย KTB\":\n    - img \"ธนาคารกรุงไทย\"\n    - text: KTB\n  - button \"ธนาคารกรุงศรีอยุธยา BAY\":\n    - img \"ธนาคารกรุงศรีอยุธยา\"\n    - text: BAY\n  - button \"ธนาคารซีไอเอ็มบี CIMBT\":\n    - img \"ธนาคารซีไอเอ็มบี\"\n    - text: CIMBT\n  - button \"ธนาคารทหารไทยธนชาต TTB\":\n    - img \"ธนาคารทหารไทยธนชาต\"\n    - text: TTB\n  - button \"ธนาคารกรุงเทพ BBL\":\n    - img \"ธนาคารกรุงเทพ\"\n    - text: BBL\n  - button \"ธนาคารยูโอบี UOBT\":\n    - img \"ธนาคารยูโอบี\"\n    - text: UOBT\n  - button \"ธนาคารแลนด์ แอนด์ เฮ้าส์ LHFG\":\n    - img \"ธนาคารแลนด์ แอนด์ เฮ้าส์\"\n    - text: LHFG\n  - button \"ธนาคารสแตนดาร์ดชาร์เตอร์ด SCBT\":\n    - img \"ธนาคารสแตนดาร์ดชาร์เตอร์ด\"\n    - text: SCBT\n  - button \"ธนาคารออมสิน GSB\":\n    - img \"ธนาคารออมสิน\"\n    - text: GSB\n  - button \"ธนาคารเกียรตินาคินภัทร KKP\":\n    - img \"ธนาคารเกียรตินาคินภัทร\"\n    - text: KKP\n  - button \"ธนาคารซิตี้แบงก์ CITI\":\n    - img \"ธนาคารซิตี้แบงก์\"\n    - text: CITI\n  - button \"ธนาคารอาคารสงเคราะห์ GHB\":\n    - img \"ธนาคารอาคารสงเคราะห์\"\n    - text: GHB\n  - button \"ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร BAAC\":\n    - img \"ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร\"\n    - text: BAAC\n  - button \"ธนาคารอิสลามแห่งประเทศไทย ISBT\":\n    - img \"ธนาคารอิสลามแห่งประเทศไทย\"\n    - text: ISBT\n  - button \"ธนาคารทิสโก้ TISCO\":\n    - img \"ธนาคารทิสโก้\"\n    - text: TISCO\n  - button \"ธนาคารไทยเครดิตเพื่อรายย่อย CREDIT\":\n    - img \"ธนาคารไทยเครดิตเพื่อรายย่อย\"\n    - text: CREDIT\n  - paragraph: \"รหัสธนาคาร: —\"\n  - heading \"ข้อมูลบัญชี\" [level=4]\n  - group:\n    - text: ชื่อบัญชี\n    - textbox \"ชื่อบัญชี\":\n      - /placeholder: เช่น สมชาย ใจดี\n  - group:\n    - text: เลขบัญชี\n    - button \"คำอธิบาย\"\n    - textbox \"เลขบัญชี คำอธิบาย\":\n      - /placeholder: \"1234567890\"\n  - heading \"ระบบ\" [level=4]\n  - radiogroup \"ระบบ\":\n    - radio \"สลิป ลูกค้าอัปโหลดสลิป\" [checked]\n    - radio \"SMS อ่านจากข้อความธนาคาร\"\n    - radio \"บอท แอปธนาคารอัตโนมัติ\"\n    - radio \"API เชื่อมต่อ API ธนาคาร\"\n  - heading \"วงเงิน คำอธิบาย\" [level=4]:\n    - text: วงเงิน\n    - button \"คำอธิบาย\"\n  - group:\n    - text: ขั้นต่ำต่อรายการ\n    - textbox \"ขั้นต่ำต่อรายการ\":\n      - /placeholder: ไม่จำกัด\n  - group:\n    - text: สูงสุดต่อรายการ\n    - textbox \"สูงสุดต่อรายการ\":\n      - /placeholder: ไม่จำกัด\n  - group:\n    - text: ออเดอร์ต่อชั่วโมง (60 นาทีล่าสุด)\n    - textbox \"ออเดอร์ต่อชั่วโมง (60 นาทีล่าสุด)\":\n      - /placeholder: ไม่จำกัด\n  - group:\n    - text: ออเดอร์ต่อวัน\n    - textbox \"ออเดอร์ต่อวัน\":\n      - /placeholder: ไม่จำกัด\n  - group:\n    - text: ยอดฝากต่อวัน\n    - textbox \"ยอดฝากต่อวัน\":\n      - /placeholder: ไม่จำกัด\n  - heading \"สถานะ\" [level=4]\n  - text: เปิดใช้งาน\n  - button \"คำอธิบาย\"\n  - switch \"เปิดใช้งาน\" [checked]\n  - text: แสดงบนหน้าเว็บ\n  - button \"คำอธิบาย\"\n  - switch \"แสดงบนหน้าเว็บ\" [checked]\n  - button \"ยกเลิก\"\n  - button \"บันทึก\"\n  - button \"Close\"",
+          "options": []
+        },
+        {
+          "id": "index-card01",
+          "kind": "region",
+          "label": "สรุปบัญชีธนาคาร",
+          "images": [
+            "banks/ui/index-card01"
+          ],
+          "text": "สรุปบัญชีธนาคาร\n\nยอดคงเหลือรวม\n\n฿674,180.50\n\nทุกบัญชี\n\nบัญชีรับเงิน\n\n3 / 3\n\nเปิดใช้งาน / ทั้งหมด\n\nบัญชีถอนเงิน\n\n1 / 1\n\nเปิดใช้งาน / ทั้งหมด\n\nบัญชีทั้งหมด\n\n4"
+        },
+        {
+          "id": "index-card02",
+          "kind": "region",
+          "label": "รายการบัญชีธนาคาร",
+          "images": [
+            "banks/ui/index-card02"
+          ],
+          "text": "รายการบัญชีธนาคาร\nเพิ่มบัญชี\nใช้งาน\nคลังจัดเก็บ\nทุกประเภท\nทุกระบบ\nธนาคาร\n\t\nประเภท\n\t\nเลขบัญชี\n\t\nชื่อบัญชี\n\t\nยอดคงเหลือ\n\t\nระบบ\n\t\nแสดงผล\n\t\nสถานะ\n\t\nวันที่สร้าง\n\t\n\nธนาคารกสิกรไทย\nKBANK\n\tรับเงิน\t\n9990001001\n\tบจก. คอสมิค เดโม่ (ฝาก 1)\t\n฿184,250.00\n\tสลิป\t\n\tเปิดใช้งาน\t27 ต.ค. 2569 02:12:18\t\n\n\nธนาคารไทยพาณิชย์\nSCB\n\tรับเงิน\t\n9990001002\n\tบจก. คอสมิค เดโม่ (ฝาก 2)\t\n฿96,730.50\n\tสลิป\t\n\tเปิดใช้งาน\t27 ต.ค. 2569 02:12:18\t\n\n\nธนาคารกรุงไทย\nKTB\n\tรับเงิน\t\n9990001003\n\tบจก. คอสมิค เดโม่ (ฝาก 3)\t\n฿41,200.00\n\tสลิป\t\n\tเปิดใช้งาน\t27 ต.ค. 2569 02:12:18\t\n\n\nธนาคารกสิกรไทย\nKBANK\n\tถอนเงิน\t\n9990002001\n\tบจก. คอสมิค เดโม่ (ถอน)\t\n"
+        }
+      ]
+    },
+    {
+      "view": "s1",
+      "label": "แท็บ: คลังจัดเก็บ",
+      "items": [
+        {
+          "id": "s1-01",
+          "kind": "select",
+          "label": "รายการบัญชีธนาคาร",
+          "images": [
+            "banks/ui/s1-01"
+          ],
+          "text": "ทุกประเภท | รับเงิน | ถอนเงิน | พักเงิน",
+          "options": [
+            "ทุกประเภท",
+            "รับเงิน",
+            "ถอนเงิน",
+            "พักเงิน"
+          ]
+        },
+        {
+          "id": "s1-02",
+          "kind": "select",
+          "label": "รายการบัญชีธนาคาร",
+          "images": [
+            "banks/ui/s1-02"
+          ],
+          "text": "ทุกระบบ | สลิป | SMS | GATEWAY | บอท | แมนนวล | API",
+          "options": [
+            "ทุกระบบ",
+            "สลิป",
+            "SMS",
+            "GATEWAY",
+            "บอท",
+            "แมนนวล",
+            "API"
+          ]
+        },
+        {
+          "id": "s1-03",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "banks/ui/s1-03"
+          ],
+          "text": "10 | 20 | 50 | 100",
+          "options": [
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "s1-04",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "banks/ui/s1-04"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s1-05",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s1-06",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s1-card01",
+          "kind": "region",
+          "label": "สรุปบัญชีธนาคาร",
+          "images": [
+            "banks/ui/s1-card01"
+          ],
+          "text": "สรุปบัญชีธนาคาร\n\nยอดคงเหลือรวม\n\n฿674,180.50\n\nทุกบัญชี\n\nบัญชีรับเงิน\n\n3 / 3\n\nเปิดใช้งาน / ทั้งหมด\n\nบัญชีถอนเงิน\n\n1 / 1\n\nเปิดใช้งาน / ทั้งหมด\n\nบัญชีทั้งหมด\n\n4"
+        },
+        {
+          "id": "s1-card02",
+          "kind": "region",
+          "label": "รายการบัญชีธนาคาร",
+          "images": [
+            "banks/ui/s1-card02"
+          ],
+          "text": "รายการบัญชีธนาคาร\nใช้งาน\nคลังจัดเก็บ\nทุกประเภท\nทุกระบบ\nธนาคาร\n\t\nประเภท\n\t\nเลขบัญชี\n\t\nชื่อบัญชี\n\t\nยอดคงเหลือ\n\t\nระบบ\n\t\nแสดงผล\n\t\nสถานะ\n\t\nวันที่สร้าง\n\t\nไม่มีบัญชีในคลังจัดเก็บ\n0-0 of 0\n20"
+        }
+      ]
+    },
+    {
+      "view": "s2",
+      "label": "เมนูย่อย: Payment Gateway",
+      "items": [
+        {
+          "id": "s2-card01",
+          "kind": "region",
+          "label": "Payment Gateway",
+          "images": [
+            "banks/ui/s2-card01"
+          ],
+          "text": "Payment Gateway\n\nช่องทางรับ-จ่ายเงินผ่านผู้ให้บริการภายนอก เปิดใช้และตั้งค่า key ที่ central (เจ้าของระบบ) หน้านี้ดูอย่างเดียว\n\nอัปเดตล่าสุด 29 ต.ค. 2569 13:41:48\nรีเฟรช\n\nยังไม่มี gateway ที่เปิดให้แบรนด์นี้ ติดต่อเจ้าของระบบที่ central"
+        }
+      ]
+    },
+    {
+      "view": "s3",
+      "label": "เมนูย่อย: ตั้งค่าฝาก-ถอน",
+      "items": [
+        {
+          "id": "s3-01",
+          "kind": "switch",
+          "label": "เปิดรับฝาก",
+          "images": [
+            "banks/ui/s3-01"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s3-02",
+          "kind": "switch",
+          "label": "เปิดรับถอน",
+          "images": [
+            "banks/ui/s3-02"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s3-03",
+          "kind": "hover",
+          "label": "คำอธิบาย",
+          "images": [
+            "banks/ui/s3-03"
+          ],
+          "text": "ยอดฝากต่ำสุดของระบบคือ 100 ค่านี้ใช้ได้เมื่อสูงกว่า 100 เท่านั้น และตั้งได้ไม่เกิน 1,000,000"
+        },
+        {
+          "id": "s3-card01",
+          "kind": "region",
+          "label": "การฝากและถอนของผู้เล่น",
+          "images": [
+            "banks/ui/s3-card01"
+          ],
+          "text": "การฝากและถอนของผู้เล่น\n\nใช้กับการทำรายการของผู้เล่นเท่านั้น ไม่กระทบรายการที่แอดมินทำ\n\nเปิดรับฝาก\nยอดฝากขั้นต่ำ\n\n0 = ไม่กำหนดขั้นต่ำของแบรนด์\n\nเปิดรับถอน\nยอดถอนขั้นต่ำ\n\n0 = ไม่กำหนดขั้นต่ำของแบรนด์\n\nบันทึก"
+        },
+        {
+          "id": "s3-card02",
+          "kind": "region",
+          "label": "เติมอัตโนมัติจากสลิปในแชท",
+          "images": [
+            "banks/ui/s3-card02"
+          ],
+          "text": "เติมอัตโนมัติจากสลิปในแชท\n\nเพดานยอดที่ระบบเติมให้เองเมื่อลูกค้าส่งสลิปในแชทโดยไม่มีออเดอร์ฝาก สลิปที่เกินเพดานจะส่งให้แอดมินตรวจ\n\nเพดานเติมอัตโนมัติ\n\nเติมอัตโนมัติไม่เกิน ฿5,000.00\n\nตั้งได้สูงสุด ฿5,000.00 ตามที่เจ้าของระบบกำหนด\n\nบันทึก"
+        }
+      ]
+    },
+    {
+      "view": "s4",
+      "label": "เมนูย่อย: Pool ฝาก",
+      "items": [
+        {
+          "id": "s4-01",
+          "kind": "action",
+          "label": "เพิ่มช่อง gateway",
+          "images": [
+            "banks/ui/s4-01-dialog",
+            "banks/ui/s4-01-zoom"
+          ],
+          "text": "- dialog \"เพิ่มช่อง gateway\":\n  - banner:\n    - heading \"เพิ่มช่อง gateway\" [level=2]\n    - paragraph: เลือก gateway ที่ central เปิดฝากไว้ ช่องใหม่ยังไม่อยู่ใน pool ไหน จัดเข้า pool ก่อนจึงจะรับฝากได้\n  - group:\n    - text: Gateway\n    - button \"คำอธิบาย\"\n    - paragraph: ไม่มี gateway ที่เปิดฝากและยังไม่มีช่อง\n  - group:\n    - text: ชื่อช่อง\n    - textbox \"ชื่อช่อง\"\n  - button \"ยกเลิก\"\n  - button \"เพิ่มช่อง gateway\" [disabled]\n  - button \"Close\"",
+          "options": []
+        },
+        {
+          "id": "s4-02",
+          "kind": "action",
+          "label": "สร้าง pool",
+          "images": [
+            "banks/ui/s4-02-dialog",
+            "banks/ui/s4-02-zoom",
+            "banks/ui/s4-02-sel1"
+          ],
+          "text": "- dialog \"สร้าง pool\":\n  - banner:\n    - heading \"สร้าง pool\" [level=2]\n    - paragraph: ตั้งชื่อ ลำดับความสำคัญ โหมด ระดับ VIP และกลุ่มผู้เล่น ที่ pool นี้รับ\n  - group:\n    - text: ชื่อ pool\n    - textbox \"ชื่อ pool\"\n  - group:\n    - text: ลำดับความสำคัญ\n    - button \"คำอธิบาย\"\n    - textbox \"ลำดับความสำคัญ คำอธิบาย\": \"100\"\n  - group:\n    - text: โหมดเลือกช่อง\n    - button \"คำอธิบาย\"\n    - combobox \"โหมดเลือกช่อง คำอธิบาย\": ตามลำดับ\n  - group:\n    - text: ระดับ VIP\n    - button \"คำอธิบาย\"\n    - checkbox \"0\"\n    - text: \"0\"\n    - checkbox \"1\"\n    - text: \"1\"\n    - checkbox \"2\"\n    - text: \"2\"\n    - checkbox \"3\"\n    - text: \"3\"\n    - checkbox \"4\"\n    - text: \"4\"\n    - checkbox \"5\"\n    - text: \"5\"\n    - checkbox \"6\"\n    - text: \"6\"\n    - checkbox \"7\"\n    - text: \"7\"\n    - checkbox \"8\"\n    - text: \"8\"\n    - checkbox \"9\"\n    - text: \"9\"\n    - checkbox \"10\"\n    - text: \"10\"\n    - paragraph: ทุกระดับ\n  - group:\n    - text: กลุ่มผู้เล่น\n    - button \"คำอธิบาย\"\n    - paragraph: ยังไม่มีกลุ่มผู้เล่น\n    - paragraph: ทุกกลุ่ม\n  - text: เปิดใช้งาน pool\n  - button \"คำอธิบาย\"\n  - switch \"เปิดใช้งาน pool\" [checked]\n  - button \"ยกเลิก\"\n  - button \"บันทึก\"\n  - button \"Close\"",
+          "options": [
+            "ตามลำดับ: ตามลำดับ | ถัวเฉลี่ย"
+          ]
+        },
+        {
+          "id": "s4-03",
+          "kind": "action",
+          "label": "แก้ไข pool",
+          "images": [
+            "banks/ui/s4-03-dialog",
+            "banks/ui/s4-03-zoom",
+            "banks/ui/s4-03-sel1"
+          ],
+          "text": "- dialog \"แก้ไข pool\":\n  - banner:\n    - heading \"แก้ไข pool\" [level=2]\n    - paragraph: ตั้งชื่อ ลำดับความสำคัญ โหมด ระดับ VIP และกลุ่มผู้เล่น ที่ pool นี้รับ\n  - group:\n    - text: ชื่อ pool\n    - textbox \"ชื่อ pool\": ทั่วไป\n  - group:\n    - text: ลำดับความสำคัญ\n    - button \"คำอธิบาย\"\n    - textbox \"ลำดับความสำคัญ คำอธิบาย\": \"100\"\n  - group:\n    - text: โหมดเลือกช่อง\n    - button \"คำอธิบาย\"\n    - combobox \"โหมดเลือกช่อง คำอธิบาย\": ตามลำดับ\n  - group:\n    - text: ระดับ VIP\n    - button \"คำอธิบาย\"\n    - checkbox \"0\"\n    - text: \"0\"\n    - checkbox \"1\"\n    - text: \"1\"\n    - checkbox \"2\"\n    - text: \"2\"\n    - checkbox \"3\"\n    - text: \"3\"\n    - checkbox \"4\"\n    - text: \"4\"\n    - checkbox \"5\"\n    - text: \"5\"\n    - checkbox \"6\"\n    - text: \"6\"\n    - checkbox \"7\"\n    - text: \"7\"\n    - checkbox \"8\"\n    - text: \"8\"\n    - checkbox \"9\"\n    - text: \"9\"\n    - checkbox \"10\"\n    - text: \"10\"\n    - paragraph: ทุกระดับ\n  - group:\n    - text: กลุ่มผู้เล่น\n    - button \"คำอธิบาย\"\n    - paragraph: ยังไม่มีกลุ่มผู้เล่น\n    - paragraph: ทุกกลุ่ม\n  - text: เปิดใช้งาน pool\n  - button \"คำอธิบาย\"\n  - switch \"เปิดใช้งาน pool\" [checked]\n  - button \"ยกเลิก\"\n  - button \"บันทึก\"\n  - button \"Close\"",
+          "options": [
+            "ตามลำดับ: ตามลำดับ | ถัวเฉลี่ย"
+          ]
+        },
+        {
+          "id": "s4-card01",
+          "kind": "region",
+          "label": "Pool ฝาก",
+          "images": [
+            "banks/ui/s4-card01"
+          ],
+          "text": "Pool ฝาก\n\nผู้เล่นจะถูกจับคู่กับ pool แรกที่เปิดอยู่ ตามลำดับความสำคัญ ที่ VIP และกลุ่มผู้เล่น ตรงเงื่อนไข แล้วได้บัญชีรับเงินจากช่องใน pool นั้น ผู้เล่นที่ถูกปักหมุดใช้ pool ที่ปักไว้เท่านั้น\n\nรีเฟรช\nเพิ่มช่อง gateway\nสร้าง pool"
+        },
+        {
+          "id": "s4-card02",
+          "kind": "region",
+          "label": "ทั่วไป",
+          "images": [
+            "banks/ui/s4-card02"
+          ],
+          "text": "ทั่วไป\n\nลำดับความสำคัญ 100\n\nแก้ไข pool\nจัดช่องใน pool\nลบ pool\nเปิด\nตามลำดับ\nทุกระดับ\nทุกกลุ่ม\nKBANK 9990001001\nเปิด\n\nKBANK · บจก. คอสมิค เดโม่ (ฝาก 1) · 9990001001\n\nแก้วงเงิน\nออเดอร์ 60 นาทีล่าสุด\n0 / ไม่จำกัด\nออเดอร์วันนี้\n0 / ไม่จำกัด\nยอดฝากวันนี้\n฿0.00 / ไม่จำกัด\n\nต่อรายการ: ขั้นต่ำ ไม่จำกัด · สูงสุด ไม่จำกัด\n\nSCB 9990001002\nเปิด\n\nSCB · บจก. คอสมิค เดโม่ (ฝาก 2) · 9990001002\n\nแก้วงเงิน\nออเดอร์ 60 นาทีล่าสุด\n0 / ไม่จำกัด\nออเดอร์วันนี้\n0 / ไม่จำกัด\nยอดฝากวันนี้\n฿0.00 / ไม่จำกัด\n\nต่อรายการ: ขั้นต่ำ ไม่จำกัด · สูงสุด ไม่จำกัด\n\nKTB 9990001003\nเปิด\n\nKTB · บจก. คอสมิค เดโม่ (ฝาก 3) · 9990001003\n\nแ"
+        }
+      ]
+    },
+    {
+      "view": "s5",
+      "label": "เมนูย่อย: แผนผังเส้นทาง",
+      "items": [
+        {
+          "id": "s5-01",
+          "kind": "select",
+          "label": "ระดับ VIP",
+          "images": [
+            "banks/ui/s5-01"
+          ],
+          "text": "VIP 0 · VIP 0 | VIP 1 · VIP 1 | VIP 2 · VIP 2 | VIP 3 · VIP 3 | VIP 4 · VIP 4 | VIP 5 · VIP 5 | VIP 6 · VIP 6 | VIP 7 · VIP 7 | VIP 8 · VIP 8 | VIP 9 · VIP 9 | VIP 10 · VIP 10",
+          "options": [
+            "VIP 0 · VIP 0",
+            "VIP 1 · VIP 1",
+            "VIP 2 · VIP 2",
+            "VIP 3 · VIP 3",
+            "VIP 4 · VIP 4",
+            "VIP 5 · VIP 5",
+            "VIP 6 · VIP 6",
+            "VIP 7 · VIP 7",
+            "VIP 8 · VIP 8",
+            "VIP 9 · VIP 9",
+            "VIP 10 · VIP 10"
+          ]
+        },
+        {
+          "id": "s5-02",
+          "kind": "select",
+          "label": "กลุ่มผู้เล่น",
+          "images": [
+            "banks/ui/s5-02"
+          ],
+          "text": "ยังไม่มีกลุ่ม",
+          "options": [
+            "ยังไม่มีกลุ่ม"
+          ]
+        },
+        {
+          "id": "s5-03",
+          "kind": "select",
+          "label": "ธนาคารผู้เล่น",
+          "images": [
+            "banks/ui/s5-03"
+          ],
+          "text": "SCB | KBANK | KTB | BAY | CIMBT | TTB | BBL | UOBT | LHFG | SCBT | GSB | KKP | CITI | GHB | BAAC | ISBT | TISCO | CREDIT | TRUEWALLET",
+          "options": [
+            "SCB",
+            "KBANK",
+            "KTB",
+            "BAY",
+            "CIMBT",
+            "TTB",
+            "BBL",
+            "UOBT",
+            "LHFG",
+            "SCBT",
+            "GSB",
+            "KKP",
+            "CITI",
+            "GHB",
+            "BAAC",
+            "ISBT",
+            "TISCO",
+            "CREDIT",
+            "TRUEWALLET"
+          ]
+        },
+        {
+          "id": "s5-04",
+          "kind": "select",
+          "label": "ปักหมุด pool",
+          "images": [
+            "banks/ui/s5-04"
+          ],
+          "text": "ไม่ปักหมุด | ทั่วไป",
+          "options": [
+            "ไม่ปักหมุด",
+            "ทั่วไป"
+          ]
+        },
+        {
+          "id": "s5-05",
+          "kind": "icon",
+          "label": "Zoom In",
+          "images": [
+            "banks/ui/s5-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s5-06",
+          "kind": "icon",
+          "label": "Fit View",
+          "images": [
+            "banks/ui/s5-06"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s5-07",
+          "kind": "switch",
+          "label": "แสดงบนแผนผัง",
+          "images": [
+            "banks/ui/s5-07"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s5-card01",
+          "kind": "region",
+          "label": "แผนผังเส้นทางเงินฝาก",
+          "images": [
+            "banks/ui/s5-card01"
+          ],
+          "text": "แผนผังเส้นทางเงินฝาก\n\nลากจากจุดสีม่วงด้านขวาของ pool ไปที่ช่องเพื่อเพิ่มช่อง เลือกเส้นแล้วกด Delete เพื่อเอาออก คลิกการ์ดเพื่อดูและแก้ไข\n\nจัดเรียงอัตโนมัติ\nพอดีจอ\nทั้งหมด\nธนาคาร\nGateway\nมีปัญหา (0)\n1\n2\n3\nVIP 0\nVIP 0\nVIP 1\nVIP 1\nVIP 2\nVIP 2\nVIP 3\nVIP 3\nVIP 4\nVIP 4\nVIP 5\nVIP 5\nVIP 6\nVIP 6\nVIP 7\nVIP 7\nVIP 8\nVIP 8\nVIP 9\nVIP 9\nVIP 10\nVIP 10\nทั่วไป\nเปิด\nลำดับ 100\nตามลำดับ\nทุกระดับ · ทุกกลุ่ม\n3 ช่อง\nKBANK 9990001001\nเปิด\nธนาคาร · KBANK •••• 1001\n60 นาที\n0 / ไม่จำกัด\nออเดอร์วันนี้\n0 / ไม่จำกัด\nยอดวันนี้\n฿0.00 / ไม่จำกัด\nSCB 9990001002\nเปิด\nธนาคาร · SCB •••• 1002\n60 นาที\n0 / ไม่จำกัด\nออเดอร์วันนี้\n0 / "
+        },
+        {
+          "id": "s5-card02",
+          "kind": "region",
+          "label": "ทดสอบเส้นทาง",
+          "images": [
+            "banks/ui/s5-card02"
+          ],
+          "text": "ทดสอบเส้นทาง\n\nเลือกผู้เล่นตัวอย่าง แล้วดูว่าระบบจะให้ฝากเข้าช่องไหน รวมการแก้ที่ยังไม่บันทึก\n\nแสดงบนแผนผัง\nระดับ VIP\nVIP 0 · VIP 0\nกลุ่มผู้เล่น\nยังไม่มีกลุ่ม\nยอดฝาก\nธนาคารผู้เล่น\nKBANK\nปักหมุด pool\nไม่ปักหมุด\nฝากเข้า KBANK 9990001001\nผ่าน pool ทั่วไป · KBANK •••• 1001\nลำดับที่ระบบพิจารณา\nทั่วไป\nKBANK 9990001001\nเลือกช่องนี้\nSCB 9990001002\nรับได้\nKTB 9990001003\nรับได้"
+        },
+        {
+          "id": "s5-card03",
+          "kind": "region",
+          "label": "ปัญหา (0)",
+          "images": [
+            "banks/ui/s5-card03"
+          ],
+          "text": "ปัญหา (0)\n\nไม่พบปัญหา"
+        }
+      ]
+    },
+    {
+      "view": "s5-1",
+      "label": "แผนผังเส้นทาง › แท็บ: ธนาคาร",
+      "items": [
+        {
+          "id": "s5-1-01",
+          "kind": "select",
+          "label": "ระดับ VIP",
+          "images": [
+            "banks/ui/s5-1-01"
+          ],
+          "text": "VIP 0 · VIP 0 | VIP 1 · VIP 1 | VIP 2 · VIP 2 | VIP 3 · VIP 3 | VIP 4 · VIP 4 | VIP 5 · VIP 5 | VIP 6 · VIP 6 | VIP 7 · VIP 7 | VIP 8 · VIP 8 | VIP 9 · VIP 9 | VIP 10 · VIP 10",
+          "options": [
+            "VIP 0 · VIP 0",
+            "VIP 1 · VIP 1",
+            "VIP 2 · VIP 2",
+            "VIP 3 · VIP 3",
+            "VIP 4 · VIP 4",
+            "VIP 5 · VIP 5",
+            "VIP 6 · VIP 6",
+            "VIP 7 · VIP 7",
+            "VIP 8 · VIP 8",
+            "VIP 9 · VIP 9",
+            "VIP 10 · VIP 10"
+          ]
+        },
+        {
+          "id": "s5-1-02",
+          "kind": "select",
+          "label": "กลุ่มผู้เล่น",
+          "images": [
+            "banks/ui/s5-1-02"
+          ],
+          "text": "ยังไม่มีกลุ่ม",
+          "options": [
+            "ยังไม่มีกลุ่ม"
+          ]
+        },
+        {
+          "id": "s5-1-03",
+          "kind": "select",
+          "label": "ธนาคารผู้เล่น",
+          "images": [
+            "banks/ui/s5-1-03"
+          ],
+          "text": "SCB | KBANK | KTB | BAY | CIMBT | TTB | BBL | UOBT | LHFG | SCBT | GSB | KKP | CITI | GHB | BAAC | ISBT | TISCO | CREDIT | TRUEWALLET",
+          "options": [
+            "SCB",
+            "KBANK",
+            "KTB",
+            "BAY",
+            "CIMBT",
+            "TTB",
+            "BBL",
+            "UOBT",
+            "LHFG",
+            "SCBT",
+            "GSB",
+            "KKP",
+            "CITI",
+            "GHB",
+            "BAAC",
+            "ISBT",
+            "TISCO",
+            "CREDIT",
+            "TRUEWALLET"
+          ]
+        },
+        {
+          "id": "s5-1-04",
+          "kind": "select",
+          "label": "ปักหมุด pool",
+          "images": [
+            "banks/ui/s5-1-04"
+          ],
+          "text": "ไม่ปักหมุด | ทั่วไป",
+          "options": [
+            "ไม่ปักหมุด",
+            "ทั่วไป"
+          ]
+        },
+        {
+          "id": "s5-1-05",
+          "kind": "icon",
+          "label": "Zoom In",
+          "images": [
+            "banks/ui/s5-1-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s5-1-06",
+          "kind": "icon",
+          "label": "Fit View",
+          "images": [
+            "banks/ui/s5-1-06"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s5-1-07",
+          "kind": "switch",
+          "label": "แสดงบนแผนผัง",
+          "images": [
+            "banks/ui/s5-1-07"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s5-1-card01",
+          "kind": "region",
+          "label": "แผนผังเส้นทางเงินฝาก",
+          "images": [
+            "banks/ui/s5-1-card01"
+          ],
+          "text": "แผนผังเส้นทางเงินฝาก\n\nลากจากจุดสีม่วงด้านขวาของ pool ไปที่ช่องเพื่อเพิ่มช่อง เลือกเส้นแล้วกด Delete เพื่อเอาออก คลิกการ์ดเพื่อดูและแก้ไข\n\nจัดเรียงอัตโนมัติ\nพอดีจอ\nทั้งหมด\nธนาคาร\nGateway\nมีปัญหา (0)\n1\n2\n3\nVIP 0\nVIP 0\nVIP 1\nVIP 1\nVIP 2\nVIP 2\nVIP 3\nVIP 3\nVIP 4\nVIP 4\nVIP 5\nVIP 5\nVIP 6\nVIP 6\nVIP 7\nVIP 7\nVIP 8\nVIP 8\nVIP 9\nVIP 9\nVIP 10\nVIP 10\nทั่วไป\nเปิด\nลำดับ 100\nตามลำดับ\nทุกระดับ · ทุกกลุ่ม\n3 ช่อง\nKBANK 9990001001\nเปิด\nธนาคาร · KBANK •••• 1001\n60 นาที\n0 / ไม่จำกัด\nออเดอร์วันนี้\n0 / ไม่จำกัด\nยอดวันนี้\n฿0.00 / ไม่จำกัด\nSCB 9990001002\nเปิด\nธนาคาร · SCB •••• 1002\n60 นาที\n0 / ไม่จำกัด\nออเดอร์วันนี้\n0 / "
+        },
+        {
+          "id": "s5-1-card02",
+          "kind": "region",
+          "label": "ทดสอบเส้นทาง",
+          "images": [
+            "banks/ui/s5-1-card02"
+          ],
+          "text": "ทดสอบเส้นทาง\n\nเลือกผู้เล่นตัวอย่าง แล้วดูว่าระบบจะให้ฝากเข้าช่องไหน รวมการแก้ที่ยังไม่บันทึก\n\nแสดงบนแผนผัง\nระดับ VIP\nVIP 0 · VIP 0\nกลุ่มผู้เล่น\nยังไม่มีกลุ่ม\nยอดฝาก\nธนาคารผู้เล่น\nKBANK\nปักหมุด pool\nไม่ปักหมุด\nฝากเข้า KBANK 9990001001\nผ่าน pool ทั่วไป · KBANK •••• 1001\nลำดับที่ระบบพิจารณา\nทั่วไป\nKBANK 9990001001\nเลือกช่องนี้\nSCB 9990001002\nรับได้\nKTB 9990001003\nรับได้"
+        },
+        {
+          "id": "s5-1-card03",
+          "kind": "region",
+          "label": "ปัญหา (0)",
+          "images": [
+            "banks/ui/s5-1-card03"
+          ],
+          "text": "ปัญหา (0)\n\nไม่พบปัญหา"
+        }
+      ]
+    },
+    {
+      "view": "s5-2",
+      "label": "แผนผังเส้นทาง › แท็บ: Gateway",
+      "items": [
+        {
+          "id": "s5-2-01",
+          "kind": "select",
+          "label": "ระดับ VIP",
+          "images": [
+            "banks/ui/s5-2-01"
+          ],
+          "text": "VIP 0 · VIP 0 | VIP 1 · VIP 1 | VIP 2 · VIP 2 | VIP 3 · VIP 3 | VIP 4 · VIP 4 | VIP 5 · VIP 5 | VIP 6 · VIP 6 | VIP 7 · VIP 7 | VIP 8 · VIP 8 | VIP 9 · VIP 9 | VIP 10 · VIP 10",
+          "options": [
+            "VIP 0 · VIP 0",
+            "VIP 1 · VIP 1",
+            "VIP 2 · VIP 2",
+            "VIP 3 · VIP 3",
+            "VIP 4 · VIP 4",
+            "VIP 5 · VIP 5",
+            "VIP 6 · VIP 6",
+            "VIP 7 · VIP 7",
+            "VIP 8 · VIP 8",
+            "VIP 9 · VIP 9",
+            "VIP 10 · VIP 10"
+          ]
+        },
+        {
+          "id": "s5-2-02",
+          "kind": "select",
+          "label": "กลุ่มผู้เล่น",
+          "images": [
+            "banks/ui/s5-2-02"
+          ],
+          "text": "ยังไม่มีกลุ่ม",
+          "options": [
+            "ยังไม่มีกลุ่ม"
+          ]
+        },
+        {
+          "id": "s5-2-03",
+          "kind": "select",
+          "label": "ธนาคารผู้เล่น",
+          "images": [
+            "banks/ui/s5-2-03"
+          ],
+          "text": "SCB | KBANK | KTB | BAY | CIMBT | TTB | BBL | UOBT | LHFG | SCBT | GSB | KKP | CITI | GHB | BAAC | ISBT | TISCO | CREDIT | TRUEWALLET",
+          "options": [
+            "SCB",
+            "KBANK",
+            "KTB",
+            "BAY",
+            "CIMBT",
+            "TTB",
+            "BBL",
+            "UOBT",
+            "LHFG",
+            "SCBT",
+            "GSB",
+            "KKP",
+            "CITI",
+            "GHB",
+            "BAAC",
+            "ISBT",
+            "TISCO",
+            "CREDIT",
+            "TRUEWALLET"
+          ]
+        },
+        {
+          "id": "s5-2-04",
+          "kind": "select",
+          "label": "ปักหมุด pool",
+          "images": [
+            "banks/ui/s5-2-04"
+          ],
+          "text": "ไม่ปักหมุด | ทั่วไป",
+          "options": [
+            "ไม่ปักหมุด",
+            "ทั่วไป"
+          ]
+        },
+        {
+          "id": "s5-2-05",
+          "kind": "icon",
+          "label": "Zoom In",
+          "images": [
+            "banks/ui/s5-2-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s5-2-06",
+          "kind": "icon",
+          "label": "Fit View",
+          "images": [
+            "banks/ui/s5-2-06"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s5-2-07",
+          "kind": "switch",
+          "label": "แสดงบนแผนผัง",
+          "images": [
+            "banks/ui/s5-2-07"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s5-2-card01",
+          "kind": "region",
+          "label": "แผนผังเส้นทางเงินฝาก",
+          "images": [
+            "banks/ui/s5-2-card01"
+          ],
+          "text": "แผนผังเส้นทางเงินฝาก\n\nลากจากจุดสีม่วงด้านขวาของ pool ไปที่ช่องเพื่อเพิ่มช่อง เลือกเส้นแล้วกด Delete เพื่อเอาออก คลิกการ์ดเพื่อดูและแก้ไข\n\nจัดเรียงอัตโนมัติ\nพอดีจอ\nทั้งหมด\nธนาคาร\nGateway\nมีปัญหา (0)\nVIP 0\nVIP 0\nVIP 1\nVIP 1\nVIP 2\nVIP 2\nVIP 3\nVIP 3\nVIP 4\nVIP 4\nVIP 5\nVIP 5\nVIP 6\nVIP 6\nVIP 7\nVIP 7\nVIP 8\nVIP 8\nVIP 9\nVIP 9\nVIP 10\nVIP 10\nทั่วไป\nเปิด\nลำดับ 100\nตามลำดับ\nทุกระดับ · ทุกกลุ่ม\n3 ช่อง\nReact Flow"
+        },
+        {
+          "id": "s5-2-card02",
+          "kind": "region",
+          "label": "ทดสอบเส้นทาง",
+          "images": [
+            "banks/ui/s5-2-card02"
+          ],
+          "text": "ทดสอบเส้นทาง\n\nเลือกผู้เล่นตัวอย่าง แล้วดูว่าระบบจะให้ฝากเข้าช่องไหน รวมการแก้ที่ยังไม่บันทึก\n\nแสดงบนแผนผัง\nระดับ VIP\nVIP 0 · VIP 0\nกลุ่มผู้เล่น\nยังไม่มีกลุ่ม\nยอดฝาก\nธนาคารผู้เล่น\nKBANK\nปักหมุด pool\nไม่ปักหมุด\nฝากเข้า KBANK 9990001001\nผ่าน pool ทั่วไป · KBANK •••• 1001\nลำดับที่ระบบพิจารณา\nทั่วไป\nKBANK 9990001001\nเลือกช่องนี้\nSCB 9990001002\nรับได้\nKTB 9990001003\nรับได้"
+        },
+        {
+          "id": "s5-2-card03",
+          "kind": "region",
+          "label": "ปัญหา (0)",
+          "images": [
+            "banks/ui/s5-2-card03"
+          ],
+          "text": "ปัญหา (0)\n\nไม่พบปัญหา"
+        }
+      ]
+    },
+    {
+      "view": "s5-3",
+      "label": "แผนผังเส้นทาง › แท็บ: มีปัญหา (0)",
+      "items": [
+        {
+          "id": "s5-3-01",
+          "kind": "select",
+          "label": "ระดับ VIP",
+          "images": [
+            "banks/ui/s5-3-01"
+          ],
+          "text": "VIP 0 · VIP 0 | VIP 1 · VIP 1 | VIP 2 · VIP 2 | VIP 3 · VIP 3 | VIP 4 · VIP 4 | VIP 5 · VIP 5 | VIP 6 · VIP 6 | VIP 7 · VIP 7 | VIP 8 · VIP 8 | VIP 9 · VIP 9 | VIP 10 · VIP 10",
+          "options": [
+            "VIP 0 · VIP 0",
+            "VIP 1 · VIP 1",
+            "VIP 2 · VIP 2",
+            "VIP 3 · VIP 3",
+            "VIP 4 · VIP 4",
+            "VIP 5 · VIP 5",
+            "VIP 6 · VIP 6",
+            "VIP 7 · VIP 7",
+            "VIP 8 · VIP 8",
+            "VIP 9 · VIP 9",
+            "VIP 10 · VIP 10"
+          ]
+        },
+        {
+          "id": "s5-3-02",
+          "kind": "select",
+          "label": "กลุ่มผู้เล่น",
+          "images": [
+            "banks/ui/s5-3-02"
+          ],
+          "text": "ยังไม่มีกลุ่ม",
+          "options": [
+            "ยังไม่มีกลุ่ม"
+          ]
+        },
+        {
+          "id": "s5-3-03",
+          "kind": "select",
+          "label": "ธนาคารผู้เล่น",
+          "images": [
+            "banks/ui/s5-3-03"
+          ],
+          "text": "SCB | KBANK | KTB | BAY | CIMBT | TTB | BBL | UOBT | LHFG | SCBT | GSB | KKP | CITI | GHB | BAAC | ISBT | TISCO | CREDIT | TRUEWALLET",
+          "options": [
+            "SCB",
+            "KBANK",
+            "KTB",
+            "BAY",
+            "CIMBT",
+            "TTB",
+            "BBL",
+            "UOBT",
+            "LHFG",
+            "SCBT",
+            "GSB",
+            "KKP",
+            "CITI",
+            "GHB",
+            "BAAC",
+            "ISBT",
+            "TISCO",
+            "CREDIT",
+            "TRUEWALLET"
+          ]
+        },
+        {
+          "id": "s5-3-04",
+          "kind": "select",
+          "label": "ปักหมุด pool",
+          "images": [
+            "banks/ui/s5-3-04"
+          ],
+          "text": "ไม่ปักหมุด | ทั่วไป",
+          "options": [
+            "ไม่ปักหมุด",
+            "ทั่วไป"
+          ]
+        },
+        {
+          "id": "s5-3-05",
+          "kind": "icon",
+          "label": "Zoom In",
+          "images": [
+            "banks/ui/s5-3-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s5-3-06",
+          "kind": "icon",
+          "label": "Fit View",
+          "images": [
+            "banks/ui/s5-3-06"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s5-3-07",
+          "kind": "switch",
+          "label": "แสดงบนแผนผัง",
+          "images": [
+            "banks/ui/s5-3-07"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s5-3-card01",
+          "kind": "region",
+          "label": "แผนผังเส้นทางเงินฝาก",
+          "images": [
+            "banks/ui/s5-3-card01"
+          ],
+          "text": "แผนผังเส้นทางเงินฝาก\n\nลากจากจุดสีม่วงด้านขวาของ pool ไปที่ช่องเพื่อเพิ่มช่อง เลือกเส้นแล้วกด Delete เพื่อเอาออก คลิกการ์ดเพื่อดูและแก้ไข\n\nจัดเรียงอัตโนมัติ\nพอดีจอ\nทั้งหมด\nธนาคาร\nGateway\nมีปัญหา (0)\nReact Flow"
+        },
+        {
+          "id": "s5-3-card02",
+          "kind": "region",
+          "label": "ทดสอบเส้นทาง",
+          "images": [
+            "banks/ui/s5-3-card02"
+          ],
+          "text": "ทดสอบเส้นทาง\n\nเลือกผู้เล่นตัวอย่าง แล้วดูว่าระบบจะให้ฝากเข้าช่องไหน รวมการแก้ที่ยังไม่บันทึก\n\nแสดงบนแผนผัง\nระดับ VIP\nVIP 0 · VIP 0\nกลุ่มผู้เล่น\nยังไม่มีกลุ่ม\nยอดฝาก\nธนาคารผู้เล่น\nKBANK\nปักหมุด pool\nไม่ปักหมุด\nฝากเข้า KBANK 9990001001\nผ่าน pool ทั่วไป · KBANK •••• 1001\nลำดับที่ระบบพิจารณา\nทั่วไป\nKBANK 9990001001\nเลือกช่องนี้\nSCB 9990001002\nรับได้\nKTB 9990001003\nรับได้"
+        },
+        {
+          "id": "s5-3-card03",
+          "kind": "region",
+          "label": "ปัญหา (0)",
+          "images": [
+            "banks/ui/s5-3-card03"
+          ],
+          "text": "ปัญหา (0)\n\nไม่พบปัญหา"
+        }
+      ]
+    }
+  ]
+}

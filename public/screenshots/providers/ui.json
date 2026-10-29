@@ -1,0 +1,524 @@
+{
+  "slug": "providers",
+  "capturedAt": "2026-10-27T13:27:51.734Z",
+  "views": [
+    {
+      "view": "index",
+      "label": "หน้าหลัก",
+      "items": [
+        {
+          "id": "index-01",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "providers/ui/index-01"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-02",
+          "kind": "icon",
+          "label": "แก้รูป PG Soft",
+          "images": [
+            "providers/ui/index-02"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-03",
+          "kind": "icon",
+          "label": "PG Soft",
+          "images": [
+            "providers/ui/index-03"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-04",
+          "kind": "icon",
+          "label": "แก้รูป Live22",
+          "images": [
+            "providers/ui/index-04"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-05",
+          "kind": "icon",
+          "label": "Live22",
+          "images": [
+            "providers/ui/index-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-06",
+          "kind": "icon",
+          "label": "แก้รูป Royal Slot Gaming",
+          "images": [
+            "providers/ui/index-06"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-07",
+          "kind": "icon",
+          "label": "Royal Slot Gaming",
+          "images": [
+            "providers/ui/index-07"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-08",
+          "kind": "icon",
+          "label": "Slotxo",
+          "images": [
+            "providers/ui/index-08"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-09",
+          "kind": "switch",
+          "label": "สวิตช์",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-card01",
+          "kind": "region",
+          "label": "ค่ายเกม",
+          "images": [
+            "providers/ui/index-card01"
+          ],
+          "text": "ค่ายเกม\n\nรายชื่อค่ายมาจาก Central และซิงก์อัตโนมัติ — รูปและการเปิดปิดที่ตั้งที่นี่ มีผลเฉพาะแบรนด์เราและอยู่รอดข้ามการซิงก์\n\nสล็อต\nคาสิโน\nกีฬา\nไพ่\nยิงปลา\nคีโน\nหวย\n0%\nPG Soft\nPGSOFT\n0%\nLive22\nLIVE22\n0%\nRoyal Slot Gaming\nROYAL\n0%\nSlotxo\nSLOTXO\n0%\nJoker123\nJOKER\n0%\nPlay'n Go\nPLAYNGO\n0%\nSpinGo\nAMBGAMING\n0%\nFachai\nFACHAI\n0%\nAFB1188 (Slot)\nAFB1188_SLOT\n0%\nCQ9 (Slot)\nCQ9\n0%\nYGR\nYGR\n0%\nMannaplay\nMANNA\n0%\nSexy Slot\nSEXY_SLOT\n0%\nPragmatic Play (Slot)\nPRAGMATIC_SLOT\n0%\nOctoplay\nOCTOPLAY\n0%\nMicro Gaming (Slot)\nMICRO\n0%\nA kme lot\nASKMESLOT\n0%\nSpade Gaming\nSPADE\n0%\nRelax Gaming\nRELAX\n0%\nI8\nI8\n0%\nEvoplay\nEV"
+        }
+      ]
+    },
+    {
+      "view": "s1",
+      "label": "แท็บ: คาสิโน",
+      "items": [
+        {
+          "id": "s1-01",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "providers/ui/s1-01"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s1-02",
+          "kind": "icon",
+          "label": "แก้รูป SA Gaming",
+          "images": [
+            "providers/ui/s1-02"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s1-03",
+          "kind": "icon",
+          "label": "SA Gaming",
+          "images": [
+            "providers/ui/s1-03"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s1-04",
+          "kind": "icon",
+          "label": "แก้รูป Sexy Gaming",
+          "images": [
+            "providers/ui/s1-04"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s1-05",
+          "kind": "icon",
+          "label": "Sexy Gaming",
+          "images": [
+            "providers/ui/s1-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s1-06",
+          "kind": "icon",
+          "label": "แก้รูป Dream Gaming",
+          "images": [
+            "providers/ui/s1-06"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s1-07",
+          "kind": "icon",
+          "label": "Dream Gaming",
+          "images": [
+            "providers/ui/s1-07"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s1-08",
+          "kind": "icon",
+          "label": "แก้รูป Pragmatic Play (Live Casino)",
+          "images": [
+            "providers/ui/s1-08"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s1-09",
+          "kind": "switch",
+          "label": "สวิตช์",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s1-card01",
+          "kind": "region",
+          "label": "ค่ายเกม",
+          "images": [
+            "providers/ui/s1-card01"
+          ],
+          "text": "ค่ายเกม\n\nรายชื่อค่ายมาจาก Central และซิงก์อัตโนมัติ — รูปและการเปิดปิดที่ตั้งที่นี่ มีผลเฉพาะแบรนด์เราและอยู่รอดข้ามการซิงก์\n\nสล็อต\nคาสิโน\nกีฬา\nไพ่\nยิงปลา\nคีโน\nหวย\n0%\nSA Gaming\nSAGAME\n0%\nSexy Gaming\nSEXY\n0%\nDream Gaming\nDREAM\n0%\nPragmatic Play (Live Ca ino)\nPRAGMATIC_LIVECASINO\n0%\nMotivation\nCQ9_LIVECASINO\n0%\nWM Ca ino\nWM\n0%\nMicro Gaming (Live Ca ino)\nMICRO_LIVECASINO\n0%\nAllBet\nALLBET\n0%\nPretty Gaming\nPRETTY\n0%\nBig Gaming\nBIGGAME\n0%\nYeebet\nYEEBET\n0%\nBetgame TV\nBETGAME\n0%\nEvolution\nEVOLUTION\n0%\nONCa ino\nONCASINO\n0%\nWinfinity\nWINFINITY\n0%\nVivo Gaming\nVIVO\n0%\nOne Power\nONEPOWER\n\nเปอร์เซ็นต์คือส่ว"
+        }
+      ]
+    },
+    {
+      "view": "s2",
+      "label": "แท็บ: กีฬา",
+      "items": [
+        {
+          "id": "s2-01",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "providers/ui/s2-01"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s2-02",
+          "kind": "icon",
+          "label": "แก้รูป AFB1188",
+          "images": [
+            "providers/ui/s2-02"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s2-03",
+          "kind": "icon",
+          "label": "AFB1188",
+          "images": [
+            "providers/ui/s2-03"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s2-04",
+          "kind": "icon",
+          "label": "แก้รูป AMB sportbook",
+          "images": [
+            "providers/ui/s2-04"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s2-05",
+          "kind": "icon",
+          "label": "AMB sportbook",
+          "images": [
+            "providers/ui/s2-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s2-06",
+          "kind": "icon",
+          "label": "แก้รูป FB Sport",
+          "images": [
+            "providers/ui/s2-06"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s2-07",
+          "kind": "icon",
+          "label": "FB Sport",
+          "images": [
+            "providers/ui/s2-07"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s2-08",
+          "kind": "icon",
+          "label": "Lalika",
+          "images": [
+            "providers/ui/s2-08"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s2-09",
+          "kind": "switch",
+          "label": "สวิตช์",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s2-card01",
+          "kind": "region",
+          "label": "ค่ายเกม",
+          "images": [
+            "providers/ui/s2-card01"
+          ],
+          "text": "ค่ายเกม\n\nรายชื่อค่ายมาจาก Central และซิงก์อัตโนมัติ — รูปและการเปิดปิดที่ตั้งที่นี่ มีผลเฉพาะแบรนด์เราและอยู่รอดข้ามการซิงก์\n\nสล็อต\nคาสิโน\nกีฬา\nไพ่\nยิงปลา\nคีโน\nหวย\n0%\nAFB1188\nAFB1188\n0%\nAMB  portbook\nAMBSPORTBOOK\n0%\nFB Sport\nFB_SPORT\n0%\nLalika\nLALIKA\n0%\nSaba Sport\nSABASPORTS\n0%\nSbobet\nSBO\n0%\nUmbet\nUMBET\n0%\nUfabet+\nUFABET\n0%\nCockfight\nCOCKFIGHT\n0%\nGA28\nGA28\n0%\nAOG\nAOG\n0%\nMuaypakyok\nMUAYPAKYOK\n0%\nTF Gaming\nTFGAME\n\nเปอร์เซ็นต์คือส่วนแบ่งที่เราได้จากยอดได้เสียของค่ายนั้น Central เป็นผู้กำหนด แก้ที่นี่ไม่ได้ · กดที่รูปค่ายเพื่อจัดการรายเกม · กดปุ่มดินสอเพื่อแก้รูปและสถานะของค่าย"
+        }
+      ]
+    },
+    {
+      "view": "s3",
+      "label": "แท็บ: ไพ่",
+      "items": [
+        {
+          "id": "s3-01",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "providers/ui/s3-01"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s3-02",
+          "kind": "icon",
+          "label": "แก้รูป Ambpoker",
+          "images": [
+            "providers/ui/s3-02"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s3-03",
+          "kind": "icon",
+          "label": "Ambpoker",
+          "images": [
+            "providers/ui/s3-03"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s3-04",
+          "kind": "icon",
+          "label": "KingMidas",
+          "images": [
+            "providers/ui/s3-04"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s3-05",
+          "kind": "icon",
+          "label": "Kingpoker",
+          "images": [
+            "providers/ui/s3-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s3-06",
+          "kind": "icon",
+          "label": "แก้รูป KS Game",
+          "images": [
+            "providers/ui/s3-06"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s3-07",
+          "kind": "icon",
+          "label": "KS Game",
+          "images": [
+            "providers/ui/s3-07"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s3-08",
+          "kind": "icon",
+          "label": "แก้รูป Miki Worlds",
+          "images": [
+            "providers/ui/s3-08"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s3-09",
+          "kind": "switch",
+          "label": "สวิตช์",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s3-card01",
+          "kind": "region",
+          "label": "ค่ายเกม",
+          "images": [
+            "providers/ui/s3-card01"
+          ],
+          "text": "ค่ายเกม\n\nรายชื่อค่ายมาจาก Central และซิงก์อัตโนมัติ — รูปและการเปิดปิดที่ตั้งที่นี่ มีผลเฉพาะแบรนด์เราและอยู่รอดข้ามการซิงก์\n\nสล็อต\nคาสิโน\nกีฬา\nไพ่\nยิงปลา\nคีโน\nหวย\n0%\nAmbpoker\nAMBPOKER\n0%\nKingMida \nKINGMAKER\n0%\nKingpoker\nKINGPOKER\n0%\nKS Game\nKSGAME\n0%\nMiki World \nMIKIWORLD\n0%\nMiniluck\nMINILUCK\n\nเปอร์เซ็นต์คือส่วนแบ่งที่เราได้จากยอดได้เสียของค่ายนั้น Central เป็นผู้กำหนด แก้ที่นี่ไม่ได้ · กดที่รูปค่ายเพื่อจัดการรายเกม · กดปุ่มดินสอเพื่อแก้รูปและสถานะของค่าย"
+        }
+      ]
+    },
+    {
+      "view": "s4",
+      "label": "แท็บ: ยิงปลา",
+      "items": [
+        {
+          "id": "s4-01",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "providers/ui/s4-01"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s4-02",
+          "kind": "icon",
+          "label": "แก้รูป Slotxo",
+          "images": [
+            "providers/ui/s4-02"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s4-03",
+          "kind": "icon",
+          "label": "Slotxo",
+          "images": [
+            "providers/ui/s4-03"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s4-04",
+          "kind": "icon",
+          "label": "Fachai",
+          "images": [
+            "providers/ui/s4-04"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s4-05",
+          "kind": "icon",
+          "label": "แก้รูป CQ9 (Slot)",
+          "images": [
+            "providers/ui/s4-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s4-06",
+          "kind": "icon",
+          "label": "CQ9 (Slot)",
+          "images": [
+            "providers/ui/s4-06"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s4-07",
+          "kind": "icon",
+          "label": "YGR",
+          "images": [
+            "providers/ui/s4-07"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s4-08",
+          "kind": "icon",
+          "label": "แก้รูป Spade Gaming",
+          "images": [
+            "providers/ui/s4-08"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s4-09",
+          "kind": "switch",
+          "label": "สวิตช์",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s4-card01",
+          "kind": "region",
+          "label": "ค่ายเกม",
+          "images": [
+            "providers/ui/s4-card01"
+          ],
+          "text": "ค่ายเกม\n\nรายชื่อค่ายมาจาก Central และซิงก์อัตโนมัติ — รูปและการเปิดปิดที่ตั้งที่นี่ มีผลเฉพาะแบรนด์เราและอยู่รอดข้ามการซิงก์\n\nสล็อต\nคาสิโน\nกีฬา\nไพ่\nยิงปลา\nคีโน\nหวย\n0%\nSlotxo\nSLOTXO\n0%\nFachai\nFACHAI\n0%\nCQ9 (Slot)\nCQ9\n0%\nYGR\nYGR\n0%\nSpade Gaming\nSPADE\n0%\nA kmebet\nASKMEBET\n0%\nSimple Play\nSIMPLEPLAY\n0%\nGoldy\nGOLDY\n0%\nFunky Game \nFUNKY\n0%\nJili\nJILI\n0%\nKA Gaming\nKAGAME\n\nเปอร์เซ็นต์คือส่วนแบ่งที่เราได้จากยอดได้เสียของค่ายนั้น Central เป็นผู้กำหนด แก้ที่นี่ไม่ได้ · กดที่รูปค่ายเพื่อจัดการรายเกม · กดปุ่มดินสอเพื่อแก้รูปและสถานะของค่าย"
+        }
+      ]
+    },
+    {
+      "view": "s5",
+      "label": "แท็บ: คีโน",
+      "items": [
+        {
+          "id": "s5-01",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "providers/ui/s5-01"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s5-card01",
+          "kind": "region",
+          "label": "ค่ายเกม",
+          "images": [
+            "providers/ui/s5-card01"
+          ],
+          "text": "ค่ายเกม\n\nรายชื่อค่ายมาจาก Central และซิงก์อัตโนมัติ — รูปและการเปิดปิดที่ตั้งที่นี่ มีผลเฉพาะแบรนด์เราและอยู่รอดข้ามการซิงก์\n\nสล็อต\nคาสิโน\nกีฬา\nไพ่\nยิงปลา\nคีโน\nหวย\n\nยังไม่มีค่ายในหมวดนี้\n\nเปอร์เซ็นต์คือส่วนแบ่งที่เราได้จากยอดได้เสียของค่ายนั้น Central เป็นผู้กำหนด แก้ที่นี่ไม่ได้ · กดที่รูปค่ายเพื่อจัดการรายเกม · กดปุ่มดินสอเพื่อแก้รูปและสถานะของค่าย"
+        }
+      ]
+    },
+    {
+      "view": "s6",
+      "label": "แท็บ: หวย",
+      "items": [
+        {
+          "id": "s6-01",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "providers/ui/s6-01"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s6-card01",
+          "kind": "region",
+          "label": "ค่ายเกม",
+          "images": [
+            "providers/ui/s6-card01"
+          ],
+          "text": "ค่ายเกม\n\nรายชื่อค่ายมาจาก Central และซิงก์อัตโนมัติ — รูปและการเปิดปิดที่ตั้งที่นี่ มีผลเฉพาะแบรนด์เราและอยู่รอดข้ามการซิงก์\n\nสล็อต\nคาสิโน\nกีฬา\nไพ่\nยิงปลา\nคีโน\nหวย\n\nยังไม่มีค่ายในหมวดนี้\n\nเปอร์เซ็นต์คือส่วนแบ่งที่เราได้จากยอดได้เสียของค่ายนั้น Central เป็นผู้กำหนด แก้ที่นี่ไม่ได้ · กดที่รูปค่ายเพื่อจัดการรายเกม · กดปุ่มดินสอเพื่อแก้รูปและสถานะของค่าย"
+        }
+      ]
+    }
+  ]
+}

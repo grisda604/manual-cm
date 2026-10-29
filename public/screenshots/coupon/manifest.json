@@ -1,0 +1,16 @@
+{
+  "slug": "coupon",
+  "path": "/coupon",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-10-27T07:54:09.792Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "รายงาน",
+      "kind": "link",
+      "href": "/coupon/report"
+    }
+  ]
+}

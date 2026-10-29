@@ -1,0 +1,22 @@
+{
+  "slug": "cashback",
+  "path": "/commissions/cashback",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-10-27T07:53:02.788Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "คืนยอดเล่น",
+      "kind": "link",
+      "href": "/commissions/rolling"
+    },
+    {
+      "key": "s2",
+      "label": "ตั้งค่า",
+      "kind": "link",
+      "href": "/commissions/settings"
+    }
+  ]
+}

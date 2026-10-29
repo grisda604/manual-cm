@@ -1,0 +1,82 @@
+{
+  "slug": "banners",
+  "capturedAt": "2026-10-27T13:28:14.961Z",
+  "views": [
+    {
+      "view": "index",
+      "label": "หน้าหลัก",
+      "items": [
+        {
+          "id": "index-01",
+          "kind": "select",
+          "label": "กรองตามสถานะ",
+          "images": [
+            "banners/ui/index-01"
+          ],
+          "text": "ทุกสถานะ | เปิด | ปิด",
+          "options": [
+            "ทุกสถานะ",
+            "เปิด",
+            "ปิด"
+          ]
+        },
+        {
+          "id": "index-02",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "banners/ui/index-02"
+          ],
+          "text": "10 | 20 | 50 | 100",
+          "options": [
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "index-03",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-04",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-05",
+          "kind": "action",
+          "label": "เพิ่มแบนเนอร์",
+          "images": [
+            "banners/ui/index-05-dialog",
+            "banners/ui/index-05-zoom",
+            "banners/ui/index-05-sel1",
+            "banners/ui/index-05-sel2",
+            "banners/ui/index-05-sel3"
+          ],
+          "text": "- dialog \"เพิ่มแบนเนอร์\":\n  - banner:\n    - heading \"เพิ่มแบนเนอร์\" [level=2]\n    - paragraph: ภาพสไลด์ที่หน้าแรกของเว็บผู้เล่น เรียงตามลำดับจากน้อยไปมาก\n  - group:\n    - text: ชื่อ\n    - textbox \"ชื่อ\"\n  - group:\n    - text: ภาพเดสก์ท็อป\n    - button \"คำอธิบาย\"\n    - button \"อัปโหลดรูป\"\n    - button \"เลือกจากคลัง\"\n    - text: หรือลากรูปมาวาง\n    - paragraph: JPG, PNG, GIF, WebP · ไม่เกิน 5MB · แนะนำ 1200×500\n    - text: อัปโหลดเข้าหมวด\n    - combobox \"หมวดที่อัปโหลดเข้า\": แบนเนอร์\n  - group:\n    - text: ภาพมือถือ\n    - button \"คำอธิบาย\"\n    - button \"อัปโหลดรูป\"\n    - button \"เลือกจากคลัง\"\n    - text: หรือลากรูปมาวาง\n    - paragraph: JPG, PNG, GIF, WebP · ไม่เกิน 5MB · แนะนำ 1200×500\n    - text: อัปโหลดเข้าหมวด\n    - combobox \"หมวดที่อัปโหลดเข้า\": แบนเนอร์\n  - paragraph: ไม่ใส่รูปมือถือ ระบบจะใช้รูปเดสก์ท็อปแทน\n  - group:\n    - text: ลำดับ\n    - button \"คำอธิบาย\"\n    - spinbutton \"ลำดับ คำอธิบาย\": \"0\"\n  - group:\n    - text: ลิงก์\n    - button \"คำอธิบาย\"\n    - tablist:\n      - tab \"หน้าในเว็บ\" [selected]\n      - tab \"หน้าต่าง\"\n      - tab \"ค่ายเกม\"\n      - tab \"เกม\"\n      - tab \"โปรโมชัน\"\n      - tab \"ประกาศ\"\n      - tab \"ช่องทางติดต่อ\"\n      - tab \"ลิงก์ภายนอก\"\n    - group:\n      - text: หน้า\n      - combobox: เลือกหน้า\n    - paragraph: ยังไม่ได้เลือกปลายทาง\n  - group:\n    - switch \"เปิดแสดงที่หน้าแรก\" [checked]\n    - text: เปิดแสดงที่หน้าแรก\n  - button \"ยกเลิก\"\n  - button \"เพิ่มแบนเนอร์\"\n  - button \"Close\"",
+          "options": [
+            "หมวดที่อัปโหลดเข้า: ไม่มีหมวด | VIP | กิจกรรม | เกม | ช่องทางสมัคร | แชท | ตั้งค่าเว็บ | แบนเนอร์ | ป็อปอัพ | โปรโมชั่น | ร้านค้าเพชร | วงล้อเสี่ยงโชค",
+            "หมวดที่อัปโหลดเข้า: ไม่มีหมวด | VIP | กิจกรรม | เกม | ช่องทางสมัคร | แชท | ตั้งค่าเว็บ | แบนเนอร์ | ป็อปอัพ | โปรโมชั่น | ร้านค้าเพชร | วงล้อเสี่ยงโชค",
+            "เลือกหน้า: ล็อบบี้ | คาสิโน | สล็อต | ยิงปลา | กีฬา | ไพ่ | หวย | กงล้อนำโชค | ประกาศ | ช่วยเหลือ | ประวัติธุรกรรม"
+          ]
+        },
+        {
+          "id": "index-card01",
+          "kind": "region",
+          "label": "รายการแบนเนอร์",
+          "images": [
+            "banners/ui/index-card01"
+          ],
+          "text": "รายการแบนเนอร์\nรีเฟรช\nเพิ่มแบนเนอร์\nทุกสถานะ\nลำดับ\n\tภาพ\t\nชื่อ\n\tลิงก์\t\nสถานะ\n\t\nแก้ไขล่าสุด\n\t\nยังไม่มีแบนเนอร์\n0-0 of 0\n20"
+        }
+      ]
+    }
+  ]
+}

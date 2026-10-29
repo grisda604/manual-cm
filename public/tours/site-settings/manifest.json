@@ -1,0 +1,61 @@
+{
+  "id": "site-settings",
+  "title": "ตั้งค่าขั้นสูง: SEO, Analytics, ช่องทางติดต่อ, ปิดปรับปรุง",
+  "docs": "/docs/site-settings",
+  "themes": [
+    "dark",
+    "light"
+  ],
+  "capturedAt": "2026-10-27T12:05:32.319Z",
+  "steps": [
+    {
+      "n": 1,
+      "title": "SEO",
+      "description": "ชื่อเว็บ คำอธิบาย และรูปที่แสดงเมื่อแชร์ลิงก์หรือค้นหาเจอ",
+      "tips": [
+        "**ชื่อเว็บ**: ใช้ต่อท้ายชื่อแต่ละหน้า และเป็นชื่อหน้าแรกเมื่อไม่ได้ตั้ง Meta title",
+        "**Canonical URL**: โดเมนหลักของเว็บ เช่น https://cosmic.example.com เว้นว่างได้ สูงสุด 500 ตัวอักษร"
+      ],
+      "image": "01.png"
+    },
+    {
+      "n": 2,
+      "title": "Meta title / Meta description",
+      "description": "",
+      "tips": [
+        "**Meta title**: ชื่อหน้าแรกที่ Google และแท็บเบราว์เซอร์แสดง **ไม่เกิน 120 ตัวอักษร**",
+        "**Meta description**: คำอธิบายใต้ชื่อเว็บในผลค้นหาและตอนแชร์ลิงก์ **ไม่เกิน 300 ตัวอักษร**",
+        "**Keywords**: คั่นด้วยจุลภาค เช่น สล็อต, คาสิโน, หวย"
+      ],
+      "image": "02.png"
+    },
+    {
+      "n": 3,
+      "title": "Analytics",
+      "description": "เชื่อม Google Analytics / Facebook Pixel / Tag Manager",
+      "tips": [],
+      "image": "03.png"
+    },
+    {
+      "n": 4,
+      "title": "ช่องทางติดต่อ",
+      "description": "เบอร์โทร LINE และช่องทางติดต่อที่แสดงบนหน้าเว็บ",
+      "tips": [],
+      "image": "04.png"
+    },
+    {
+      "n": 5,
+      "title": "ปิดปรับปรุง",
+      "description": "เปิดโหมดปิดปรับปรุงเว็บชั่วคราว พร้อมข้อความแจ้งลูกค้า",
+      "tips": [],
+      "image": "05.png"
+    },
+    {
+      "n": 6,
+      "title": "โหมดปิดปรับปรุง",
+      "description": "เปิดใช้เฉพาะช่วงที่ต้องปิดระบบจริง ๆ เพราะลูกค้าจะเข้าเว็บไม่ได้ทั้งหมด",
+      "tips": [],
+      "image": "06.png"
+    }
+  ]
+}

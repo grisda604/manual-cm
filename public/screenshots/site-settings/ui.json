@@ -1,0 +1,137 @@
+{
+  "slug": "site-settings",
+  "capturedAt": "2026-10-27T13:29:37.311Z",
+  "views": [
+    {
+      "view": "index",
+      "label": "หน้าหลัก",
+      "items": [
+        {
+          "id": "index-02",
+          "kind": "select",
+          "label": "หมวดที่อัปโหลดเข้า",
+          "images": [
+            "site-settings/ui/index-02"
+          ],
+          "text": "ไม่มีหมวด | VIP | กิจกรรม | เกม | ช่องทางสมัคร | แชท | ตั้งค่าเว็บ | แบนเนอร์ | ป็อปอัพ | โปรโมชั่น | ร้านค้าเพชร | วงล้อเสี่ยงโชค",
+          "options": [
+            "ไม่มีหมวด",
+            "VIP",
+            "กิจกรรม",
+            "เกม",
+            "ช่องทางสมัคร",
+            "แชท",
+            "ตั้งค่าเว็บ",
+            "แบนเนอร์",
+            "ป็อปอัพ",
+            "โปรโมชั่น",
+            "ร้านค้าเพชร",
+            "วงล้อเสี่ยงโชค"
+          ]
+        },
+        {
+          "id": "index-03",
+          "kind": "action",
+          "label": "ตั้งค่าเว็บ",
+          "images": [],
+          "text": "ไม่มีหน้าต่างเปิดขึ้น"
+        },
+        {
+          "id": "index-04",
+          "kind": "hover",
+          "label": "คำอธิบาย",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-card01",
+          "kind": "region",
+          "label": "SEO",
+          "images": [
+            "site-settings/ui/index-card01"
+          ],
+          "text": "SEO\n\nชื่อเว็บ คำอธิบาย และรูปที่แสดงเมื่อแชร์ลิงก์หรือค้นหาเจอ\n\nชื่อเว็บ\nMeta title\n\n0 / 120\n\nMeta de cription\n\n0 / 300\n\nKeyword \nCanonical URL\nลิงก์นโยบายความเป็นส่วนตัว\nรูปตอนแชร์ลิงก์ (og:image)\nอัปโหลดรูป\nเลือกจากคลัง\nหรือลากรูปมาวาง\n\nJPG, PNG, GIF, WebP · ไม่เกิน 5MB · แนะนำ 1200×630\n\nอัปโหลดเข้าหมวด\nตั้งค่าเว็บ\nFavicon\n\nJPG, PNG, GIF, WebP, ICO · ไม่เกิน 5MB\n\nอัปโหลดเข้าหมวด\nตั้งค่าเว็บ"
+        }
+      ]
+    },
+    {
+      "view": "s1",
+      "label": "เมนูย่อย: Analytics",
+      "items": [
+        {
+          "id": "s1-01",
+          "kind": "hover",
+          "label": "คำอธิบาย",
+          "images": [
+            "site-settings/ui/s1-01"
+          ],
+          "text": "Measurement ID เช่น G-ABC123XYZ"
+        },
+        {
+          "id": "s1-card01",
+          "kind": "region",
+          "label": "Analytics",
+          "images": [
+            "site-settings/ui/s1-card01"
+          ],
+          "text": "Analytic \n\nใส่แค่รหัส เว็บผู้เล่นสร้างโค้ดติดตามเอง · เว้นว่าง = ปิด\n\nGTM ใส่  cript อะไรก็ได้ลงเว็บผู้เล่น จึงแก้ได้เฉพาะ Super Admin เว็บจะโหลด  cript ได้จาก Google และ Facebook เท่านั้น\nGoogle Analytic  4\nGoogle Tag Manager\nFacebook Pixel"
+        }
+      ]
+    },
+    {
+      "view": "s2",
+      "label": "เมนูย่อย: ช่องทางติดต่อ",
+      "items": [
+        {
+          "id": "s2-01",
+          "kind": "action",
+          "label": "เพิ่มช่องทาง (0/10)",
+          "images": [],
+          "text": "ไม่มีหน้าต่างเปิดขึ้น"
+        },
+        {
+          "id": "s2-card01",
+          "kind": "region",
+          "label": "ช่องทางติดต่อ",
+          "images": [
+            "site-settings/ui/s2-card01"
+          ],
+          "text": "ช่องทางติดต่อ\n\nแสดงบนเว็บผู้เล่นตามลำดับนี้ สูงสุด 10 ช่องทาง · ใส่แค่ ID เบอร์ หรืออีเมล ระบบสร้างลิงก์ให้เอง\n\nLINE\nพิมพ์เอง\n\nใส่ชื่อที่แสดง 1 ถึง 50 ตัวอักษร\n\nเพิ่มช่องทาง (1/10)"
+        }
+      ]
+    },
+    {
+      "view": "s3",
+      "label": "เมนูย่อย: ปิดปรับปรุง",
+      "items": [
+        {
+          "id": "s3-01",
+          "kind": "switch",
+          "label": "ปิดเว็บเพื่อปรับปรุง",
+          "images": [
+            "site-settings/ui/s3-01"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s3-02",
+          "kind": "hover",
+          "label": "คำอธิบาย",
+          "images": [
+            "site-settings/ui/s3-02"
+          ],
+          "text": "ข้อความธรรมดาที่ผู้เล่นเห็นบนหน้าปิดปรับปรุง ไม่รองรับ HTML"
+        },
+        {
+          "id": "s3-card01",
+          "kind": "region",
+          "label": "ปิดปรับปรุง",
+          "images": [
+            "site-settings/ui/s3-card01"
+          ],
+          "text": "ปิดปรับปรุง\n\nเปิดแล้วผู้เล่นทุกคนจะเห็นหน้าปิดปรับปรุงแทนเว็บ\n\nปิดเว็บเพื่อปรับปรุง\nข้อความ\n\n0 / 500"
+        }
+      ]
+    }
+  ]
+}

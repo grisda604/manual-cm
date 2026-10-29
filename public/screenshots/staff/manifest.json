@@ -1,0 +1,38 @@
+{
+  "slug": "staff",
+  "path": "/staff",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-10-27T07:50:26.989Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "วัน",
+      "kind": "tab"
+    },
+    {
+      "key": "s2",
+      "label": "เดือน",
+      "kind": "tab"
+    },
+    {
+      "key": "s3",
+      "label": "การเข้างาน",
+      "kind": "link",
+      "href": "/staff/attendance"
+    },
+    {
+      "key": "s4",
+      "label": "แผนก & ทีม",
+      "kind": "link",
+      "href": "/staff/org"
+    },
+    {
+      "key": "s5",
+      "label": "ตั้งค่ากะ",
+      "kind": "link",
+      "href": "/staff/shifts"
+    }
+  ]
+}

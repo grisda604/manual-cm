@@ -1,0 +1,304 @@
+{
+  "slug": "admins",
+  "capturedAt": "2026-10-29T06:31:22.642Z",
+  "views": [
+    {
+      "view": "index",
+      "label": "หน้าหลัก",
+      "items": [
+        {
+          "id": "index-01",
+          "kind": "select",
+          "label": "แผนก",
+          "images": [
+            "admins/ui/index-01"
+          ],
+          "text": "ทุกแผนก | ฝ่ายดูแลลูกค้า (เดโม่) | ฝ่ายการเงิน (เดโม่)",
+          "options": [
+            "ทุกแผนก",
+            "ฝ่ายดูแลลูกค้า (เดโม่)",
+            "ฝ่ายการเงิน (เดโม่)"
+          ]
+        },
+        {
+          "id": "index-02",
+          "kind": "select",
+          "label": "ทีม",
+          "images": [
+            "admins/ui/index-02"
+          ],
+          "text": "ทุกทีม | Team A | Team B | ทีมการเงิน",
+          "options": [
+            "ทุกทีม",
+            "Team A",
+            "Team B",
+            "ทีมการเงิน"
+          ]
+        },
+        {
+          "id": "index-03",
+          "kind": "select",
+          "label": "กะวันนี้",
+          "images": [
+            "admins/ui/index-03"
+          ],
+          "text": "ทุกกะ (วันนี้) | เช้า | บ่าย | ดึก | หยุดวันนี้ | ไม่มีกะวันนี้",
+          "options": [
+            "ทุกกะ (วันนี้)",
+            "เช้า",
+            "บ่าย",
+            "ดึก",
+            "หยุดวันนี้",
+            "ไม่มีกะวันนี้"
+          ]
+        },
+        {
+          "id": "index-04",
+          "kind": "menu",
+          "label": "เมนูจัดการ",
+          "images": [
+            "admins/ui/index-04"
+          ],
+          "text": "ดูรายละเอียดและประวัติ | แก้ไข | จัดการสิทธิ์ | รีเซ็ตรหัสผ่าน",
+          "options": [
+            "ดูรายละเอียดและประวัติ",
+            "แก้ไข",
+            "จัดการสิทธิ์",
+            "รีเซ็ตรหัสผ่าน"
+          ]
+        },
+        {
+          "id": "index-05",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "admins/ui/index-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-06",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-07",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-08",
+          "kind": "action",
+          "label": "เพิ่มแอดมิน",
+          "images": [
+            "admins/ui/index-08-dialog",
+            "admins/ui/index-08-zoom",
+            "admins/ui/index-08-sel1"
+          ],
+          "text": "- dialog \"เพิ่มแอดมิน\":\n  - banner:\n    - heading \"เพิ่มแอดมิน\" [level=2]\n    - paragraph: แอดมินใหม่จะต้องตั้งค่า 2FA ในการเข้าสู่ระบบครั้งแรก\n  - group:\n    - text: ชื่อผู้ใช้\n    - textbox \"ชื่อผู้ใช้\":\n      - /placeholder: เช่น somchai01\n  - group:\n    - text: ชื่อ-นามสกุล\n    - textbox \"ชื่อ-นามสกุล\":\n      - /placeholder: ชื่อที่แสดงในระบบ\n  - group:\n    - text: รหัสผ่าน\n    - textbox \"รหัสผ่าน\":\n      - /placeholder: อย่างน้อย 8 ตัวอักษร\n  - group:\n    - text: สิทธิ์เริ่มต้น\n    - combobox \"สิทธิ์เริ่มต้น\": ยังไม่กำหนด\n  - paragraph: คุณให้ได้เฉพาะสิทธิ์ที่ตัวเองมีอยู่ ส่วนที่เกินจะถูกปฏิเสธและบัญชีจะถูกสร้างไว้โดยยังไม่มีสิทธิ์\n  - button \"ยกเลิก\"\n  - button \"บันทึก\"\n  - button \"Close\"",
+          "options": [
+            "ยังไม่กำหนด: ยังไม่กำหนด | ใช้ชุดสิทธิ์ | คัดลอกจากแอดมินคนอื่น"
+          ]
+        },
+        {
+          "id": "index-card01",
+          "kind": "region",
+          "label": "รายชื่อแอดมิน",
+          "images": [
+            "admins/ui/index-card01"
+          ],
+          "text": "รายชื่อแอดมิน\nเพิ่มแอดมิน\nทุกแผนก\nทุกทีม\nทุกกะ (วันนี้)\nวันที่\tชื่อผู้ใช้\tชื่อ\tแผนก\tทีม\tกะวันนี้\tสถานะ\t2FA\tเข้าสู่ระบบล่าสุด\tIP ล่าสุด\tที่มาของสิทธิ์\t\n28 ต.ค. 2569 00:23:14\t\ndemo0\nSuper\nสร้างโดยสายบน\n\t\ndemo0\n\t—\t\n—\n\t—\t\nปกติ\n\tรอยืนยัน\t\n—\nยังไม่เคยเข้าสู่ระบบ\n\t—\t—\t\n\n27 ต.ค. 2569 02:15:07\t\ncmowner\nSuper\nสร้างโดยสายบน\n\t\nCM Owner\n\t—\t\n—\n\t—\t\nปกติ\n\tยืนยันแล้ว\t\n27 ต.ค. 2569 02:17:39\nเข้าสู่ระบบ 1 ครั้ง\n\t•••.•••.•••.•••\t—\t\n\n13 ก.ย. 2569 09:00:00\t\ndemo. taff08\n\t\nปกรณ์ เรืองศรี\n\tฝ่ายการเงิน (เดโม่)\t\nทีมการเงิน\nหัวหน้าทีม\n\tเช้า\t\nปกติ\n\tยังไม่ตั้งค่า\t\n—\nยังไม่เคยเข้าสู่ระบบ\n\t—\t—\t\n\n13 ก.ย. 2569 09:00:00\t\ndemo."
+        }
+      ]
+    },
+    {
+      "view": "s1",
+      "label": "เมนูย่อย: ชุดสิทธิ์",
+      "items": [
+        {
+          "id": "s1-01",
+          "kind": "menu",
+          "label": "เมนูจัดการ",
+          "images": [
+            "admins/ui/s1-01"
+          ],
+          "text": "แก้ไข | ลบ",
+          "options": [
+            "แก้ไข",
+            "ลบ"
+          ]
+        },
+        {
+          "id": "s1-02",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "admins/ui/s1-02"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s1-03",
+          "kind": "action",
+          "label": "สร้างชุดสิทธิ์",
+          "images": [
+            "admins/ui/s1-03-dialog",
+            "admins/ui/s1-03-zoom"
+          ],
+          "text": "- dialog \"สร้างชุดสิทธิ์\":\n  - banner:\n    - heading \"สร้างชุดสิทธิ์\" [level=2]\n    - paragraph: ใช้กำหนดสิทธิ์ให้แอดมินหลายคนได้ในคลิกเดียว\n  - group:\n    - text: ชื่อชุดสิทธิ์\n    - textbox \"ชื่อชุดสิทธิ์\":\n      - /placeholder: เช่น ฝ่ายซัพพอร์ต\n  - group:\n    - text: คำอธิบาย\n    - textbox \"คำอธิบาย\":\n      - /placeholder: อธิบายสั้น ๆ ว่าใช้กับใคร\n  - heading \"ผู้ใช้งาน\" [level=3]\n  - button \"เลือกทั้งหมวด\"\n  - checkbox \"USER_ADVANCE View full user data (phone, bank account)\"\n  - text: USER_ADVANCE View full user data (phone, bank account)\n  - checkbox \"USER_EDIT Create/edit/delete users\"\n  - text: USER_EDIT Create/edit/delete users\n  - checkbox \"USER_READ View user data (sensitive data masked)\"\n  - text: USER_READ View user data (sensitive data masked)\n  - heading \"แอดมิน\" [level=3]\n  - button \"เลือกทั้งหมวด\"\n  - checkbox \"ADMIN_EDIT จัดการแอดมิน สิทธิ์ ประวัติการใช้งาน และเครื่องมือระบบ\"\n  - text: ADMIN_EDIT จัดการแอดมิน สิทธิ์ ประวัติการใช้งาน และเครื่องมือระบบ\n  - heading \"ธนาคาร\" [level=3]\n  - button \"เลือกทั้งหมวด\"\n  - checkbox \"BANK_ADVANCE View full bank account numbers, and players' phone, bank number and holder name on bank deposit/withdrawal screens\"\n  - text: BANK_ADVANCE View full bank account numbers, and players' phone, bank number and holder name on bank deposit/withdrawal screens\n  - checkbox \"BANK_EDIT Create/edit/delete account, manage balance\"\n  - text: BANK_EDIT Create/edit/delete account, manage balance\n  - checkbox \"BANK_READ View bank account data (account number masked)\"\n  - text: BANK_READ View bank account data (account number masked)\n  - heading \"รายการธุรกรรม\" [level=3]\n  - button \"เลือกทั้งหมวด\"\n  - checkbox \"TRANSACTION_ADVANCE View full transaction data\"\n  - text: TRANSACTION_ADVANCE View full transaction data\n  - checkbox \"TRANSACTION_EDIT Create transaction, approve/reject\"\n  - text: TRANSACTION_EDIT Create transaction, approve/reject\n  - checkbox \"TRANSACTION_READ View transaction data (sensitive data masked)\"\n  - text: TRANSACTION_READ View transaction data (sensitive data masked)\n  - heading \"ช่องทาง\" [level=3]\n  - button \"เลือกทั้งหมวด\"\n  - checkbox \"CHANNEL_EDIT Create/edit/delete channel\"\n  - text: CHANNEL_EDIT Create/edit/delete channel\n  - checkbox \"CHANNEL_READ View channel data\"\n  - text: CHANNEL_READ View channel data\n  - heading \"กลุ่มผู้เล่น\" [level=3]\n  - button \"เลือกทั้งหมวด\"\n  - checkbox \"DEEP_TIER_EDIT Edit deep tier rules\"\n  - text: DEEP_TIER_EDIT Edit deep tier rules\n  - checkbox \"DEEP_TIER_READ View deep tiers, player stats and tier history\"\n  - text: DEEP_TIER_READ View deep tiers, player stats and tier history\n  - heading \"ผู้เล่น\" [level=3]\n  - button \"เลือกทั้งหมวด\"\n  - checkbox \"PLAYER_POOL_PIN Pin a player to a deposit pool\"\n  - text: PLAYER_POOL_PIN Pin a player to a deposit pool\n  - heading \"ACTIVITY\" [level=3]\n  - button \"เลือกทั้งหมวด\"\n  - checkbox \"ACTIVITY_EDIT Create/edit activities, score, pay, reverse\"\n  - text: ACTIVITY_EDIT Create/edit activities, score, pay, reverse\n  - checkbox \"ACTIVITY_READ View activities, predictions and awards\"\n  - text: ACTIVITY_READ View activities, predictions and awards\n  - heading \"ป็อปอัพ\" [level=3]\n  - button \"เลือกทั้งหมวด\"\n  - checkbox \"ANNOUNCEMENT_EDIT Create/edit/delete announcements\"\n  - text: ANNOUNCEMENT_EDIT Create/edit/delete announcements\n  - checkbox \"ANNOUNCEMENT_READ View announcement data\"\n  - text: ANNOUNCEMENT_READ View announcement data\n  - heading \"AUDIT\" [level=3]\n  - button \"เลือกทั้งหมวด\"\n  - checkbox \"AUDIT_READ View the admin data-access log (who read which personal and financial data)\"\n  - text: AUDIT_READ View the admin data-access log (who read which personal and financial data)\n  - heading \"ภาพแบนเนอร์\" [level=3]\n  - button \"เลือกทั้งหมวด\"\n  - checkbox \"BANNER_EDIT Create/edit/delete banners\"\n  - text: BANNER_EDIT Create/edit/delete banners\n  - checkbox \"BANNER_READ View banner data\"\n  - text: BANNER_READ View banner data\n  - heading \"แชท\" [level=3]\n  - button \"เลือกทั้งหมวด\"\n  - checkbox \"CHAT_EDIT Reply, assign, and change chat status\"\n  - text: CHAT_EDIT Reply, assign, and change chat status\n  - checkbox \"CHAT_READ View chat conversations and messages\"\n  - text: CHAT_READ View chat conversations and messages\n  - checkbox \"CHAT_QA_EDIT Review any chat ticket against the QA rubric and edit any review\"\n  - text: CHAT_QA_EDIT Review any chat ticket against the QA rubric and edit any review\n  - checkbox \"CHAT_KPI_READ View every chat admin's KPIs, the ranking and the weekly reports\"\n  - text: CHAT_KPI_READ View every chat admin's KPIs, the ranking and the weekly reports\n  - heading \"CHECKIN\" [level=3]\n  - button \"เลือกทั้งหมวด\"\n  - checkbox \"CHECKIN_EDIT Change check-in settings, prizes and milestones\"\n  - text: CHECKIN_EDIT Change check-in settings, prizes and milestones\n  - checkbox \"CHECKIN_READ View check-in settings, milestones and records\"\n  - text: CHECKIN_READ View check-in settings, milestones and records\n  - heading \"COMMISSION\" [level=3]\n  - button \"เลือกทั้งหมวด\"\n",
+          "options": []
+        },
+        {
+          "id": "s1-card01",
+          "kind": "region",
+          "label": "รายการชุดสิทธิ์",
+          "images": [
+            "admins/ui/s1-card01"
+          ],
+          "text": "รายการชุดสิทธิ์\n\nกำหนดสิทธิ์เป็นชุด แล้วนำไปใช้กับแอดมินได้ในคลิกเดียว\n\nสร้างชุดสิทธิ์\nชื่อชุดสิทธิ์\tคำอธิบาย\tจำนวนสิทธิ์\tสถานะ\t\n\nManager\nระบบ\n\tผู้จัดการ - ดูได้ทุกอย่าง แก้ไขได้บางส่วน\t28 สิทธิ์\tใช้งาน\t\n\n\nMarketing\nระบบ\n\tทีมการตลาด - จัดการโปรโมชั่น, banner , coupon \t14 สิทธิ์\tใช้งาน\t\n\n\nOperator\nระบบ\n\tพนักงาน - จัดการ tran action  และ u er \t10 สิทธิ์\tใช้งาน\t\n\n\nSuper Admin\nระบบ\n\tสิทธิ์สูงสุด - เข้าถึงได้ทุกฟังก์ชัน\t47 สิทธิ์\tใช้งาน\t\n\n\nViewer\nระบบ\n\tผู้ดู - ดูได้อย่างเดียว ไม่สามารถแก้ไข\t14 สิทธิ์\tใช้งาน\t"
+        }
+      ]
+    },
+    {
+      "view": "s2",
+      "label": "เมนูย่อย: ผู้ที่เข้าสู่ระบบ",
+      "items": [
+        {
+          "id": "s2-01",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "admins/ui/s2-01"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s2-02",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s2-03",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s2-card01",
+          "kind": "region",
+          "label": "รายชื่อแอดมินที่เข้าสู่ระบบ",
+          "images": [
+            "admins/ui/s2-card01"
+          ],
+          "text": "รายชื่อแอดมินที่เข้าสู่ระบบ\nแอดมิน\n\tเข้าสู่ระบบเมื่อ\n\tใช้งานล่าสุด\n\tหมดอายุ\tIP\tอุปกรณ์\t\n\ncmnova\nSuper\n(คุณ)\ncmnova\n\t29 ต.ค. 2569 13:29:35\tขณะนี้\t30 ต.ค. 2569 13:29:35\t•••.•••.•••.•••\tChrome 156 · Window \t\nบังคับออกจากระบบ\n1-1 จาก 1\n1"
+        }
+      ]
+    },
+    {
+      "view": "s3",
+      "label": "เมนูย่อย: บันทึกการทำงาน",
+      "items": [
+        {
+          "id": "s3-01",
+          "kind": "select",
+          "label": "รหัสการกระทำ",
+          "images": [
+            "admins/ui/s3-01"
+          ],
+          "text": "ทั้งหมด | เข้าสู่ระบบและรหัสผ่าน | เข้าสู่ระบบสำเร็จ | admin.login | เข้าสู่ระบบไม่สำเร็จ | admin.login_failed | ออกจากระบบ | admin.logout | เปลี่ยนรหัสผ่านของตัวเอง | admin.change_password | เปลี่ยนรหัสผ่านของตัวเองไม่สำเร็จ | admin.change_password_refused | แอดมิน | สร้างแอดมินใหม่ | admin.create | แก้ไขข้อมูลแอดมิน | admin.update | เปลี่ยนสถานะแอดมิน | admin.toggle_status | รีเซ็ตรหัสผ่านแอดมิน | admin.reset_password | รีเซ็ต 2FA แอดมิน | admin.reset_2fa | ปลดล็อคบัญชีแอดมิน | admin.unlock_account | บังคับแอดมินออกจากระบบ | admin.force_sign_out | กำหนดสิทธิ์แอดมิน | admin.permission.set | พนักงาน | เพิ่มแผนก | admin.staff.department.create | แก้ไขแผนก | admin.staff.department.update | เพิ",
+          "options": [
+            "ทั้งหมด",
+            "เข้าสู่ระบบสำเร็จ admin.login",
+            "เข้าสู่ระบบไม่สำเร็จ admin.login_failed",
+            "ออกจากระบบ admin.logout",
+            "เปลี่ยนรหัสผ่านของตัวเอง admin.change_password",
+            "เปลี่ยนรหัสผ่านของตัวเองไม่สำเร็จ admin.change_password_refused",
+            "สร้างแอดมินใหม่ admin.create",
+            "แก้ไขข้อมูลแอดมิน admin.update",
+            "เปลี่ยนสถานะแอดมิน admin.toggle_status",
+            "รีเซ็ตรหัสผ่านแอดมิน admin.reset_password",
+            "รีเซ็ต 2FA แอดมิน admin.reset_2fa",
+            "ปลดล็อคบัญชีแอดมิน admin.unlock_account",
+            "บังคับแอดมินออกจากระบบ admin.force_sign_out",
+            "กำหนดสิทธิ์แอดมิน admin.permission.set",
+            "เพิ่มแผนก admin.staff.department.create",
+            "แก้ไขแผนก admin.staff.department.update",
+            "เพิ่มทีม admin.staff.team.create",
+            "แก้ไขทีม admin.staff.team.update",
+            "ตั้งขั้นต่ำคนต่อกะของทีม admin.staff.team.minimums",
+            "ตั้งทีมของพนักงาน admin.staff.member.set",
+            "เพิ่มหัวหน้าทีม admin.staff.lead.add",
+            "นำหัวหน้าทีมออก admin.staff.lead.remove",
+            "เพิ่มกะงาน admin.staff.shift.create",
+            "แก้ไขกะงาน admin.staff.shift.update",
+            "ตั้งเวลากะใหม่ admin.staff.shift.version",
+            "ตั้งตารางประจำ admin.staff.schedule.set",
+            "แก้กะรายวัน admin.staff.override.set",
+            "ลบการแก้กะรายวัน admin.staff.override.remove",
+            "สลับกะ admin.staff.override.swap",
+            "แก้ไขการตั้งค่าการเข้างาน admin.staff.settings.update",
+            "แก้ไขการตั้งค่า KPI แชท admin.chat_kpi.settings.update",
+            "ประเมิน ticket (QA) admin.chat_qa.review",
+            "แก้ผลประเมิน ticket (QA) admin.chat_qa.update",
+            "ส่งรายงาน KPI แชทเข้า Telegram admin.chat_kpi.report.telegram",
+            "แก้ไขข้อมูลผู้ใช้ admin.user.update",
+            "รีเซ็ตรหัสผ่านผู้ใช้ admin.user.reset_password",
+            "ล้างเทิร์นโอเวอร์ฝากของผู้ใช้ admin.user.deposit_turnover_clear",
+            "ปักหมุดผู้ใช้เข้ากลุ่มรับฝาก admin.user.pool_pin.set",
+            "ถอนหมุดผู้ใช้จากกลุ่มรับฝาก admin.user.pool_pin.delete",
+            "ปิดกลุ่มรับฝากเพราะลบกลุ่มผู้เล่นจนไม่เหลือ admin.deposit_pool.closed_by_tier_delete"
+          ]
+        },
+        {
+          "id": "s3-02",
+          "kind": "date",
+          "label": "เลือกวันที่",
+          "images": [
+            "admins/ui/s3-02",
+            "admins/ui/s3-02-range"
+          ],
+          "text": "ตุลาคม 2026 | อา. | จ. | อ. | พ. | พฤ. | ศ. | ส. | 27 | 28 | 29 | 30 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | พฤศจิกายน 2026 | อา. | จ. | อ. | พ. | พฤ. | ศ. | ส. | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 1 | 2 | 3 | 4 | 5 | ยกเลิก | ยืนยัน | (ทดลองเลือกช่วงวันที่ 10–18 โดยไม่กดยืนยัน)"
+        },
+        {
+          "id": "s3-03",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "admins/ui/s3-03"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s3-04",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s3-05",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s3-card01",
+          "kind": "region",
+          "label": "บันทึกการทำงานของแอดมิน",
+          "images": [
+            "admins/ui/s3-card01"
+          ],
+          "text": "บันทึกการทำงานของแอดมิน\nทั้งหมด\nเปิดปฏิทิน\nเวลา\n\tผู้ทำ\tการกระทำ\n\tผู้เล่นเป้าหมาย\tIP\n\tรายละเอียด\n29 ต.ค. 2569 13:29:35\t\ncmnova\n\tเข้าสู่ระบบสำเร็จ\t—\t•••.•••.•••.•••\tดู 2 รายการ\n27 ต.ค. 2569 22:42:18\t\ncmnova\n\tเข้าสู่ระบบสำเร็จ\t—\t•••.•••.•••.•••\tดู 2 รายการ\n27 ต.ค. 2569 22:42:12\t\ncmnova\n\tเข้าสู่ระบบไม่สำเร็จ\t—\t•••.•••.•••.•••\tดู 3 รายการ\n27 ต.ค. 2569 22:42:11\t\ncmnova\n\tเข้าสู่ระบบไม่สำเร็จ\t—\t•••.•••.•••.•••\tดู 3 รายการ\n27 ต.ค. 2569 16:29:00\t\ncmnova\n\tเข้าสู่ระบบสำเร็จ\t—\t•••.•••.•••.•••\tดู 2 รายการ\n27 ต.ค. 2569 16:11:14\t\ncmnova\n\tเข้าสู่ระบบสำเร็จ\t—\t•••.•••.•••.•••\tดู 2 รายการ\n27 ต.ค. 2569 14:46:13\t\nc"
+        }
+      ]
+    }
+  ]
+}

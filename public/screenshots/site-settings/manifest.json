@@ -1,0 +1,28 @@
+{
+  "slug": "site-settings",
+  "path": "/settings/site",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-10-27T07:55:53.693Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "Analytics",
+      "kind": "link",
+      "href": "/settings/site/analytics"
+    },
+    {
+      "key": "s2",
+      "label": "ช่องทางติดต่อ",
+      "kind": "link",
+      "href": "/settings/site/contacts"
+    },
+    {
+      "key": "s3",
+      "label": "ปิดปรับปรุง",
+      "kind": "link",
+      "href": "/settings/site/maintenance"
+    }
+  ]
+}

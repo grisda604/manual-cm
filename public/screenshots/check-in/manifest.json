@@ -1,0 +1,16 @@
+{
+  "slug": "check-in",
+  "path": "/check-in",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-10-27T07:54:20.713Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "ตั้งค่า",
+      "kind": "link",
+      "href": "/check-in/settings"
+    }
+  ]
+}

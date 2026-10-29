@@ -1,0 +1,60 @@
+{
+  "slug": "banks",
+  "path": "/banks",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-10-27T07:51:20.142Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "คลังจัดเก็บ",
+      "kind": "tab"
+    },
+    {
+      "key": "s2",
+      "label": "Payment Gateway",
+      "kind": "link",
+      "href": "/banks/gateways"
+    },
+    {
+      "key": "s3",
+      "label": "ตั้งค่าฝาก-ถอน",
+      "kind": "link",
+      "href": "/banks/settings"
+    },
+    {
+      "key": "s4",
+      "label": "Pool ฝาก",
+      "kind": "link",
+      "href": "/banks/pools"
+    },
+    {
+      "key": "s5",
+      "label": "แผนผังเส้นทาง",
+      "kind": "link",
+      "href": "/banks/map"
+    },
+    {
+      "key": "s5-1",
+      "label": "แผนผังเส้นทาง › ธนาคาร",
+      "kind": "tab",
+      "href": "/banks/map",
+      "parent": "s5"
+    },
+    {
+      "key": "s5-2",
+      "label": "แผนผังเส้นทาง › Gateway",
+      "kind": "tab",
+      "href": "/banks/map",
+      "parent": "s5"
+    },
+    {
+      "key": "s5-3",
+      "label": "แผนผังเส้นทาง › มีปัญหา (0)",
+      "kind": "tab",
+      "href": "/banks/map",
+      "parent": "s5"
+    }
+  ]
+}

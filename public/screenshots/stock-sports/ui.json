@@ -1,0 +1,21 @@
+{
+  "slug": "stock-sports",
+  "capturedAt": "2026-10-27T13:19:46.906Z",
+  "views": [
+    {
+      "view": "index",
+      "label": "หน้าหลัก",
+      "items": [
+        {
+          "id": "index-card01",
+          "kind": "region",
+          "label": "404",
+          "images": [
+            "stock-sports/ui/index-card01"
+          ],
+          "text": "404\n\nไม่พบหน้าที่ต้องการ\n\nลิงก์อาจไม่ถูกต้อง หรือหน้านี้ถูกย้ายหรือลบไปแล้ว\n\nย้อนกลับ\nกลับหน้าหลัก"
+        }
+      ]
+    }
+  ]
+}

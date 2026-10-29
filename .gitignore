@@ -1,0 +1,8 @@
+node_modules
+.next
+.auth
+reference/*
+!reference/README.md
+
+.env.local
+credentials.local.txt

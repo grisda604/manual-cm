@@ -1,0 +1,43 @@
+/* driver.js popover styled with the back office tokens (works in both themes) */
+.driver-popover.doc-tour {
+  background: #161616;
+  color: #f2f2f2;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 14px 16px;
+  min-width: 240px;
+  max-width: 340px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  font-family: "Noto Sans Thai", system-ui, sans-serif;
+}
+.driver-popover.doc-tour .driver-popover-title {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.45;
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+.driver-popover.doc-tour .driver-popover-description {
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #a1a1a1;
+}
+.driver-popover.doc-tour .driver-popover-footer { display: none; }
+.driver-popover.doc-tour .driver-popover-close-btn { display: none; }
+.driver-popover.doc-tour .driver-popover-arrow-side-left.driver-popover-arrow { border-left-color: #161616; }
+.driver-popover.doc-tour .driver-popover-arrow-side-right.driver-popover-arrow { border-right-color: #161616; }
+.driver-popover.doc-tour .driver-popover-arrow-side-top.driver-popover-arrow { border-top-color: #161616; }
+.driver-popover.doc-tour .driver-popover-arrow-side-bottom.driver-popover-arrow { border-bottom-color: #161616; }
+.doc-tour-n {
+  flex: none;
+  font-size: 11px;
+  font-weight: 600;
+  color: #171717;
+  background: #fcd452;
+  border-radius: 999px;
+  padding: 1px 8px;
+}
+/* highlight ring around the element */
+.driver-active-element { outline: 2px solid #fcd452 !important; outline-offset: 4px; border-radius: 8px; }

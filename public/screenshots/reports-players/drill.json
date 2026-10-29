@@ -1,0 +1,32 @@
+{
+  "slug": "reports-players",
+  "capturedAt": "2026-10-27T13:33:57.842Z",
+  "targets": [
+    {
+      "key": "d1",
+      "pattern": "/reports/players/:id/providers",
+      "href": "/reports/players/01a179a0-b701-7510-92e5-bdc5191c54f0/providers?start_date=2026-08-28&end_date=2026-10-27",
+      "text": "4qwaivr1demo021",
+      "flagged": false,
+      "title": "Player Provider Report",
+      "views": [
+        {
+          "view": "d1",
+          "label": "รายละเอียด: Player Provider Report",
+          "items": [
+            {
+              "id": "d1-card01",
+              "kind": "region",
+              "label": "Player Provider Report",
+              "images": [
+                "reports-players/ui/d1-card01"
+              ],
+              "text": "Player Provider Report\nRefre h\nลำดับ\tโปรดักส์\tวันที่เวลา\tจำนวน\tยอดเล่น\tสมาชิกแพ้ชนะ\tสมาชิก\tเอเย่นต์\tคอมพานี\nชนะ/แพ้\tคอมมิชชั่น\tชนะ/แพ้\tคอมมิชชั่น\tชนะ/แพ้\tคอมมิชชั่น\n\n\nไม่มีข้อมูลรายงาน"
+            }
+          ]
+        }
+      ],
+      "scrolls": []
+    }
+  ]
+}

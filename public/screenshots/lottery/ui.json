@@ -1,0 +1,132 @@
+{
+  "slug": "lottery",
+  "capturedAt": "2026-10-27T13:26:08.356Z",
+  "views": [
+    {
+      "view": "index",
+      "label": "หน้าหลัก",
+      "items": [
+        {
+          "id": "index-01",
+          "kind": "switch",
+          "label": "สวิตช์",
+          "images": [
+            "lottery/ui/index-01"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-card01",
+          "kind": "region",
+          "label": "ตั้งค่าหวย",
+          "images": [
+            "lottery/ui/index-card01"
+          ],
+          "text": "ตั้งค่าหวย\n\nตั้งค่าของแบรนด์นี้เท่านั้น — คีย์ ปลายทาง callback และระบบกระเป๋าเงินอยู่คนละคอนโซล\n\nยังไม่มีกองกำไรของแบรนด์นี้ — โพยจะเข้ากองกลางของแพลตฟอร์มไปก่อน"
+        }
+      ]
+    },
+    {
+      "view": "s1",
+      "label": "แท็บ: เรตรับสู้",
+      "items": [
+        {
+          "id": "s1-01",
+          "kind": "select",
+          "label": "ใช้กับ",
+          "images": [
+            "lottery/ui/s1-01"
+          ],
+          "text": "ทุกค่าย | China SZSE Component AM | China SZSE Component PM | Germany DAX | Egypt EGX 30 | Hong Kong Hang Seng Morning | Hong Kong Hang Seng Afternoon | India BSE SENSEX | Japan Nikkei Morning | Japan Nikkei Afternoon | Korea KTOP 30 | Laos Develop | Malaysia Magnum | Russia RTS Standard | Singapore STI | Thailand BAAC Lottery | Thailand Government Lottery | Taiwan TAIEX | England FTSE 100 | US Dow Jones | Vietnam Hanoi | Yi-kee 15-minute | Yi-kee 5-minute",
+          "options": [
+            "ทุกค่าย",
+            "China SZSE Component AM",
+            "China SZSE Component PM",
+            "Germany DAX",
+            "Egypt EGX 30",
+            "Hong Kong Hang Seng Morning",
+            "Hong Kong Hang Seng Afternoon",
+            "India BSE SENSEX",
+            "Japan Nikkei Morning",
+            "Japan Nikkei Afternoon",
+            "Korea KTOP 30",
+            "Laos Develop",
+            "Malaysia Magnum",
+            "Russia RTS Standard",
+            "Singapore STI",
+            "Thailand BAAC Lottery",
+            "Thailand Government Lottery",
+            "Taiwan TAIEX",
+            "England FTSE 100",
+            "US Dow Jones",
+            "Vietnam Hanoi",
+            "Yi-kee 15-minute",
+            "Yi-kee 5-minute"
+          ]
+        },
+        {
+          "id": "s1-02",
+          "kind": "action",
+          "label": "แก้ไขเรต",
+          "images": [
+            "lottery/ui/s1-02-dialog",
+            "lottery/ui/s1-02-zoom"
+          ],
+          "text": "- dialog \"แก้ไขเรต · ทุกค่าย\":\n  - banner:\n    - heading \"แก้ไขเรต · ทุกค่าย\" [level=2]\n    - paragraph: เรตเก่าถูกเก็บไว้เสมอ การบันทึกคือการเปิดเรตใบใหม่ทับใบเดิม\n  - group:\n    - text: ชื่อเรต\n    - textbox \"ชื่อเรต\": เรต ทุกค่าย\n  - table:\n    - rowgroup:\n      - row \"ประเภท อัตราจ่าย ต่ำสุด สูงสุด สูงสุด/เลข\":\n        - columnheader \"ประเภท\"\n        - columnheader \"อัตราจ่าย\"\n        - columnheader \"ต่ำสุด\"\n        - columnheader \"สูงสุด\"\n        - columnheader \"สูงสุด/เลข\"\n    - rowgroup:\n      - row \"3 ตัวบน 1000 1 20000 200000\":\n        - cell \"3 ตัวบน\"\n        - cell \"1000\":\n          - textbox: \"1000\"\n        - cell \"1\":\n          - textbox: \"1\"\n        - cell \"20000\":\n          - textbox: \"20000\"\n        - cell \"200000\":\n          - textbox \"ไม่จำกัด\": \"200000\"\n      - row \"3 ตัวโต๊ด 150 1 20000 200000\":\n        - cell \"3 ตัวโต๊ด\"\n        - cell \"150\":\n          - textbox: \"150\"\n        - cell \"1\":\n          - textbox: \"1\"\n        - cell \"20000\":\n          - textbox: \"20000\"\n        - cell \"200000\":\n          - textbox \"ไม่จำกัด\": \"200000\"\n      - row \"2 ตัวบน 90 1 50000 500000\":\n        - cell \"2 ตัวบน\"\n        - cell \"90\":\n          - textbox: \"90\"\n        - cell \"1\":\n          - textbox: \"1\"\n        - cell \"50000\":\n          - textbox: \"50000\"\n        - cell \"500000\":\n          - textbox \"ไม่จำกัด\": \"500000\"\n      - row \"2 ตัวล่าง 90 1 50000 500000\":\n        - cell \"2 ตัวล่าง\"\n        - cell \"90\":\n          - textbox: \"90\"\n        - cell \"1\":\n          - textbox: \"1\"\n        - cell \"50000\":\n          - textbox: \"50000\"\n        - cell \"500000\":\n          - textbox \"ไม่จำกัด\": \"500000\"\n      - row \"วิ่งบน 3.2 1 50000 1000000\":\n        - cell \"วิ่งบน\"\n        - cell \"3.2\":\n          - textbox: \"3.2\"\n        - cell \"1\":\n          - textbox: \"1\"\n        - cell \"50000\":\n          - textbox: \"50000\"\n        - cell \"1000000\":\n          - textbox \"ไม่จำกัด\": \"1000000\"\n      - row \"วิ่งล่าง 4.2 1 50000 1000000\":\n        - cell \"วิ่งล่าง\"\n        - cell \"4.2\":\n          - textbox: \"4.2\"\n        - cell \"1\":\n          - textbox: \"1\"\n        - cell \"50000\":\n          - textbox: \"50000\"\n        - cell \"1000000\":\n          - textbox \"ไม่จำกัด\": \"1000000\"\n      - row \"สูง-ต่ำ บน 1.9 1 50000 1000000\":\n        - cell \"สูง-ต่ำ บน\"\n        - cell \"1.9\":\n          - textbox: \"1.9\"\n        - cell \"1\":\n          - textbox: \"1\"\n        - cell \"50000\":\n          - textbox: \"50000\"\n        - cell \"1000000\":\n          - textbox \"ไม่จำกัด\": \"1000000\"\n      - row \"สูง-ต่ำ ล่าง 1.9 1 50000 1000000\":\n        - cell \"สูง-ต่ำ ล่าง\"\n        - cell \"1.9\":\n          - textbox: \"1.9\"\n        - cell \"1\":\n          - textbox: \"1\"\n        - cell \"50000\":\n          - textbox: \"50000\"\n        - cell \"1000000\":\n          - textbox \"ไม่จำกัด\": \"1000000\"\n      - row \"คู่-คี่ บน 1.9 1 50000 1000000\":\n        - cell \"คู่-คี่ บน\"\n        - cell \"1.9\":\n          - textbox: \"1.9\"\n        - cell \"1\":\n          - textbox: \"1\"\n        - cell \"50000\":\n          - textbox: \"50000\"\n        - cell \"1000000\":\n          - textbox \"ไม่จำกัด\": \"1000000\"\n      - row \"คู่-คี่ ล่าง 1.9 1 50000 1000000\":\n        - cell \"คู่-คี่ ล่าง\"\n        - cell \"1.9\":\n          - textbox: \"1.9\"\n        - cell \"1\":\n          - textbox: \"1\"\n        - cell \"50000\":\n          - textbox: \"50000\"\n        - cell \"1000000\":\n          - textbox \"ไม่จำกัด\": \"1000000\"\n  - button \"ยกเลิก\"\n  - button \"ตรวจสอบ\"",
+          "options": []
+        },
+        {
+          "id": "s1-card01",
+          "kind": "region",
+          "label": "ตั้งค่าหวย",
+          "images": [
+            "lottery/ui/s1-card01"
+          ],
+          "text": "ตั้งค่าหวย\n\nตั้งค่าของแบรนด์นี้เท่านั้น — คีย์ ปลายทาง callback และระบบกระเป๋าเงินอยู่คนละคอนโซล\n\nยังไม่มีกองกำไรของแบรนด์นี้ — โพยจะเข้ากองกลางของแพลตฟอร์มไปก่อน"
+        }
+      ]
+    },
+    {
+      "view": "s2",
+      "label": "แท็บ: เลขอั้น",
+      "items": [
+        {
+          "id": "s2-01",
+          "kind": "switch",
+          "label": "แสดงรายการที่หมดอายุแล้วด้วย",
+          "images": [
+            "lottery/ui/s2-01"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s2-02",
+          "kind": "action",
+          "label": "เพิ่มเลขอั้น",
+          "images": [
+            "lottery/ui/s2-02-dialog",
+            "lottery/ui/s2-02-zoom",
+            "lottery/ui/s2-02-sel1",
+            "lottery/ui/s2-02-sel2",
+            "lottery/ui/s2-02-sel3"
+          ],
+          "text": "- dialog \"เพิ่มเลขอั้น\":\n  - banner:\n    - heading \"เพิ่มเลขอั้น\" [level=2]\n    - paragraph: มีผลกับโพยใหม่ของแบรนด์นี้เท่านั้น\n  - group:\n    - text: ตลาด\n    - combobox: เลือกตลาด\n  - group:\n    - text: ประเภทการแทง\n    - combobox: 3 ตัวบน\n  - group:\n    - text: เลข\n    - textbox \"เลข\":\n      - /placeholder: \"000\"\n  - group:\n    - text: ชนิด\n    - combobox: ปิดรับ\n  - button \"ยกเลิก\"\n  - button \"บันทึก\" [disabled]",
+          "options": [
+            "เลือกตลาด: China SZSE Component AM | China SZSE Component PM | Germany DAX | Egypt EGX 30 | Hong Kong Hang Seng Morning | Hong Kong Hang Seng Afternoon | India BSE SENSEX | Japan Nikkei Morning | Japan Nikkei Afternoon | Korea KTOP 30 | Laos Develop | Malaysia Magnum | Russia RTS Standard | Singapore STI | Thailand BAAC Lottery | Thailand Government Lottery | Taiwan TAIEX | England FTSE 100 | US Dow Jones | ",
+            "3 ตัวบน: 3 ตัวบน | 3 ตัวโต๊ด | 2 ตัวบน | 2 ตัวล่าง | วิ่งบน | วิ่งล่าง | สูง-ต่ำ บน | สูง-ต่ำ ล่าง | คู่-คี่ บน | คู่-คี่ ล่าง",
+            "ปิดรับ: ปิดรับ | จ่ายลด | จำกัดรับ | แบ่งความเสี่ยง"
+          ]
+        },
+        {
+          "id": "s2-card01",
+          "kind": "region",
+          "label": "ตั้งค่าหวย",
+          "images": [
+            "lottery/ui/s2-card01"
+          ],
+          "text": "ตั้งค่าหวย\n\nตั้งค่าของแบรนด์นี้เท่านั้น — คีย์ ปลายทาง callback และระบบกระเป๋าเงินอยู่คนละคอนโซล\n\nยังไม่มีกองกำไรของแบรนด์นี้ — โพยจะเข้ากองกลางของแพลตฟอร์มไปก่อน"
+        }
+      ]
+    }
+  ]
+}

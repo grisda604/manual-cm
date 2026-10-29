@@ -1,0 +1,54 @@
+{
+  "users": [
+    {
+      "username": "cmmanual-01",
+      "name": "cmmanual-01",
+      "hash": "scrypt$baa62b9ce5409ef33bf332b0e9aa2404$0322a726fa6e0d5a05a4be293a1c9ec1e779b432949d3a5797e092cba9410c673495149b7f20708f829902523a347a3f56837ec462edc68bf7797462d40d5674"
+    },
+    {
+      "username": "cmmanual-02",
+      "name": "cmmanual-02",
+      "hash": "scrypt$c5ea029036dc13ee4aefa6248873618a$61b8e77ec48fd6f1cb19af463e4406586661a2ac6bf4f72de0f3663f502b52bddadbe4cea09b47ae8020189d729a55f4dd0bf7fd75330cf7186501c51b4e4128"
+    },
+    {
+      "username": "cmmanual-03",
+      "name": "cmmanual-03",
+      "hash": "scrypt$f80e188c717c7722d3cfc9078e4f6806$7329a7c089563a3e98128da712488417daf60d82ef74d3abcab968f86988b76a311296c9023c2fd89cf3303ac8e9e7f1abab9bfb09d676c5ed74c05b7b5ea192"
+    },
+    {
+      "username": "cmmanual-04",
+      "name": "cmmanual-04",
+      "hash": "scrypt$cf1e93e6622e3fe17e2c83ef9d17db1c$5d9e58519f8ec965daef22379e2d132e84ac54a2ca5e00628e07678336fed09af41c436a8251e9e232e3d94710168e2502720040264e69f55e9d0668eb8e2280"
+    },
+    {
+      "username": "cmmanual-05",
+      "name": "cmmanual-05",
+      "hash": "scrypt$7bcab3a44e014b6d90b81e22ce4df97b$abd411ecc6ad0a874fb0c38c2e72322e45ec967bf163977a86c7bd05778abbc7eaaf892302c5962c866e678c623277d6675682d171c4d0f258824bf3a457c28c"
+    },
+    {
+      "username": "cmmanual-06",
+      "name": "cmmanual-06",
+      "hash": "scrypt$138d13616f83a82307475361cfc3b089$55c25390c923f4f0549bc26cef87d737fddb1e4c4696668a93a9d95431766fbd347286a6e6c25ce4c4f94eb6a2dd226ab082e687336dfdce82fb724e6065f00f"
+    },
+    {
+      "username": "cmmanual-07",
+      "name": "cmmanual-07",
+      "hash": "scrypt$4f421d585419d89b3bdbdb63e2b1cdad$d145b1e8b84d5b1197abbab6e0396d04b015fc343c4de9d228397a191a7ed652d937c9c0af2e00a0e830d627f566a2f3d8032fcb439d3abbc0e3946394d78f03"
+    },
+    {
+      "username": "cmmanual-08",
+      "name": "cmmanual-08",
+      "hash": "scrypt$bb117c47ae2819807743b9c28f0cddda$3888f672d543ec7190f12ca1600a0d0e5b49d96c3debcd423eb0d5ebae8997fd3c3184e0eb479966a7d82fe5d00247b9509a9fdcd30ca8e647f4485120903878"
+    },
+    {
+      "username": "cmmanual-09",
+      "name": "cmmanual-09",
+      "hash": "scrypt$fd48a0866005bdc918e0e9508e0e8c77$87efe4e5dc6235bd563613d49f2af3485717afcd9d035b9f7e1978561aff7f050f092c3e2c2fc622900c68460e2e3fdc2a57180026a64c9815ae45c93a31055b"
+    },
+    {
+      "username": "cmmanual-10",
+      "name": "cmmanual-10",
+      "hash": "scrypt$8bd99cc570a87901cc53b5d386d809ff$6e85737982bde7793d123f1d92ed042126793b287d4a0f7ea3ddaeb5965e5c949da6c969d8c0d8fb5eaafca8d6cf583e5e05c56c4d9abfabc84f7b9960bc3136"
+    }
+  ]
+}

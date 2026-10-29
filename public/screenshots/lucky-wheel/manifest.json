@@ -1,0 +1,40 @@
+{
+  "slug": "lucky-wheel",
+  "path": "/lucky-wheel",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-10-27T07:53:47.727Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "ออกแบบวงล้อ",
+      "kind": "link",
+      "href": "/lucky-wheel/design"
+    },
+    {
+      "key": "s2",
+      "label": "กองทุน",
+      "kind": "link",
+      "href": "/lucky-wheel/pools"
+    },
+    {
+      "key": "s3",
+      "label": "ตั๋วอีเว้น",
+      "kind": "link",
+      "href": "/lucky-wheel/tickets"
+    },
+    {
+      "key": "s4",
+      "label": "รายงาน",
+      "kind": "link",
+      "href": "/lucky-wheel/report"
+    },
+    {
+      "key": "s5",
+      "label": "ตั้งค่า",
+      "kind": "link",
+      "href": "/lucky-wheel/settings"
+    }
+  ]
+}

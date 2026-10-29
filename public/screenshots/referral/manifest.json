@@ -1,0 +1,16 @@
+{
+  "slug": "referral",
+  "path": "/referral",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-10-27T07:53:13.782Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "ตั้งค่า",
+      "kind": "link",
+      "href": "/referral/settings"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "admins",
+  "path": "/admins",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-10-27T07:50:00.653Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "ชุดสิทธิ์",
+      "kind": "link",
+      "href": "/admins/presets"
+    },
+    {
+      "key": "s2",
+      "label": "ผู้ที่เข้าสู่ระบบ",
+      "kind": "link",
+      "href": "/admins/sessions"
+    },
+    {
+      "key": "s3",
+      "label": "บันทึกการทำงาน",
+      "kind": "link",
+      "href": "/admins/logs"
+    }
+  ]
+}

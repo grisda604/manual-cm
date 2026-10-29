@@ -1,0 +1,22 @@
+{
+  "slug": "vip",
+  "path": "/vip",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-10-27T07:54:37.166Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "ตั้งค่า",
+      "kind": "link",
+      "href": "/vip/settings"
+    },
+    {
+      "key": "s2",
+      "label": "กลุ่มผู้เล่น",
+      "kind": "link",
+      "href": "/vip/deep-tiers"
+    }
+  ]
+}

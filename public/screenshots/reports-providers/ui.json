@@ -1,0 +1,119 @@
+{
+  "slug": "reports-providers",
+  "capturedAt": "2026-10-27T13:19:04.303Z",
+  "views": [
+    {
+      "view": "index",
+      "label": "หน้าหลัก",
+      "items": [
+        {
+          "id": "index-01",
+          "kind": "select",
+          "label": "Provider Winlose Report",
+          "images": [
+            "reports-providers/ui/index-01"
+          ],
+          "text": "ยังไม่เลือก = ทุกค่าย | เลือกทั้งหมด | ล้าง | 1 | 1Up Spin | 5 | 5G Games | 7 | 759 Gaming | A | Ace333 | A | Advant Play | A | AFB1188 | A | AFB1188 (Slot) | A | AllBet | A | AMB sportbook | A | Ambpoker | A | Ameba | A | AOG | A | Askmebet | A | Askmeslot | B | BetgamesTV | B | Big Gaming | B | Bigpot | B | BigTime Gaming | B | Booming | B | Booongo | C | Cockfight | C | CQ9 (Slot) | C | Creative Gaming | D | Dragon Gaming | D | Dream Gaming | E | Eazy Gaming | E | Evolution | E | Evoplay | E | Expanse | F | Fachai | F | FB Sport | F | Funky Games | F | Funta | G | GA28 | G | Goldy | H | Habanero | H | Hacksaw | H | Hotdog | I | I8 | J | Jili | J | Jimi Gaming | J | Joker123 | K | KA Gamin",
+          "options": [
+            "1 1Up Spin",
+            "5 5G Games",
+            "7 759 Gaming",
+            "A Ace333",
+            "A Advant Play",
+            "A AFB1188",
+            "A AFB1188 (Slot)",
+            "A AllBet",
+            "A AMB sportbook",
+            "A Ambpoker",
+            "A Ameba",
+            "A AOG",
+            "A Askmebet",
+            "A Askmeslot",
+            "B BetgamesTV",
+            "B Big Gaming",
+            "B Bigpot",
+            "B BigTime Gaming",
+            "B Booming",
+            "B Booongo",
+            "C Cockfight",
+            "C CQ9 (Slot)",
+            "C Creative Gaming",
+            "D Dragon Gaming",
+            "D Dream Gaming",
+            "E Eazy Gaming",
+            "E Evolution",
+            "E Evoplay",
+            "E Expanse",
+            "F Fachai",
+            "F FB Sport",
+            "F Funky Games",
+            "F Funta",
+            "G GA28",
+            "G Goldy",
+            "H Habanero",
+            "H Hacksaw",
+            "H Hotdog",
+            "I I8",
+            "J Jili"
+          ]
+        },
+        {
+          "id": "index-02",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "reports-providers/ui/index-02"
+          ],
+          "text": "20 | 50 | 100",
+          "options": [
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "index-03",
+          "kind": "date",
+          "label": "เลือกวันที่",
+          "images": [
+            "reports-providers/ui/index-03",
+            "reports-providers/ui/index-03-range"
+          ],
+          "text": "ตุลาคม 2026 | อา. | จ. | อ. | พ. | พฤ. | ศ. | ส. | 27 | 28 | 29 | 30 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | พฤศจิกายน 2026 | อา. | จ. | อ. | พ. | พฤ. | ศ. | ส. | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 1 | 2 | 3 | 4 | 5 | ยกเลิก | ยืนยัน | (ทดลองเลือกช่วงวันที่ 10–18 โดยไม่กดยืนยัน)"
+        },
+        {
+          "id": "index-04",
+          "kind": "icon",
+          "label": "ค้นหา",
+          "images": [
+            "reports-providers/ui/index-04"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-05",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-06",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-card01",
+          "kind": "region",
+          "label": "Provider Winlose Report",
+          "images": [
+            "reports-providers/ui/index-card01"
+          ],
+          "text": "Provider Winlo e Report\nทุกค่าย\nเปิดปฏิทิน\nลำดับ\tคอมพานี\tประเภท\tจำนวนตั๋ว\tจำนวนผู้เล่น\tจำนวน\tยอดเล่น\tสมาชิกแพ้ชนะ\tสมาชิก\tเอเย่นต์\tคอมพานี\nชนะ/แพ้\tคอมมิชชั่น\tรวมทั้งหมด\tชนะ/แพ้\tคอมมิชชั่น\tรวมทั้งหมด\tชนะ/แพ้\tคอมมิชชั่น\tรวมทั้งหมด\n1\tJoker123\t lot\t1174\t3\t33,017.43\t33,017.43\t4,033.12\t4,033.12\t0.00\t4,033.12\t-3,629.80\t0.00\t-3,629.80\t-403.31\t0.00\t-403.31\n2\tJili\t lot\t1661\t1\t19,922.16\t19,922.16\t3,146.75\t3,146.75\t0.00\t3,146.75\t-2,832.07\t0.00\t-2,832.07\t-314.67\t0.00\t-314.67\n3\tSexy Gaming\tlive_ca ino\t49\t1\t16,279.87\t14,977.48\t966.76\t966.76\t0.00\t966.76\t-870.08\t0.00\t-870.08\t-96.67\t0.00\t-96.67\n4\tNolimit city\t l"
+        }
+      ]
+    }
+  ]
+}

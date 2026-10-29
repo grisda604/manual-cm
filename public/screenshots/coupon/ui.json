@@ -1,0 +1,201 @@
+{
+  "slug": "coupon",
+  "capturedAt": "2026-10-27T13:24:46.915Z",
+  "views": [
+    {
+      "view": "index",
+      "label": "หน้าหลัก",
+      "items": [
+        {
+          "id": "index-01",
+          "kind": "select",
+          "label": "รายการคูปอง",
+          "images": [
+            "coupon/ui/index-01"
+          ],
+          "text": "ทุกสถานะ | เปิด | ปิด",
+          "options": [
+            "ทุกสถานะ",
+            "เปิด",
+            "ปิด"
+          ]
+        },
+        {
+          "id": "index-02",
+          "kind": "select",
+          "label": "รายการคูปอง",
+          "images": [
+            "coupon/ui/index-02"
+          ],
+          "text": "ทุกรางวัล | เครดิต | เพชร",
+          "options": [
+            "ทุกรางวัล",
+            "เครดิต",
+            "เพชร"
+          ]
+        },
+        {
+          "id": "index-03",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "coupon/ui/index-03"
+          ],
+          "text": "10 | 20 | 50 | 100",
+          "options": [
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "index-04",
+          "kind": "icon",
+          "label": "ประวัติการใช้ HALLOWEEN300",
+          "images": [
+            "coupon/ui/index-04"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-05",
+          "kind": "icon",
+          "label": "แก้ไขคูปอง HALLOWEEN300",
+          "images": [
+            "coupon/ui/index-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-06",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-07",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-08",
+          "kind": "action",
+          "label": "สร้างคูปอง",
+          "images": [
+            "coupon/ui/index-08-dialog",
+            "coupon/ui/index-08-zoom",
+            "coupon/ui/index-08-sel1"
+          ],
+          "text": "- dialog \"สร้างคูปองใหม่\":\n  - banner:\n    - heading \"สร้างคูปองใหม่\" [level=2]\n    - paragraph: กำหนดรางวัลและเงื่อนไข แล้วแจกรหัสให้ผู้เล่นกรอกในหน้าคูปอง\n  - text: CODE\n  - paragraph: ชื่อคูปอง\n  - paragraph: 100.00 เครดิต\n  - paragraph: รับได้ทันที ไม่ติดเทิร์น\n  - heading \"ข้อมูลพื้นฐาน\" [level=4]\n  - group:\n    - text: รหัสคูปอง\n    - button \"คำอธิบาย\"\n    - textbox \"รหัสคูปอง คำอธิบาย\" [invalid]:\n      - /placeholder: WELCOME100\n    - button \"สุ่มรหัส\"\n  - group:\n    - text: ชื่อคูปอง\n    - textbox \"ชื่อคูปอง\" [invalid]:\n      - /placeholder: โบนัสต้อนรับ\n  - group:\n    - text: รายละเอียด\n    - textbox \"รายละเอียด\":\n      - /placeholder: แสดงให้ผู้เล่นเห็นตอนกรอกรหัส (ไม่บังคับ)\n  - heading \"ระยะเวลา\" [level=4]\n  - group:\n    - text: เริ่มใช้ได้\n    - button \"คำอธิบาย\"\n    - group:\n      - textbox \"เริ่มใช้ได้ คำอธิบาย\":\n        - /placeholder: ทันที\n      - group:\n        - button \"เปิดปฏิทิน\"\n  - group:\n    - text: หมดอายุ\n    - button \"คำอธิบาย\"\n    - group:\n      - textbox \"หมดอายุ คำอธิบาย\":\n        - /placeholder: ไม่หมดอายุ\n      - group:\n        - button \"เปิดปฏิทิน\"\n  - paragraph: เปิดใช้งาน\n  - paragraph: ปิดไว้ก่อนได้ถ้ายังไม่พร้อมแจก\n  - switch \"เปิดใช้งาน\" [checked]\n  - heading \"รางวัล\" [level=4]\n  - group:\n    - text: ประเภทรางวัล\n    - combobox \"ประเภทรางวัล\": เครดิต\n  - group:\n    - text: จำนวน (เครดิต)\n    - textbox \"จำนวน (เครดิต)\": \"100\"\n  - heading \"เงื่อนไขเทิร์นโอเวอร์\" [level=4]\n  - paragraph: ต้องทำเทิร์นก่อนถอน\n  - paragraph: เครดิตเข้ากระเป๋าทันที แต่ต้องเล่นครบก่อนถอน\n  - switch \"ต้องทำเทิร์น\"\n  - heading \"จำนวนครั้ง\" [level=4]\n  - group:\n    - text: ใช้ได้ทั้งหมด (ครั้ง)\n    - button \"คำอธิบาย\"\n    - spinbutton \"ใช้ได้ทั้งหมด (ครั้ง) คำอธิบาย\": \"0\"\n  - group:\n    - text: ต่อคน (ครั้ง)\n    - button \"คำอธิบาย\"\n    - spinbutton \"ต่อคน (ครั้ง) คำอธิบาย\": \"1\"\n  - button \"ยกเลิก\"\n  - button \"สร้างคูปอง\"\n  - button \"Close\"",
+          "options": [
+            "เครดิต: เครดิต | เพชร | ตั๋วอีเว้น"
+          ]
+        },
+        {
+          "id": "index-card01",
+          "kind": "region",
+          "label": "ภาพรวมคูปอง",
+          "images": [
+            "coupon/ui/index-card01"
+          ],
+          "text": "ภาพรวมคูปอง\n\nคูปองทั้งหมด\n\n6\n\nเปิดใช้งานอยู่\n\n5\n\nแลกวันนี้\n\n2\n\nทั้งหมด 41 ครั้ง\n\nจ่ายไปวันนี้\n\n100.00\n\nทั้งหมด 2,740.00"
+        },
+        {
+          "id": "index-card02",
+          "kind": "region",
+          "label": "รายการคูปอง",
+          "images": [
+            "coupon/ui/index-card02"
+          ],
+          "text": "รายการคูปอง\nรีเฟรช\nสร้างคูปอง\nทุกสถานะ\nทุกรางวัล\nคูปอง\n\t\nรางวัล\n\t\nระยะเวลา\n\t\nใช้แล้ว\n\t\nสถานะ\n\tสร้างโดย\t\n\nHALLOWEEN300\n\nฮาโลวีนรับ 300 บาท\n\n\t\n300.00 เครดิต\n\t\n17 ก.ย. 2569\n24 ต.ค. 2569\n\t\n0 / 50\n1 ครั้ง/คน\n\tปิด\t—\t\n\n\nFREESPIN3\n\nตั๋วหมุนวงล้อฟรี 3 ใบ\n\n\t\n3 ตั๋ว\n\t\n17 ก.ย. 2569\nไม่หมดอายุ\n\t\n0 / 100\n1 ครั้ง/คน\n\tเปิด\t—\t\n\n\nDIAMOND20\n\nรับเพชรฟรี 20 เม็ด\n\n\t\n20.00 เพชร\n\t\n17 ก.ย. 2569\nไม่หมดอายุ\n\t\n12 / 300\n1 ครั้ง/คน\n\tเปิด\t—\t\n\n\nVIPGIFT500\n\nของขวัญ VIP 500 บาท\n\n\t\n500.00 เครดิต\n\t\n17 ก.ย. 2569\nไม่หมดอายุ\n\t\n1 / 20\n1 ครั้ง/คน\n\tเปิด\t—\t\n\n\nLUCKY50\n\nโค้ดนำโชค 50 บาท\n\n\t\n50.00 เครดิต\n\t\n17 ก.ย. 2569\nไม่หมดอายุ\n\t\n16 / 20"
+        }
+      ]
+    },
+    {
+      "view": "s1",
+      "label": "เมนูย่อย: รายงาน",
+      "items": [
+        {
+          "id": "s1-01",
+          "kind": "select",
+          "label": "เลือกคูปอง",
+          "images": [
+            "coupon/ui/s1-01"
+          ],
+          "text": "ทุกคูปอง | HALLOWEEN300 | · ฮาโลวีนรับ 300 บาท | FREESPIN3 | · ตั๋วหมุนวงล้อฟรี 3 ใบ | DIAMOND20 | · รับเพชรฟรี 20 เม็ด | VIPGIFT500 | · ของขวัญ VIP 500 บาท | LUCKY50 | · โค้ดนำโชค 50 บาท | WELCOME100 | · โค้ดต้อนรับสมาชิกใหม่ 100 บาท",
+          "options": [
+            "ทุกคูปอง",
+            "HALLOWEEN300 · ฮาโลวีนรับ 300 บาท",
+            "FREESPIN3 · ตั๋วหมุนวงล้อฟรี 3 ใบ",
+            "DIAMOND20 · รับเพชรฟรี 20 เม็ด",
+            "VIPGIFT500 · ของขวัญ VIP 500 บาท",
+            "LUCKY50 · โค้ดนำโชค 50 บาท",
+            "WELCOME100 · โค้ดต้อนรับสมาชิกใหม่ 100 บาท"
+          ]
+        },
+        {
+          "id": "s1-02",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "coupon/ui/s1-02"
+          ],
+          "text": "10 | 20 | 50 | 100",
+          "options": [
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "s1-03",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s1-04",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [
+            "coupon/ui/s1-04"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s1-card01",
+          "kind": "region",
+          "label": "รายงานคูปอง",
+          "images": [
+            "coupon/ui/s1-card01"
+          ],
+          "text": "รายงานคูปอง\n\nคูปองทั้งหมด\n\n6\n\nเปิดใช้งานอยู่\n\n5\n\nแลกวันนี้\n\n2\n\nทั้งหมด 41 ครั้ง\n\nจ่ายไปวันนี้\n\n100.00\n\nทั้งหมด 2,740.00"
+        },
+        {
+          "id": "s1-card02",
+          "kind": "region",
+          "label": "ประวัติการใช้คูปอง",
+          "images": [
+            "coupon/ui/s1-card02"
+          ],
+          "text": "ประวัติการใช้คูปอง\nทุกคูปอง\nเลือกคูปองเพื่อดูเฉพาะรหัสนั้น\nวันที่แลก\n\t\nยูสเซอร์\n\t\nเบอร์โทร\n\t\nรางวัล\n\n27 ต.ค. 2569 02:11:01\t\n4qwaivr1demo025\n\t\n0855501925\n\t\n50.00 เครดิต\n27 ต.ค. 2569 00:18:24\t\n4qwaivr1demo029\n\t\n0955502073\n\t\n50.00 เครดิต\n25 ต.ค. 2569 23:45:17\t\n4qwaivr1demo032\n\t\n0955502184\n\t\n20.00 เพชร\n25 ต.ค. 2569 16:48:33\t\n4qwaivr1demo001\n\t\n0855501037\n\t\n100.00 เครดิต\n24 ต.ค. 2569 22:28:26\t\n4qwaivr1demo026\n\t\n0955501962\n\t\n50.00 เครดิต\n22 ต.ค. 2569 23:27:59\t\n4qwaivr1demo041\n\t\n0955502517\n\t\n50.00 เครดิต\n22 ต.ค. 2569 21:45:47\t\n4qwaivr1demo045\n\t\n0655502665\n\t\n50.00 เครดิต\n22 ต.ค. 2569 19:34:06\t\n4qwaivr1"
+        },
+        {
+          "id": "s1-card03",
+          "kind": "region",
+          "label": "สรุปการใช้งานตามคูปอง",
+          "images": [
+            "coupon/ui/s1-card03"
+          ],
+          "text": "สรุปการใช้งานตามคูปอง\n\nเรียงจากที่ถูกใช้มากที่สุด — แถบคือสัดส่วนที่ใช้ไปจากที่จำกัด\n\nLUCKY50\n\nโค้ดนำโชค 50 บาท\n\n50.00 เครดิต\nใช้แล้ว\n16 / 200\nDIAMOND20\n\nรับเพชรฟรี 20 เม็ด\n\n20.00 เพชร\nใช้แล้ว\n12 / 300\nWELCOME100\n\nโค้ดต้อนรับสมาชิกใหม่ 100 บาท\n\n100.00 เครดิต\nใช้แล้ว\n12 / 500\nVIPGIFT500\n\nของขวัญ VIP 500 บาท\n\n500.00 เครดิต\nใช้แล้ว\n1 / 20\nHALLOWEEN300\n\nฮาโลวีนรับ 300 บาท\n\n300.00 เครดิต\nใช้แล้ว\n0 / 50\nFREESPIN3\n\nตั๋วหมุนวงล้อฟรี 3 ใบ\n\n3 ตั๋ว\nใช้แล้ว\n0 / 100"
+        }
+      ]
+    }
+  ]
+}

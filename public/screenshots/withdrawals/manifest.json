@@ -1,0 +1,16 @@
+{
+  "slug": "withdrawals",
+  "path": "/withdrawals",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-10-27T07:50:43.434Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "ประวัติ",
+      "kind": "link",
+      "href": "/withdrawals/history"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "lottery",
+  "path": "/lottery/settings",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-10-27T07:54:47.472Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "เรตรับสู้",
+      "kind": "tab"
+    },
+    {
+      "key": "s2",
+      "label": "เลขอั้น",
+      "kind": "tab"
+    }
+  ]
+}

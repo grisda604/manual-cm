@@ -1,0 +1,78 @@
+{
+  "slug": "channels",
+  "capturedAt": "2026-10-27T13:28:57.286Z",
+  "views": [
+    {
+      "view": "index",
+      "label": "หน้าหลัก",
+      "items": [
+        {
+          "id": "index-01",
+          "kind": "select",
+          "label": "กรองตามสถานะ",
+          "images": [
+            "channels/ui/index-01"
+          ],
+          "text": "ทุกสถานะ | เปิดใช้งาน | ปิดใช้งาน",
+          "options": [
+            "ทุกสถานะ",
+            "เปิดใช้งาน",
+            "ปิดใช้งาน"
+          ]
+        },
+        {
+          "id": "index-02",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "channels/ui/index-02"
+          ],
+          "text": "10 | 20 | 50 | 100",
+          "options": [
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "index-03",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-04",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-05",
+          "kind": "action",
+          "label": "เพิ่มช่องทาง",
+          "images": [
+            "channels/ui/index-05-dialog",
+            "channels/ui/index-05-zoom",
+            "channels/ui/index-05-sel1"
+          ],
+          "text": "- dialog \"เพิ่มช่องทางสมัคร\":\n  - banner:\n    - heading \"เพิ่มช่องทางสมัคร\" [level=2]\n    - paragraph: ช่องทางที่ผู้เล่นเลือกตอนสมัคร ว่ารู้จักเว็บจากไหน — ใช้เป็นที่มาของสมาชิกในรายงานการตลาด\n  - group:\n    - text: ชื่อช่องทาง\n    - textbox \"ชื่อช่องทาง\":\n      - /placeholder: Facebook\n  - group:\n    - text: รหัสอ้างอิง\n    - button \"คำอธิบาย\"\n    - textbox \"รหัสอ้างอิง คำอธิบาย\":\n      - /placeholder: FACEBOOK\n  - group:\n    - text: ลำดับการแสดง\n    - button \"คำอธิบาย\"\n    - spinbutton \"ลำดับการแสดง คำอธิบาย\": \"0\"\n  - group:\n    - text: โลโก้\n    - button \"คำอธิบาย\"\n    - button \"อัปโหลดรูป\"\n    - button \"เลือกจากคลัง\"\n    - paragraph: JPG, PNG, GIF, WebP · ไม่เกิน 5MB\n    - text: อัปโหลดเข้าหมวด\n    - combobox \"หมวดที่อัปโหลดเข้า\": ช่องทางสมัคร\n  - text: เปิดใช้งาน\n  - paragraph: ปิดไว้ = ผู้เล่นไม่เห็นช่องทางนี้ในหน้าสมัคร สมาชิกที่สมัครผ่านช่องทางนี้ไปแล้วยังผูกกับช่องทางนี้ตามเดิม\n  - switch \"เปิดใช้งาน\" [checked]\n  - button \"ยกเลิก\"\n  - button \"เพิ่มช่องทาง\"\n  - button \"Close\"",
+          "options": [
+            "หมวดที่อัปโหลดเข้า: ไม่มีหมวด | VIP | กิจกรรม | เกม | ช่องทางสมัคร | แชท | ตั้งค่าเว็บ | แบนเนอร์ | ป็อปอัพ | โปรโมชั่น | ร้านค้าเพชร | วงล้อเสี่ยงโชค"
+          ]
+        },
+        {
+          "id": "index-card01",
+          "kind": "region",
+          "label": "รายการช่องทางสมัคร",
+          "images": [
+            "channels/ui/index-card01"
+          ],
+          "text": "รายการช่องทางสมัคร\nรีเฟรช\nเพิ่มช่องทาง\nทุกสถานะ\nลำดับ\n\t\nช่องทาง\n\t\nรหัสอ้างอิง\n\t\nสถานะ\n\t\nแก้ไขล่าสุด\n\t\nยังไม่มีช่องทางสมัคร\n0-0 of 0\n20"
+        }
+      ]
+    }
+  ]
+}

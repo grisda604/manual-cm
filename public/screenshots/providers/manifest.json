@@ -1,0 +1,40 @@
+{
+  "slug": "providers",
+  "path": "/providers",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-10-27T07:55:14.443Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "คาสิโน",
+      "kind": "tab"
+    },
+    {
+      "key": "s2",
+      "label": "กีฬา",
+      "kind": "tab"
+    },
+    {
+      "key": "s3",
+      "label": "ไพ่",
+      "kind": "tab"
+    },
+    {
+      "key": "s4",
+      "label": "ยิงปลา",
+      "kind": "tab"
+    },
+    {
+      "key": "s5",
+      "label": "คีโน",
+      "kind": "tab"
+    },
+    {
+      "key": "s6",
+      "label": "หวย",
+      "kind": "tab"
+    }
+  ]
+}

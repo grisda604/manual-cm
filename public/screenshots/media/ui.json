@@ -1,0 +1,647 @@
+{
+  "slug": "media",
+  "capturedAt": "2026-10-29T06:44:29.868Z",
+  "views": [
+    {
+      "view": "index",
+      "label": "หน้าหลัก",
+      "items": [
+        {
+          "id": "index-01",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "media/ui/index-01"
+          ],
+          "text": "20 | 50 | 100",
+          "options": [
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "index-02",
+          "kind": "menu",
+          "label": "เมนูหมวด VIP",
+          "images": [
+            "media/ui/index-02"
+          ],
+          "text": "เปลี่ยนชื่อ | ลบหมวด",
+          "options": [
+            "เปลี่ยนชื่อ",
+            "ลบหมวด"
+          ]
+        },
+        {
+          "id": "index-03",
+          "kind": "menu",
+          "label": "เมนูหมวด กิจกรรม",
+          "images": [
+            "media/ui/index-03"
+          ],
+          "text": "เปลี่ยนชื่อ | ลบหมวด",
+          "options": [
+            "เปลี่ยนชื่อ",
+            "ลบหมวด"
+          ]
+        },
+        {
+          "id": "index-04",
+          "kind": "icon",
+          "label": "เพิ่มหมวด",
+          "images": [
+            "media/ui/index-04"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-05",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "media/ui/index-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-06",
+          "kind": "icon",
+          "label": "เลือก vip10.png",
+          "images": [
+            "media/ui/index-06"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-07",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-08",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-09",
+          "kind": "action",
+          "label": "ตั้งค่าเว็บ0",
+          "images": [
+            "media/ui/index-09-page"
+          ],
+          "text": "เปิดหน้า /media",
+          "options": [
+            "- main:",
+            "  - heading \"หมวด\" [level=3]",
+            "  - button \"เพิ่มหมวด\"",
+            "  - list:",
+            "    - listitem:",
+            "      - button \"ทั้งหมด 11\"",
+            "    - listitem:",
+            "      - button \"ไม่มีหมวด 0\"",
+            "    - listitem:",
+            "      - button \"VIP 11\"",
+            "      - button \"เมนูหมวด VIP\"",
+            "    - listitem:",
+            "      - button \"กิจกรรม 0\"",
+            "      - button \"เมนูหมวด กิจกรรม\"",
+            "    - listitem:",
+            "      - button \"เกม 0\"",
+            "      - button \"เมนูหมวด เกม\"",
+            "    - listitem:",
+            "      - button \"ช่องทางสมัคร 0\"",
+            "      - button \"เมนูหมวด ช่องทางสมัคร\"",
+            "    - listitem:",
+            "      - button \"แชท 0\"",
+            "      - button \"เมนูหมวด แชท\"",
+            "    - listitem:",
+            "      - button \"ตั้งค่าเว็บ 0\"",
+            "      - button \"เมนูหมวด ตั้งค่าเว็บ\"",
+            "    - listitem:",
+            "      - button \"แบนเนอร์ 0\"",
+            "      - button \"เมนูหมวด แบนเนอร์\"",
+            "    - listitem:",
+            "      - button \"ป็อปอัพ 0\"",
+            "      - button \"เมนูหมวด ป็อปอัพ\"",
+            "    - listitem:",
+            "      - button \"โปรโมชั่น 0\"",
+            "      - button \"เมนูหมวด โปรโมชั่น\"",
+            "    - listitem:",
+            "      - button \"ร้านค้าเพชร 0\"",
+            "      - button \"เมนูหมวด ร้านค้าเพชร\"",
+            "    - listitem:",
+            "      - button \"วงล้อเสี่ยงโชค 0\"",
+            "      - button \"เมนูหมวด วงล้อเสี่ยงโชค\"",
+            "  - heading \"คลังรูป\" [level=3]",
+            "  - button \"รีเฟรช\"",
+            "  - button \"อัปโหลด\"",
+            "  - textbox \"ค้นหารูป\":",
+            "    - /placeholder: ค้นหาชื่อไฟล์หรือ alt",
+            "  - tablist \"กรองตามสถานะ\":",
+            "    - tab \"ทั้งหมด\" [selected]",
+            "    - tab \"ไม่ได้ใช้\"",
+            "    - tab \"ใกล้ถูกลบ\"",
+            "    - tab \"ปักหมุด\"",
+            "  - text: ใช้ไป 0 B / 1 GB",
+            "  - progressbar \"พื้นที่คลังรูปที่ใช้ไป\"",
+            "  - paragraph: ยังไม่มีรูปในหมวดนี้ กดอัปโหลด หรือลากไฟล์มาวางที่นี่",
+            "  - text: 0-0 จาก 0",
+            "  - combobox \"จำนวนต่อหน้า\": \"50\"",
+            "  - navigation \"เปลี่ยนหน้า\":",
+            "    - button \"หน้าก่อนหน้า\" [disabled]",
+            "    - button \"1\"",
+            "    - button \"หน้าถัดไป\" [disabled]"
+          ]
+        },
+        {
+          "id": "index-card01",
+          "kind": "region",
+          "label": "คลังรูป",
+          "images": [
+            "media/ui/index-card01"
+          ],
+          "text": "คลังรูป\nอัปโหลด\nทั้งหมด\nไม่ได้ใช้\nใกล้ถูกลบ\nปักหมุด\nใช้ไป 0 B / 1 GB\nเลือกทั้งหน้า\nvip10.png\nใช้ 1 ที่\nvip9.png\nใช้ 1 ที่\nvip8.png\nใช้ 1 ที่\nvip7.png\nใช้ 1 ที่\nvip6.png\nใช้ 1 ที่\nvip5.png\nใช้ 1 ที่\nvip4.png\nใช้ 1 ที่\nvip3.png\nใช้ 1 ที่\nvip2.png\nใช้ 1 ที่\nvip1.png\nใช้ 1 ที่\nvip0.png\nใช้ 1 ที่\n1-11 จาก 11\n50\n1"
+        }
+      ]
+    },
+    {
+      "view": "s1",
+      "label": "แท็บ: ไม่ได้ใช้",
+      "items": [
+        {
+          "id": "s1-01",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "media/ui/s1-01"
+          ],
+          "text": "20 | 50 | 100",
+          "options": [
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "s1-02",
+          "kind": "menu",
+          "label": "เมนูหมวด VIP",
+          "images": [
+            "media/ui/s1-02"
+          ],
+          "text": "เปลี่ยนชื่อ | ลบหมวด",
+          "options": [
+            "เปลี่ยนชื่อ",
+            "ลบหมวด"
+          ]
+        },
+        {
+          "id": "s1-03",
+          "kind": "menu",
+          "label": "เมนูหมวด กิจกรรม",
+          "images": [
+            "media/ui/s1-03"
+          ],
+          "text": "เปลี่ยนชื่อ | ลบหมวด",
+          "options": [
+            "เปลี่ยนชื่อ",
+            "ลบหมวด"
+          ]
+        },
+        {
+          "id": "s1-04",
+          "kind": "icon",
+          "label": "เพิ่มหมวด",
+          "images": [
+            "media/ui/s1-04"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s1-05",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "media/ui/s1-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s1-06",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s1-07",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s1-08",
+          "kind": "action",
+          "label": "ตั้งค่าเว็บ0",
+          "images": [
+            "media/ui/s1-08-page"
+          ],
+          "text": "เปิดหน้า /media",
+          "options": [
+            "- main:",
+            "  - heading \"หมวด\" [level=3]",
+            "  - button \"เพิ่มหมวด\"",
+            "  - list:",
+            "    - listitem:",
+            "      - button \"ทั้งหมด 11\"",
+            "    - listitem:",
+            "      - button \"ไม่มีหมวด 0\"",
+            "    - listitem:",
+            "      - button \"VIP 11\"",
+            "      - button \"เมนูหมวด VIP\"",
+            "    - listitem:",
+            "      - button \"กิจกรรม 0\"",
+            "      - button \"เมนูหมวด กิจกรรม\"",
+            "    - listitem:",
+            "      - button \"เกม 0\"",
+            "      - button \"เมนูหมวด เกม\"",
+            "    - listitem:",
+            "      - button \"ช่องทางสมัคร 0\"",
+            "      - button \"เมนูหมวด ช่องทางสมัคร\"",
+            "    - listitem:",
+            "      - button \"แชท 0\"",
+            "      - button \"เมนูหมวด แชท\"",
+            "    - listitem:",
+            "      - button \"ตั้งค่าเว็บ 0\"",
+            "      - button \"เมนูหมวด ตั้งค่าเว็บ\"",
+            "    - listitem:",
+            "      - button \"แบนเนอร์ 0\"",
+            "      - button \"เมนูหมวด แบนเนอร์\"",
+            "    - listitem:",
+            "      - button \"ป็อปอัพ 0\"",
+            "      - button \"เมนูหมวด ป็อปอัพ\"",
+            "    - listitem:",
+            "      - button \"โปรโมชั่น 0\"",
+            "      - button \"เมนูหมวด โปรโมชั่น\"",
+            "    - listitem:",
+            "      - button \"ร้านค้าเพชร 0\"",
+            "      - button \"เมนูหมวด ร้านค้าเพชร\"",
+            "    - listitem:",
+            "      - button \"วงล้อเสี่ยงโชค 0\"",
+            "      - button \"เมนูหมวด วงล้อเสี่ยงโชค\"",
+            "  - heading \"คลังรูป\" [level=3]",
+            "  - button \"รีเฟรช\"",
+            "  - button \"อัปโหลด\"",
+            "  - textbox \"ค้นหารูป\":",
+            "    - /placeholder: ค้นหาชื่อไฟล์หรือ alt",
+            "  - tablist \"กรองตามสถานะ\":",
+            "    - tab \"ทั้งหมด\"",
+            "    - tab \"ไม่ได้ใช้\" [selected]",
+            "    - tab \"ใกล้ถูกลบ\"",
+            "    - tab \"ปักหมุด\"",
+            "  - text: ใช้ไป 0 B / 1 GB",
+            "  - progressbar \"พื้นที่คลังรูปที่ใช้ไป\"",
+            "  - paragraph: ไม่พบรูปที่ตรงกับตัวกรอง กดอัปโหลด หรือลากไฟล์มาวางที่นี่",
+            "  - text: 0-0 จาก 0",
+            "  - combobox \"จำนวนต่อหน้า\": \"50\"",
+            "  - navigation \"เปลี่ยนหน้า\":",
+            "    - button \"หน้าก่อนหน้า\" [disabled]",
+            "    - button \"1\"",
+            "    - button \"หน้าถัดไป\" [disabled]"
+          ]
+        },
+        {
+          "id": "s1-card01",
+          "kind": "region",
+          "label": "คลังรูป",
+          "images": [
+            "media/ui/s1-card01"
+          ],
+          "text": "คลังรูป\nอัปโหลด\nทั้งหมด\nไม่ได้ใช้\nใกล้ถูกลบ\nปักหมุด\nใช้ไป 0 B / 1 GB\n\nไม่พบรูปที่ตรงกับตัวกรอง\nกดอัปโหลด หรือลากไฟล์มาวางที่นี่\n\n0-0 จาก 0\n50\n1"
+        }
+      ]
+    },
+    {
+      "view": "s2",
+      "label": "แท็บ: ใกล้ถูกลบ",
+      "items": [
+        {
+          "id": "s2-01",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "media/ui/s2-01"
+          ],
+          "text": "20 | 50 | 100",
+          "options": [
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "s2-02",
+          "kind": "menu",
+          "label": "เมนูหมวด VIP",
+          "images": [
+            "media/ui/s2-02"
+          ],
+          "text": "เปลี่ยนชื่อ | ลบหมวด",
+          "options": [
+            "เปลี่ยนชื่อ",
+            "ลบหมวด"
+          ]
+        },
+        {
+          "id": "s2-03",
+          "kind": "menu",
+          "label": "เมนูหมวด กิจกรรม",
+          "images": [
+            "media/ui/s2-03"
+          ],
+          "text": "เปลี่ยนชื่อ | ลบหมวด",
+          "options": [
+            "เปลี่ยนชื่อ",
+            "ลบหมวด"
+          ]
+        },
+        {
+          "id": "s2-04",
+          "kind": "icon",
+          "label": "เพิ่มหมวด",
+          "images": [
+            "media/ui/s2-04"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s2-05",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "media/ui/s2-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s2-06",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s2-07",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s2-08",
+          "kind": "action",
+          "label": "ตั้งค่าเว็บ0",
+          "images": [
+            "media/ui/s2-08-page"
+          ],
+          "text": "เปิดหน้า /media",
+          "options": [
+            "- main:",
+            "  - heading \"หมวด\" [level=3]",
+            "  - button \"เพิ่มหมวด\"",
+            "  - list:",
+            "    - listitem:",
+            "      - button \"ทั้งหมด 11\"",
+            "    - listitem:",
+            "      - button \"ไม่มีหมวด 0\"",
+            "    - listitem:",
+            "      - button \"VIP 11\"",
+            "      - button \"เมนูหมวด VIP\"",
+            "    - listitem:",
+            "      - button \"กิจกรรม 0\"",
+            "      - button \"เมนูหมวด กิจกรรม\"",
+            "    - listitem:",
+            "      - button \"เกม 0\"",
+            "      - button \"เมนูหมวด เกม\"",
+            "    - listitem:",
+            "      - button \"ช่องทางสมัคร 0\"",
+            "      - button \"เมนูหมวด ช่องทางสมัคร\"",
+            "    - listitem:",
+            "      - button \"แชท 0\"",
+            "      - button \"เมนูหมวด แชท\"",
+            "    - listitem:",
+            "      - button \"ตั้งค่าเว็บ 0\"",
+            "      - button \"เมนูหมวด ตั้งค่าเว็บ\"",
+            "    - listitem:",
+            "      - button \"แบนเนอร์ 0\"",
+            "      - button \"เมนูหมวด แบนเนอร์\"",
+            "    - listitem:",
+            "      - button \"ป็อปอัพ 0\"",
+            "      - button \"เมนูหมวด ป็อปอัพ\"",
+            "    - listitem:",
+            "      - button \"โปรโมชั่น 0\"",
+            "      - button \"เมนูหมวด โปรโมชั่น\"",
+            "    - listitem:",
+            "      - button \"ร้านค้าเพชร 0\"",
+            "      - button \"เมนูหมวด ร้านค้าเพชร\"",
+            "    - listitem:",
+            "      - button \"วงล้อเสี่ยงโชค 0\"",
+            "      - button \"เมนูหมวด วงล้อเสี่ยงโชค\"",
+            "  - heading \"คลังรูป\" [level=3]",
+            "  - button \"รีเฟรช\"",
+            "  - button \"อัปโหลด\"",
+            "  - textbox \"ค้นหารูป\":",
+            "    - /placeholder: ค้นหาชื่อไฟล์หรือ alt",
+            "  - tablist \"กรองตามสถานะ\":",
+            "    - tab \"ทั้งหมด\"",
+            "    - tab \"ไม่ได้ใช้\"",
+            "    - tab \"ใกล้ถูกลบ\" [selected]",
+            "    - tab \"ปักหมุด\"",
+            "  - text: ใช้ไป 0 B / 1 GB",
+            "  - progressbar \"พื้นที่คลังรูปที่ใช้ไป\"",
+            "  - paragraph: ไม่พบรูปที่ตรงกับตัวกรอง กดอัปโหลด หรือลากไฟล์มาวางที่นี่",
+            "  - text: 0-0 จาก 0",
+            "  - combobox \"จำนวนต่อหน้า\": \"50\"",
+            "  - navigation \"เปลี่ยนหน้า\":",
+            "    - button \"หน้าก่อนหน้า\" [disabled]",
+            "    - button \"1\"",
+            "    - button \"หน้าถัดไป\" [disabled]"
+          ]
+        },
+        {
+          "id": "s2-card01",
+          "kind": "region",
+          "label": "คลังรูป",
+          "images": [
+            "media/ui/s2-card01"
+          ],
+          "text": "คลังรูป\nอัปโหลด\nทั้งหมด\nไม่ได้ใช้\nใกล้ถูกลบ\nปักหมุด\nใช้ไป 0 B / 1 GB\n\nไม่พบรูปที่ตรงกับตัวกรอง\nกดอัปโหลด หรือลากไฟล์มาวางที่นี่\n\n0-0 จาก 0\n50\n1"
+        }
+      ]
+    },
+    {
+      "view": "s3",
+      "label": "แท็บ: ปักหมุด",
+      "items": [
+        {
+          "id": "s3-01",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "media/ui/s3-01"
+          ],
+          "text": "20 | 50 | 100",
+          "options": [
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "s3-02",
+          "kind": "menu",
+          "label": "เมนูหมวด VIP",
+          "images": [
+            "media/ui/s3-02"
+          ],
+          "text": "เปลี่ยนชื่อ | ลบหมวด",
+          "options": [
+            "เปลี่ยนชื่อ",
+            "ลบหมวด"
+          ]
+        },
+        {
+          "id": "s3-03",
+          "kind": "menu",
+          "label": "เมนูหมวด กิจกรรม",
+          "images": [
+            "media/ui/s3-03"
+          ],
+          "text": "เปลี่ยนชื่อ | ลบหมวด",
+          "options": [
+            "เปลี่ยนชื่อ",
+            "ลบหมวด"
+          ]
+        },
+        {
+          "id": "s3-04",
+          "kind": "icon",
+          "label": "เพิ่มหมวด",
+          "images": [
+            "media/ui/s3-04"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s3-05",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "media/ui/s3-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s3-06",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s3-07",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s3-08",
+          "kind": "action",
+          "label": "ตั้งค่าเว็บ0",
+          "images": [
+            "media/ui/s3-08-page"
+          ],
+          "text": "เปิดหน้า /media",
+          "options": [
+            "- main:",
+            "  - heading \"หมวด\" [level=3]",
+            "  - button \"เพิ่มหมวด\"",
+            "  - list:",
+            "    - listitem:",
+            "      - button \"ทั้งหมด 11\"",
+            "    - listitem:",
+            "      - button \"ไม่มีหมวด 0\"",
+            "    - listitem:",
+            "      - button \"VIP 11\"",
+            "      - button \"เมนูหมวด VIP\"",
+            "    - listitem:",
+            "      - button \"กิจกรรม 0\"",
+            "      - button \"เมนูหมวด กิจกรรม\"",
+            "    - listitem:",
+            "      - button \"เกม 0\"",
+            "      - button \"เมนูหมวด เกม\"",
+            "    - listitem:",
+            "      - button \"ช่องทางสมัคร 0\"",
+            "      - button \"เมนูหมวด ช่องทางสมัคร\"",
+            "    - listitem:",
+            "      - button \"แชท 0\"",
+            "      - button \"เมนูหมวด แชท\"",
+            "    - listitem:",
+            "      - button \"ตั้งค่าเว็บ 0\"",
+            "      - button \"เมนูหมวด ตั้งค่าเว็บ\"",
+            "    - listitem:",
+            "      - button \"แบนเนอร์ 0\"",
+            "      - button \"เมนูหมวด แบนเนอร์\"",
+            "    - listitem:",
+            "      - button \"ป็อปอัพ 0\"",
+            "      - button \"เมนูหมวด ป็อปอัพ\"",
+            "    - listitem:",
+            "      - button \"โปรโมชั่น 0\"",
+            "      - button \"เมนูหมวด โปรโมชั่น\"",
+            "    - listitem:",
+            "      - button \"ร้านค้าเพชร 0\"",
+            "      - button \"เมนูหมวด ร้านค้าเพชร\"",
+            "    - listitem:",
+            "      - button \"วงล้อเสี่ยงโชค 0\"",
+            "      - button \"เมนูหมวด วงล้อเสี่ยงโชค\"",
+            "  - heading \"คลังรูป\" [level=3]",
+            "  - button \"รีเฟรช\"",
+            "  - button \"อัปโหลด\"",
+            "  - textbox \"ค้นหารูป\":",
+            "    - /placeholder: ค้นหาชื่อไฟล์หรือ alt",
+            "  - tablist \"กรองตามสถานะ\":",
+            "    - tab \"ทั้งหมด\"",
+            "    - tab \"ไม่ได้ใช้\"",
+            "    - tab \"ใกล้ถูกลบ\"",
+            "    - tab \"ปักหมุด\" [selected]",
+            "  - text: ใช้ไป 0 B / 1 GB",
+            "  - progressbar \"พื้นที่คลังรูปที่ใช้ไป\"",
+            "  - paragraph: ไม่พบรูปที่ตรงกับตัวกรอง กดอัปโหลด หรือลากไฟล์มาวางที่นี่",
+            "  - text: 0-0 จาก 0",
+            "  - combobox \"จำนวนต่อหน้า\": \"50\"",
+            "  - navigation \"เปลี่ยนหน้า\":",
+            "    - button \"หน้าก่อนหน้า\" [disabled]",
+            "    - button \"1\"",
+            "    - button \"หน้าถัดไป\" [disabled]"
+          ]
+        },
+        {
+          "id": "s3-card01",
+          "kind": "region",
+          "label": "คลังรูป",
+          "images": [
+            "media/ui/s3-card01"
+          ],
+          "text": "คลังรูป\nอัปโหลด\nทั้งหมด\nไม่ได้ใช้\nใกล้ถูกลบ\nปักหมุด\nใช้ไป 0 B / 1 GB\n\nไม่พบรูปที่ตรงกับตัวกรอง\nกดอัปโหลด หรือลากไฟล์มาวางที่นี่\n\n0-0 จาก 0\n50\n1"
+        }
+      ]
+    }
+  ]
+}

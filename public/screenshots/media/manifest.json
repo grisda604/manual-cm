@@ -1,0 +1,25 @@
+{
+  "slug": "media",
+  "path": "/media",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-10-27T07:56:06.607Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "ไม่ได้ใช้",
+      "kind": "tab"
+    },
+    {
+      "key": "s2",
+      "label": "ใกล้ถูกลบ",
+      "kind": "tab"
+    },
+    {
+      "key": "s3",
+      "label": "ปักหมุด",
+      "kind": "tab"
+    }
+  ]
+}

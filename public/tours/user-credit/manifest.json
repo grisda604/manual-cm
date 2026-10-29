@@ -1,0 +1,68 @@
+{
+  "id": "user-credit",
+  "title": "เพิ่ม / ลดเครดิตลูกค้า",
+  "docs": "/docs/users",
+  "themes": [
+    "dark",
+    "light"
+  ],
+  "capturedAt": "2026-10-27T12:01:47.372Z",
+  "steps": [
+    {
+      "n": 1,
+      "title": "ปุ่มเพิ่มเครดิตในแต่ละแถว",
+      "description": "แต่ละแถวมีปุ่มเพิ่ม/ลดเครดิตแยกจากกัน",
+      "tips": [],
+      "image": "01.png"
+    },
+    {
+      "n": 2,
+      "title": "หน้าต่างเติมเครดิต",
+      "description": "",
+      "tips": [],
+      "image": "02.png"
+    },
+    {
+      "n": 3,
+      "title": "เลือกรูปแบบ",
+      "description": "แมนนวล = มีการโอนจริง · ปรับยอด = ไม่มีการโอน",
+      "tips": [],
+      "image": "03.png"
+    },
+    {
+      "n": 4,
+      "title": "จำนวนเงิน",
+      "description": "",
+      "tips": [],
+      "image": "04.png"
+    },
+    {
+      "n": 5,
+      "title": "บัญชีบริษัทที่รับเงิน",
+      "description": "",
+      "tips": [],
+      "image": "05.png"
+    },
+    {
+      "n": 6,
+      "title": "เลขอ้างอิงธนาคาร",
+      "description": "",
+      "tips": [],
+      "image": "06.png"
+    },
+    {
+      "n": 7,
+      "title": "หมายเหตุ",
+      "description": "ระบุเหตุผลที่ปรับเครดิต",
+      "tips": [],
+      "image": "07.png"
+    },
+    {
+      "n": 8,
+      "title": "ตรวจสอบแล้วกด เติมเครดิต",
+      "description": "",
+      "tips": [],
+      "image": "08.png"
+    }
+  ]
+}

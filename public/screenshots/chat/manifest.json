@@ -1,0 +1,76 @@
+{
+  "slug": "chat",
+  "path": "/chat",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-10-27T08:05:40.670Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "รายชื่อ",
+      "kind": "link",
+      "href": "/chat/contacts"
+    },
+    {
+      "key": "s2",
+      "label": "Ticket",
+      "kind": "link",
+      "href": "/chat/tickets"
+    },
+    {
+      "key": "s3",
+      "label": "ภาพรวม",
+      "kind": "link",
+      "href": "/chat/kpi"
+    },
+    {
+      "key": "s3-1",
+      "label": "ภาพรวม › พนักงาน",
+      "kind": "tab",
+      "href": "/chat/kpi",
+      "parent": "s3"
+    },
+    {
+      "key": "s3-2",
+      "label": "ภาพรวม › อันดับ",
+      "kind": "tab",
+      "href": "/chat/kpi",
+      "parent": "s3"
+    },
+    {
+      "key": "s3-3",
+      "label": "ภาพรวม › ประเมิน ticket",
+      "kind": "tab",
+      "href": "/chat/kpi",
+      "parent": "s3"
+    },
+    {
+      "key": "s3-4",
+      "label": "ภาพรวม › รายงานรายสัปดาห์",
+      "kind": "tab",
+      "href": "/chat/kpi",
+      "parent": "s3"
+    },
+    {
+      "key": "s3-5",
+      "label": "ภาพรวม › วิธีคิดคะแนน",
+      "kind": "tab",
+      "href": "/chat/kpi",
+      "parent": "s3"
+    },
+    {
+      "key": "s3-6",
+      "label": "ภาพรวม › ตั้งค่า KPI",
+      "kind": "tab",
+      "href": "/chat/kpi",
+      "parent": "s3"
+    },
+    {
+      "key": "s4",
+      "label": "ตั้งค่า",
+      "kind": "link",
+      "href": "/chat/settings"
+    }
+  ]
+}
