@@ -19,4 +19,5 @@ export async function middleware(req: NextRequest) {
   return NextResponse.redirect(url);
 }
 
-export const config = { matcher: ["/((?!_next/static|_next/image|favicon.ico).*)"] };
+// Node.js runtime: the Edge runtime crashed with MIDDLEWARE_INVOCATION_FAILED on Vercel
+export const config = { runtime: "nodejs", matcher: ["/((?!_next/static|_next/image|favicon.ico).*)"] };
