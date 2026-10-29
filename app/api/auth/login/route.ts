@@ -30,8 +30,14 @@ export async function POST(req: NextRequest) {
   }
   fails.delete(key);
 
+  let token: string;
+  try {
+    token = await signSession(user.username);
+  } catch {
+    return NextResponse.json({ error: "เซิร์ฟเวอร์ยังไม่ได้ตั้งค่า AUTH_SECRET" }, { status: 500 });
+  }
   const res = NextResponse.json({ ok: true, name: user.name });
-  res.cookies.set(COOKIE, await signSession(user.username), {
+  res.cookies.set(COOKIE, token, {
     httpOnly: true,
     sameSite: "lax",
     secure: process.env.NODE_ENV === "production" && req.nextUrl.protocol === "https:",

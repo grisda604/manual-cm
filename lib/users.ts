@@ -1,21 +1,11 @@
-import { readFileSync } from "node:fs";
-import path from "node:path";
+import usersFile from "../data/users.json";
 import { scryptSync, timingSafeEqual } from "node:crypto";
 
-/** Node-only: users come from data/users.json (created by scripts/seed-users.mjs; passwords are scrypt hashes). */
+/** Node-only: users come from data/users.json (bundled at build time; created by scripts/seed-users.mjs; passwords are scrypt hashes). */
 type User = { username: string; name: string; hash: string };
 
-let cache: User[] | null = null;
-const users = (): User[] => {
-  if (!cache) {
-    try {
-      cache = JSON.parse(readFileSync(path.join(process.cwd(), "data/users.json"), "utf8")).users;
-    } catch {
-      cache = [];
-    }
-  }
-  return cache!;
-};
+// imported (not read with fs) so it is bundled into the serverless function on Vercel
+const users = (): User[] => (usersFile as { users: User[] }).users;
 
 const DUMMY = "scrypt$00000000000000000000000000000000$" + "0".repeat(128);
 

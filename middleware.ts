@@ -4,7 +4,8 @@ import { COOKIE, readSession } from "@/lib/session";
 /** Everything (pages, screenshots, tours, search index) needs a valid session, except the login page and its API. */
 export async function middleware(req: NextRequest) {
   const { pathname, search } = req.nextUrl;
-  const user = await readSession(req.cookies.get(COOKIE)?.value);
+  // a broken/missing AUTH_SECRET must never take the site down with a 500 — treat as "not signed in"
+  const user = await readSession(req.cookies.get(COOKIE)?.value).catch(() => null);
 
   if (pathname === "/login") {
     return user ? NextResponse.redirect(new URL("/", req.url)) : NextResponse.next();
