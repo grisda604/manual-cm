@@ -33,6 +33,7 @@ export const NAV: NavGroup[] = [
       { title: "ผู้ใช้งาน", href: "/docs/users" },
       { title: "แอดมิน & สิทธิ์", href: "/docs/admins" },
       { title: "พนักงาน & กะ", href: "/docs/staff" },
+      { title: "ความเสี่ยงผู้เล่น", href: "/docs/risk" },
     ],
   },
   {
@@ -52,6 +53,7 @@ export const NAV: NavGroup[] = [
       { title: "แพ้ชนะผู้เล่น", href: "/docs/reports-players" },
       { title: "แพ้ชนะค่ายเกม", href: "/docs/reports-providers" },
       { title: "ยอดค้างเดิมพันกีฬา", href: "/docs/stock-sports" },
+      { title: "สรุปกำไรขาดทุนรายเดือน", href: "/docs/reports-monthly" },
     ],
   },
   {
@@ -66,8 +68,11 @@ export const NAV: NavGroup[] = [
       { title: "คูปอง", href: "/docs/coupon" },
       { title: "เช็คอินรายวัน", href: "/docs/check-in" },
       { title: "VIP", href: "/docs/vip" },
-      { title: "หวย", href: "/docs/lottery" },
+      { title: "หวย (ตั้งค่า)", href: "/docs/lottery" },
+      { title: "หวย: รายงานผลรางวัล", href: "/docs/lottery-results" },
+      { title: "หวย: ยกเลิกตั๋ว", href: "/docs/lottery-tickets" },
       { title: "ทายผล", href: "/docs/activities" },
+      { title: "Journey อัตโนมัติ", href: "/docs/journeys" },
     ],
   },
   {

@@ -1,0 +1,15 @@
+{
+  "slug": "reports-monthly",
+  "path": "/reports/monthly",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-11-15T06:34:15.850Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "ตาราง",
+      "kind": "tab"
+    }
+  ]
+}
