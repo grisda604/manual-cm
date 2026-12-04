@@ -1,8 +1,8 @@
 # AGENT.md — Flow สำหรับ Agent ที่รัน Capture Pipeline
 
-เอกสารนี้สำหรับ **Claude Code agent** (หรือ agent อื่นที่รันคำสั่งในเครื่องของผู้ใช้) ที่ถูกมอบหมายให้รันขั้นตอน "ถ่ายภาพหน้าจอ" ของโปรเจกต์นี้ (`cosmic-docs`) อ่านไฟล์นี้ให้จบก่อนรันคำสั่งใด ๆ
+เอกสารนี้สำหรับ **Claude Code agent** (หรือ agent อื่นที่รันคำสั่งในเครื่องของผู้ใช้) ที่ถูกมอบหมายให้รันขั้นตอน "ถ่ายภาพหน้าจอ" ของโปรเจกต์นี้ (root คือโฟลเดอร์ `backoffice-manual_1` ไม่มีโฟลเดอร์ `cosmic-docs` ซ้อนแล้ว) อ่านไฟล์นี้ให้จบก่อนรันคำสั่งใด ๆ
 
-โปรเจกต์นี้คือเว็บเอกสารการใช้งาน (Next.js + MDX) ของระบบ back-office จริง (`https://demo-cosmic.live`) ที่ใช้ **Playwright + driver.js** เปิดเบราว์เซอร์ไปเก็บภาพหน้าจอจากระบบจริง แล้วนำมาแสดงใน component `<Tour />` / `<Screenshot />` ของเอกสาร
+โปรเจกต์นี้คือเว็บเอกสารการใช้งาน (Next.js + MDX) ของระบบ back-office (**ปัจจุบันชี้ไป `https://callmebro.io` หน้า login คือ `/auth/login`**; ระบบเดโมเดิมคือ `https://demo-cosmic.live`) ที่ใช้ **Playwright + driver.js** เปิดเบราว์เซอร์ไปเก็บภาพหน้าจอจากระบบจริง แล้วนำมาแสดงใน component `<Tour />` / `<Screenshot />` ของเอกสาร
 
 ---
 
@@ -23,7 +23,7 @@
 
 ```bash
 node -v        # ต้องการ Node 18+
-cat package.json | grep '"name"'   # ยืนยันว่าอยู่ในโฟลเดอร์ cosmic-docs (ไม่ใช่โฟลเดอร์ซ้อน เช่น backoffice-manual_1/cosmic-docs ที่ยังไม่ cd เข้าไป)
+cat package.json | grep '"name"'   # ยืนยันว่าอยู่ใน root ของโปรเจกต์ (backoffice-manual_1) — บน Windows ใช้ path เต็มเสมอ เพราะ cwd อาจเปลี่ยน
 ```
 
 ถ้า `node_modules` ยังไม่มี:
@@ -53,10 +53,23 @@ ls .auth/state.json 2>/dev/null && echo "มี session แล้ว" || echo "�
 ถ้าไม่มี `.auth/state.json`:
 
 1. แจ้งผู้ใช้ให้รันเองในเทอร์มินัล: `npm run tour:login`
-2. บอกผู้ใช้ว่า: เบราว์เซอร์จะเปิดขึ้น (headed) ให้ผู้ใช้ **ล็อกอินด้วยตัวเอง** ที่หน้า `https://demo-cosmic.live` แล้วกลับมากด **Enter ในเทอร์มินัล** เพื่อบันทึก session
+2. บอกผู้ใช้ว่า: เบราว์เซอร์จะเปิดขึ้น (headed) ให้ผู้ใช้ **ล็อกอินด้วยตัวเอง** ที่หน้า `https://callmebro.io/auth/login` (พร้อม 2FA) แล้วกลับมากด **Enter ในเทอร์มินัล** เพื่อบันทึก session
 3. Agent รอจนกว่าผู้ใช้แจ้งว่า login สำเร็จ (เห็นข้อความ "บันทึก session แล้ว" หรือไฟล์ `.auth/state.json` ถูกสร้าง) ก่อนไปขั้นต่อไป — **ไม่ข้ามขั้นนี้แทนผู้ใช้**
 
-Session นี้มีอายุจำกัด (ขึ้นกับระบบ demo) ถ้า capture รอบหลังเจอ error ว่าหน้าเพจเด้งไปหน้า login ให้แจ้งผู้ใช้ให้รัน `tour:login` ใหม่
+Session นี้มีอายุจำกัด ถ้า capture รอบหลังเจอ error ว่าหน้าเพจเด้งไปหน้า login (หรือ `/api/auth/me` ตอบ 401 / หน้าว่าง) ให้แจ้งผู้ใช้ให้รัน `tour:login` ใหม่
+
+### 2.1 เป้าหมายของการ capture (`scripts/tour/config.ts`)
+
+- `baseURL` ค่าเริ่มต้น `https://callmebro.io` (ทับด้วย env `TOUR_BASE_URL`), `loginPath` ค่าเริ่มต้น `/auth/login` (ทับด้วย `TOUR_LOGIN_PATH`) — หน้า `login` ใน `scripts/tour/pages-config.ts` ใช้ path เดียวกัน
+- จะกลับไปถ่ายระบบเดโมเดิม: `$env:TOUR_BASE_URL="https://demo-cosmic.live"; $env:TOUR_LOGIN_PATH="/"` แล้วใช้ session ที่สำรองไว้ใน `.auth/state.demo-cosmic.json` (คัดลอกทับ `.auth/state.json` เฉพาะเมื่อผู้ใช้สั่ง)
+- ห้าม commit โฟลเดอร์ `.auth/`
+- เมนูที่ถ่ายเพิ่มจาก callmebro.io: `risk`, `reports-monthly`, `journeys`, `lottery-results`, `lottery-tickets` (เพิ่มใน `pages-config.ts`), หน้า `lottery` เขียนใหม่เป็น "หวย (ตั้งค่า)" — หน้าย่อยที่เป็นเมนูข้างแยกจากแท็บในหน้า ต้องเพิ่มเป็น slug ใหม่ใน `pages-config.ts`
+
+### 2.2 ระบบล็อกอินของเว็บคู่มือเอง (แยกจากระบบ back-office)
+
+- เว็บคู่มือมี auth ของตัวเอง: ผู้ใช้ 10 คน `cmmanual-01`…`cmmanual-10` เก็บเป็น scrypt hash ใน `data/users.json`, session เป็น JWT HS256 ใน cookie `cm_session`, `middleware.ts` ป้องกันทุกหน้ายกเว้น `/login`, `/api/auth/login`, `/logo.png`
+- ค่า `AUTH_SECRET` ตั้งใน Vercel env; ไฟล์ `credentials.local.txt` เป็นรหัสผ่านดิบ ห้าม commit/ห้ามนำไปกรอกที่ไหน
+- `vercel.json` กำหนด framework เป็น Next.js; commit ต้องมี author เป็น `grisda604` (ตั้ง `git config user.name/email` ใน repo) ไม่เช่นนั้น Vercel บล็อก deploy — ก่อน push ให้สลับ `gh auth switch --user grisda604`
 
 ---
 

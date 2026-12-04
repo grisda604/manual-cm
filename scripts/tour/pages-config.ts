@@ -1,6 +1,6 @@
 /** docs page slug (app/docs/<slug>) -> back office path */
 export const PAGES: { slug: string; path: string; auth?: boolean }[] = [
-  { slug: "login", path: "/", auth: false },
+  { slug: "login", path: "/auth/login", auth: false },
   { slug: "getting-started", path: "/" },
   { slug: "dashboard", path: "/" },
   { slug: "chat", path: "/chat" },

@@ -1,6 +1,8 @@
 export const CONFIG = {
-  /** Back office to capture from — demo by default, override with TOUR_BASE_URL */
-  baseURL: process.env.TOUR_BASE_URL ?? "https://demo-cosmic.live",
+  /** Back office to capture from — override with TOUR_BASE_URL */
+  baseURL: process.env.TOUR_BASE_URL ?? "https://callmebro.io",
+  /** Page opened by `npm run tour:login` (and captured as the "login" page) */
+  loginPath: process.env.TOUR_LOGIN_PATH ?? "/auth/login",
   authFile: ".auth/state.json",
   outDir: "public/tours",
   viewport: { width: 1440, height: 900 },
