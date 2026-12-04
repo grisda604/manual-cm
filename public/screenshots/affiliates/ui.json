@@ -1,0 +1,58 @@
+{
+  "slug": "affiliates",
+  "capturedAt": "2026-12-04T08:39:54.965Z",
+  "views": [
+    {
+      "view": "index",
+      "label": "หน้าหลัก",
+      "items": [
+        {
+          "id": "index-01",
+          "kind": "select",
+          "label": "สถานะ",
+          "images": [
+            "affiliates/ui/index-01"
+          ],
+          "text": "ทุกสถานะ | ปกติ | ระงับ",
+          "options": [
+            "ทุกสถานะ",
+            "ปกติ",
+            "ระงับ"
+          ]
+        },
+        {
+          "id": "index-02",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "affiliates/ui/index-02"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-03",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-04",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-card01",
+          "kind": "region",
+          "label": "พันธมิตร",
+          "images": [
+            "affiliates/ui/index-card01"
+          ],
+          "text": "พันธมิตร\nเพิ่มพันธมิตร\nทุกสถานะ\n#\tชื่อผู้ใช้\tชื่อ\tรหัสแนะนำ\tโหมด\tส่วนแบ่ง\tผู้เล่น\tหัวทีม\tเข้าสู่ระบบล่าสุด\tสร้างเมื่อ\tสถานะ\n1\t\ndevkid1\n\tสุดารัตน์\t\nDEVKID01\n\tทบยอด\t30.00%\t10\tdevlead\t—\t05 ส.ค. 2569\tปกติ\n2\t\ndevkid2\n\tภูมิ\t\nDEVKID02\n\tทบยอด\t40.00%\t8\tdevlead\t—\t05 ส.ค. 2569\tปกติ\n3\t\ndevlead\n\tธนพล\t\nDEVLEAD1\n\tทบยอด\t50.00%\t12\t—\t16 พ.ย. 2569 15:06:15\t01 ส.ค. 2569\tปกติ\n4\t\n imre et\n\tวรรณา\t\nSIMRESET\n\tล้างยอด\t35.00%\t8\t—\t—\t01 ส.ค. 2569\tปกติ\n5\t\n imlive\n\tกิตติ\t\nSIMLIVE1\n\tสด (ไม่มีรอบ)\t25.00%\t6\t—\t—\t01 ส.ค. 2569\tปกติ\n1-5 จาก 5\n1"
+        }
+      ]
+    }
+  ]
+}

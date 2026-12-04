@@ -35,4 +35,8 @@ export const PAGES: { slug: string; path: string; auth?: boolean }[] = [
   { slug: "channels", path: "/settings/channels" },
   { slug: "site-settings", path: "/settings/site" },
   { slug: "media", path: "/media" },
+  { slug: "marketing", path: "/marketing" },
+  { slug: "affiliates", path: "/affiliates" },
+  { slug: "users-imports", path: "/users/imports" },
+  { slug: "domains", path: "/settings/domains" },
 ];

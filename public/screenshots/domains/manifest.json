@@ -1,0 +1,15 @@
+{
+  "slug": "domains",
+  "path": "/settings/domains",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-12-04T08:37:44.439Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "Webhook",
+      "kind": "tab"
+    }
+  ]
+}

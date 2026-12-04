@@ -63,7 +63,7 @@ Session นี้มีอายุจำกัด ถ้า capture รอบ�
 - `baseURL` ค่าเริ่มต้น `https://callmebro.io` (ทับด้วย env `TOUR_BASE_URL`), `loginPath` ค่าเริ่มต้น `/auth/login` (ทับด้วย `TOUR_LOGIN_PATH`) — หน้า `login` ใน `scripts/tour/pages-config.ts` ใช้ path เดียวกัน
 - จะกลับไปถ่ายระบบเดโมเดิม: `$env:TOUR_BASE_URL="https://demo-cosmic.live"; $env:TOUR_LOGIN_PATH="/"` แล้วใช้ session ที่สำรองไว้ใน `.auth/state.demo-cosmic.json` (คัดลอกทับ `.auth/state.json` เฉพาะเมื่อผู้ใช้สั่ง)
 - ห้าม commit โฟลเดอร์ `.auth/`
-- เมนูที่ถ่ายเพิ่มจาก callmebro.io: `risk`, `reports-monthly`, `journeys`, `lottery-results`, `lottery-tickets` (เพิ่มใน `pages-config.ts`), หน้า `lottery` เขียนใหม่เป็น "หวย (ตั้งค่า)" — หน้าย่อยที่เป็นเมนูข้างแยกจากแท็บในหน้า ต้องเพิ่มเป็น slug ใหม่ใน `pages-config.ts`
+- เมนูที่ถ่ายเพิ่มจาก callmebro.io: `risk`, `reports-monthly`, `journeys`, `lottery-results`, `lottery-tickets`, `marketing` (4 หน้าย่อย), `affiliates`, `users-imports`, `domains` (เพิ่มใน `pages-config.ts`), หน้า `lottery` เขียนใหม่เป็น "หวย (ตั้งค่า)" — หน้าย่อยที่เป็นเมนูข้างแยกจากแท็บในหน้า ต้องเพิ่มเป็น slug ใหม่ใน `pages-config.ts`
 
 ### 2.2 ระบบล็อกอินของเว็บคู่มือเอง (แยกจากระบบ back-office)
 

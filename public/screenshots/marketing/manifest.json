@@ -1,0 +1,28 @@
+{
+  "slug": "marketing",
+  "path": "/marketing",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-12-04T08:37:20.801Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "ลิงก์",
+      "kind": "link",
+      "href": "/marketing/links"
+    },
+    {
+      "key": "s2",
+      "label": "อันดับ",
+      "kind": "link",
+      "href": "/marketing/ranking"
+    },
+    {
+      "key": "s3",
+      "label": "ตั้งค่า",
+      "kind": "link",
+      "href": "/marketing/settings"
+    }
+  ]
+}

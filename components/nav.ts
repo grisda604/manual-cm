@@ -33,7 +33,10 @@ export const NAV: NavGroup[] = [
       { title: "ผู้ใช้งาน", href: "/docs/users" },
       { title: "แอดมิน & สิทธิ์", href: "/docs/admins" },
       { title: "พนักงาน & กะ", href: "/docs/staff" },
+      { title: "การตลาด", href: "/docs/marketing" },
+      { title: "พันธมิตร", href: "/docs/affiliates" },
       { title: "ความเสี่ยงผู้เล่น", href: "/docs/risk" },
+      { title: "ย้ายลูกค้า (นำเข้า)", href: "/docs/users-imports" },
     ],
   },
   {
@@ -85,6 +88,7 @@ export const NAV: NavGroup[] = [
       { title: "ช่องทางสมัคร", href: "/docs/channels" },
       { title: "ตั้งค่าขั้นสูง", href: "/docs/site-settings" },
       { title: "คลังรูป", href: "/docs/media" },
+      { title: "โดเมน", href: "/docs/domains" },
     ],
   },
 ];

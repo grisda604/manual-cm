@@ -1,0 +1,59 @@
+{
+  "slug": "users-imports",
+  "capturedAt": "2026-12-04T08:40:10.301Z",
+  "views": [
+    {
+      "view": "index",
+      "label": "หน้าหลัก",
+      "items": [
+        {
+          "id": "index-01",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "users-imports/ui/index-01"
+          ],
+          "text": "10 | 20 | 50 | 100",
+          "options": [
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "index-02",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "users-imports/ui/index-02"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-03",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-04",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-card01",
+          "kind": "region",
+          "label": "ย้ายลูกค้า (นำเข้า)",
+          "images": [
+            "users-imports/ui/index-card01"
+          ],
+          "text": "ย้ายลูกค้า (นำเข้า)\nดาวน์โหลดแบบฟอร์ม\nอัปโหลดไฟล์\n#\tชื่อ\tสถานะ\tลูกค้า\tหมดเขตรับสิทธิ์\tสร้างโดย\t\nการดำเนินการ\n\n1\t\nรายชื่อจาก LINE OA พฤศจิกายน (เดโม่)\nline-oa-nov.xl x\n\tฉบับร่าง\tกลับมาแล้ว 0 · พร้อม 9 · มีปัญหา 2\t22 ม.ค. 2570 14:06:20\t\nปกรณ์ เรืองศรี\n22 พ.ย. 2569 18:06:20\n\t\n\n2\t\nทดสอบย้ายข้อมูล\nplayer-import-template (1).xl x\n\tเปิดรับสิทธิ์\tกลับมาแล้ว 1 · พร้อม 1 · มีปัญหา 0\t01 ม.ค. 2570 00:00:00\t\nSuper Admini trator\n21 พ.ย. 2569 22:22:47\n\t\n\n3\t\nลูกค้าเก่า ไฟล์ทดลอง (เดโม่)\nte t-import.xl x\n\tยกเลิกแล้ว\tกลับมาแล้ว 0 · พร้อม 0 · มีปัญหา 2\t—\t\nปกรณ์ เรืองศรี\n14 พ.ย. 2569 13:16:20\n\t\n\n4\t\nลูกค้าเก่าเว็บ"
+        }
+      ]
+    }
+  ]
+}
