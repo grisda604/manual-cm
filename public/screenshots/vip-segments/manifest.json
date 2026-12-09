@@ -1,0 +1,22 @@
+{
+  "slug": "vip-segments",
+  "path": "/vip/segments",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-12-09T15:41:24.303Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "ระดับ VIP",
+      "kind": "link",
+      "href": "/vip"
+    },
+    {
+      "key": "s2",
+      "label": "ตั้งค่า",
+      "kind": "link",
+      "href": "/vip/settings"
+    }
+  ]
+}

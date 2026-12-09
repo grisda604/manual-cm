@@ -1,0 +1,53 @@
+{
+  "slug": "banks-truewallet",
+  "path": "/banks/truewallet",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-12-09T15:37:44.855Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "คลังจัดเก็บ",
+      "kind": "tab"
+    },
+    {
+      "key": "s2",
+      "label": "ธนาคาร",
+      "kind": "link",
+      "href": "/banks"
+    },
+    {
+      "key": "s2-1",
+      "label": "ธนาคาร › คลังจัดเก็บ",
+      "kind": "tab",
+      "href": "/banks",
+      "parent": "s2"
+    },
+    {
+      "key": "s3",
+      "label": "เพย์เมนต์",
+      "kind": "link",
+      "href": "/banks/gateways"
+    },
+    {
+      "key": "s4",
+      "label": "ลำดับการฝาก",
+      "kind": "link",
+      "href": "/banks/pools"
+    },
+    {
+      "key": "s4-1",
+      "label": "ลำดับการฝาก › แผนผัง",
+      "kind": "tab",
+      "href": "/banks/pools",
+      "parent": "s4"
+    },
+    {
+      "key": "s5",
+      "label": "ตั้งค่า",
+      "kind": "link",
+      "href": "/banks/settings"
+    }
+  ]
+}

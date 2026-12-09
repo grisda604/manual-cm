@@ -39,4 +39,12 @@ export const PAGES: { slug: string; path: string; auth?: boolean }[] = [
   { slug: "affiliates", path: "/affiliates" },
   { slug: "users-imports", path: "/users/imports" },
   { slug: "domains", path: "/settings/domains" },
+  { slug: "banks-truewallet", path: "/banks/truewallet" },
+  { slug: "banks-pools", path: "/banks/pools" },
+  { slug: "deposits-approvals", path: "/deposits/approvals" },
+  { slug: "deposits-unmatched", path: "/deposits/unmatched" },
+  { slug: "promotions-deposit-streak", path: "/promotions/deposit-streak" },
+  { slug: "site-theme", path: "/settings/site/theme" },
+  { slug: "site-push", path: "/settings/site/push" },
+  { slug: "vip-segments", path: "/vip/segments" },
 ];

@@ -1,0 +1,58 @@
+{
+  "slug": "deposits-unmatched",
+  "path": "/deposits/unmatched",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-12-09T15:39:22.281Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "เติมแล้ว",
+      "kind": "tab"
+    },
+    {
+      "key": "s2",
+      "label": "ไม่เติม",
+      "kind": "tab"
+    },
+    {
+      "key": "s3",
+      "label": "ภายในแบรนด์",
+      "kind": "tab"
+    },
+    {
+      "key": "s4",
+      "label": "รายการฝาก",
+      "kind": "link",
+      "href": "/deposits"
+    },
+    {
+      "key": "s5",
+      "label": "รออนุมัติ",
+      "kind": "link",
+      "href": "/deposits/approvals"
+    },
+    {
+      "key": "s5-1",
+      "label": "รออนุมัติ › อนุมัติแล้ว",
+      "kind": "tab",
+      "href": "/deposits/approvals",
+      "parent": "s5"
+    },
+    {
+      "key": "s5-2",
+      "label": "รออนุมัติ › ปฏิเสธแล้ว",
+      "kind": "tab",
+      "href": "/deposits/approvals",
+      "parent": "s5"
+    },
+    {
+      "key": "s5-3",
+      "label": "รออนุมัติ › หมดอายุ",
+      "kind": "tab",
+      "href": "/deposits/approvals",
+      "parent": "s5"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "site-theme",
+  "path": "/settings/site/theme",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-12-09T15:40:31.282Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "สีเรียบ",
+      "kind": "tab"
+    },
+    {
+      "key": "s2",
+      "label": "การค้นหา",
+      "kind": "link",
+      "href": "/settings/site"
+    },
+    {
+      "key": "s3",
+      "label": "สถิติผู้เข้าชม",
+      "kind": "link",
+      "href": "/settings/site/analytics"
+    },
+    {
+      "key": "s4",
+      "label": "ช่องทางติดต่อ",
+      "kind": "link",
+      "href": "/settings/site/contacts"
+    },
+    {
+      "key": "s5",
+      "label": "ปิดปรับปรุง",
+      "kind": "link",
+      "href": "/settings/site/maintenance"
+    },
+    {
+      "key": "s6",
+      "label": "แจ้งเตือน",
+      "kind": "link",
+      "href": "/settings/site/push"
+    }
+  ]
+}

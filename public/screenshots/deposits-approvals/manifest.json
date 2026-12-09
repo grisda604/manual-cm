@@ -1,0 +1,58 @@
+{
+  "slug": "deposits-approvals",
+  "path": "/deposits/approvals",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-12-09T15:38:51.070Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "อนุมัติแล้ว",
+      "kind": "tab"
+    },
+    {
+      "key": "s2",
+      "label": "ปฏิเสธแล้ว",
+      "kind": "tab"
+    },
+    {
+      "key": "s3",
+      "label": "หมดอายุ",
+      "kind": "tab"
+    },
+    {
+      "key": "s4",
+      "label": "รายการฝาก",
+      "kind": "link",
+      "href": "/deposits"
+    },
+    {
+      "key": "s5",
+      "label": "ฝากไม่สำเร็จ",
+      "kind": "link",
+      "href": "/deposits/unmatched"
+    },
+    {
+      "key": "s5-1",
+      "label": "ฝากไม่สำเร็จ › เติมแล้ว",
+      "kind": "tab",
+      "href": "/deposits/unmatched",
+      "parent": "s5"
+    },
+    {
+      "key": "s5-2",
+      "label": "ฝากไม่สำเร็จ › ไม่เติม",
+      "kind": "tab",
+      "href": "/deposits/unmatched",
+      "parent": "s5"
+    },
+    {
+      "key": "s5-3",
+      "label": "ฝากไม่สำเร็จ › ภายในแบรนด์",
+      "kind": "tab",
+      "href": "/deposits/unmatched",
+      "parent": "s5"
+    }
+  ]
+}

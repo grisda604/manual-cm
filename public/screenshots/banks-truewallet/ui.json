@@ -1,0 +1,776 @@
+{
+  "slug": "banks-truewallet",
+  "capturedAt": "2026-12-09T15:43:32.480Z",
+  "views": [
+    {
+      "view": "index",
+      "label": "หน้าหลัก",
+      "items": [
+        {
+          "id": "index-01",
+          "kind": "select",
+          "label": "บัญชี",
+          "images": [
+            "banks-truewallet/ui/index-01"
+          ],
+          "text": "ทุกประเภท | รับเงิน | ถอนเงิน | พักเงิน",
+          "options": [
+            "ทุกประเภท",
+            "รับเงิน",
+            "ถอนเงิน",
+            "พักเงิน"
+          ]
+        },
+        {
+          "id": "index-02",
+          "kind": "select",
+          "label": "บัญชี",
+          "images": [
+            "banks-truewallet/ui/index-02"
+          ],
+          "text": "ทุกระบบ | สลิป | SMS | GATEWAY | บอท | แมนนวล | API",
+          "options": [
+            "ทุกระบบ",
+            "สลิป",
+            "SMS",
+            "GATEWAY",
+            "บอท",
+            "แมนนวล",
+            "API"
+          ]
+        },
+        {
+          "id": "index-03",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "banks-truewallet/ui/index-03"
+          ],
+          "text": "10 | 20 | 50 | 100",
+          "options": [
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "index-04",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "banks-truewallet/ui/index-04"
+          ],
+          "text": ""
+        },
+        {
+          "id": "index-05",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-06",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "index-07",
+          "kind": "action",
+          "label": "เพิ่มบัญชี",
+          "images": [
+            "banks-truewallet/ui/index-07-dialog",
+            "banks-truewallet/ui/index-07-zoom",
+            "banks-truewallet/ui/index-07-sel1"
+          ],
+          "text": "- dialog \"เพิ่มบัญชี\":\n  - banner:\n    - heading \"เพิ่มบัญชี\" [level=2]\n    - paragraph: บัญชีธนาคารของบริษัทสำหรับรับเงินฝาก จ่ายเงินถอน หรือพักเงิน\n  - heading \"ประเภทบัญชี\" [level=4]\n  - radiogroup \"ประเภทบัญชี\":\n    - radio \"รับเงิน รับเงินฝากจากลูกค้า\" [checked]\n    - radio \"ถอนเงิน จ่ายเงินถอนให้ลูกค้า\"\n    - radio \"พักเงิน พักเงินระหว่างบัญชี ไม่แสดงให้ลูกค้า\"\n  - heading \"ธนาคาร\" [level=4]\n  - button \"ธนาคารไทยพาณิชย์ SCB\":\n    - img \"ธนาคารไทยพาณิชย์\"\n    - text: SCB\n  - button \"ธนาคารกสิกรไทย KBANK\":\n    - img \"ธนาคารกสิกรไทย\"\n    - text: KBANK\n  - button \"ธนาคารกรุงไทย KTB\":\n    - img \"ธนาคารกรุงไทย\"\n    - text: KTB\n  - button \"ธนาคารกรุงศรีอยุธยา BAY\":\n    - img \"ธนาคารกรุงศรีอยุธยา\"\n    - text: BAY\n  - button \"ธนาคารซีไอเอ็มบี CIMBT\":\n    - img \"ธนาคารซีไอเอ็มบี\"\n    - text: CIMBT\n  - button \"ธนาคารทหารไทยธนชาต TTB\":\n    - img \"ธนาคารทหารไทยธนชาต\"\n    - text: TTB\n  - button \"ธนาคารกรุงเทพ BBL\":\n    - img \"ธนาคารกรุงเทพ\"\n    - text: BBL\n  - button \"ธนาคารยูโอบี UOBT\":\n    - img \"ธนาคารยูโอบี\"\n    - text: UOBT\n  - button \"ธนาคารแลนด์ แอนด์ เฮ้าส์ LHFG\":\n    - img \"ธนาคารแลนด์ แอนด์ เฮ้าส์\"\n    - text: LHFG\n  - button \"ธนาคารสแตนดาร์ดชาร์เตอร์ด SCBT\":\n    - img \"ธนาคารสแตนดาร์ดชาร์เตอร์ด\"\n    - text: SCBT\n  - button \"ธนาคารออมสิน GSB\":\n    - img \"ธนาคารออมสิน\"\n    - text: GSB\n  - button \"ธนาคารเกียรตินาคินภัทร KKP\":\n    - img \"ธนาคารเกียรตินาคินภัทร\"\n    - text: KKP\n  - button \"ธนาคารซิตี้แบงก์ CITI\":\n    - img \"ธนาคารซิตี้แบงก์\"\n    - text: CITI\n  - button \"ธนาคารอาคารสงเคราะห์ GHB\":\n    - img \"ธนาคารอาคารสงเคราะห์\"\n    - text: GHB\n  - button \"ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร BAAC\":\n    - img \"ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร\"\n    - text: BAAC\n  - button \"ธนาคารอิสลามแห่งประเทศไทย ISBT\":\n    - img \"ธนาคารอิสลามแห่งประเทศไทย\"\n    - text: ISBT\n  - button \"ธนาคารทิสโก้ TISCO\":\n    - img \"ธนาคารทิสโก้\"\n    - text: TISCO\n  - button \"ธนาคารไทยเครดิตเพื่อรายย่อย CREDIT\":\n    - img \"ธนาคารไทยเครดิตเพื่อรายย่อย\"\n    - text: CREDIT\n  - button \"ทรูวอลเล็ต TRUEWALLET\" [pressed]:\n    - img \"ทรูวอลเล็ต\"\n    - text: TRUEWALLET\n  - paragraph: \"รหัสธนาคาร: 999\"\n  - heading \"ข้อมูลบัญชี\" [level=4]\n  - group:\n    - text: ชื่อบัญชี\n    - textbox \"ชื่อบัญชี\":\n      - /placeholder: เช่น สมชาย ใจดี\n  - group:\n    - text: เลขบัญชี\n    - button \"คำอธิบาย\"\n    - textbox \"เลขบัญชี คำอธิบาย\":\n      - /placeholder: \"1234567890\"\n  - heading \"ระบบ\" [level=4]\n  - radiogroup \"ระบบ\":\n    - radio \"Webhook รับรายการจาก webhook ของผู้ให้บริการ\" [checked]\n  - heading \"TrueWallet Webhook\" [level=4]\n  - group:\n    - text: Webhook secret\n    - button \"คำอธิบาย\"\n    - text: ยังไม่ตั้ง\n    - textbox \"Webhook secret คำอธิบาย ยังไม่ตั้ง\":\n      - /placeholder: \"\"\n  - group:\n    - text: Webhook URL\n    - button \"คำอธิบาย\"\n    - paragraph: บันทึกบัญชีก่อนจึงได้ URL\n  - group:\n    - text: วอลเล็ทของแบรนด์ (ไม่นับเป็นยอดฝาก)\n    - button \"คำอธิบาย\"\n    - textbox \"วอลเล็ทของแบรนด์ (ไม่นับเป็นยอดฝาก) คำอธิบาย\":\n      - /placeholder: 08xxxxxxxx\n    - button \"เพิ่ม\" [disabled]\n    - paragraph: 0/10 เบอร์\n  - heading \"ชั้นบัญชี คำอธิบาย\" [level=4]:\n    - text: ชั้นบัญชี\n    - button \"คำอธิบาย\"\n  - combobox \"ชั้นบัญชี\": ชั้น 1\n  - heading \"วงเงิน คำอธิบาย\" [level=4]:\n    - text: วงเงิน\n    - button \"คำอธิบาย\"\n  - group:\n    - text: ขั้นต่ำต่อรายการ\n    - textbox \"ขั้นต่ำต่อรายการ\":\n      - /placeholder: ไม่จำกัด\n  - group:\n    - text: สูงสุดต่อรายการ\n    - textbox \"สูงสุดต่อรายการ\":\n      - /placeholder: ไม่จำกัด\n  - group:\n    - text: ออเดอร์ต่อชั่วโมง (60 นาทีล่าสุด)\n    - textbox \"ออเดอร์ต่อชั่วโมง (60 นาทีล่าสุด)\":\n      - /placeholder: ไม่จำกัด\n  - group:\n    - text: ออเดอร์ต่อวัน\n    - textbox \"ออเดอร์ต่อวัน\":\n      - /placeholder: ไม่จำกัด\n  - group:\n    - text: ยอดฝากต่อวัน\n    - textbox \"ยอดฝากต่อวัน\":\n      - /placeholder: ไม่จำกัด\n  - heading \"สถานะ\" [level=4]\n  - text: เปิดใช้งาน\n  - button \"คำอธิบาย\"\n  - switch \"เปิดใช้งาน\" [checked]\n  - text: แสดงบนหน้าเว็บ\n  - button \"คำอธิบาย\"\n  - switch \"แสดงบนหน้าเว็บ\" [checked]\n  - group:\n    - text: รหัสยืนยัน\n    - textbox \"รหัสยืนยัน\"\n  - button \"ยกเลิก\"\n  - button \"บันทึก\" [disabled]\n  - button \"Close\"",
+          "options": [
+            "ชั้นบัญชี: ชั้น 5 | ชั้น 4 | ชั้น 3 | ชั้น 2 | ชั้น 1 | ยังไม่จัด"
+          ]
+        },
+        {
+          "id": "index-card01",
+          "kind": "region",
+          "label": "ธนาคาร",
+          "images": [
+            "banks-truewallet/ui/index-card01"
+          ],
+          "text": "ธนาคาร\n\nยอดคงเหลือรวม\n\n฿0.00\n\nทุกบัญชี\n\nบัญชีรับเงิน\n\n0 / 0\n\nเปิดใช้งาน / ทั้งหมด\n\nบัญชีถอนเงิน\n\n0 / 0\n\nเปิดใช้งาน / ทั้งหมด\n\nบัญชีทั้งหมด\n\n0"
+        },
+        {
+          "id": "index-card02",
+          "kind": "region",
+          "label": "บัญชี",
+          "images": [
+            "banks-truewallet/ui/index-card02"
+          ],
+          "text": "บัญชี\nเพิ่มบัญชี\nใช้งาน\nคลังจัดเก็บ\nทุกประเภท\nทุกระบบ\n#\t\nธนาคาร\n\t\nเลขบัญชี\n\t\nชื่อบัญชี\n\t\nประเภท\n\t\nระบบ\n\t\nยอดคงเหลือ\n\t\nวันที่สร้าง\n\t\nแสดงผล\n\t\nสถานะ\n\t\n\n\nยังไม่มีบัญชี\n\n0-0 จาก 0\n20"
+        }
+      ]
+    },
+    {
+      "view": "s1",
+      "label": "แท็บ: คลังจัดเก็บ",
+      "items": [
+        {
+          "id": "s1-01",
+          "kind": "select",
+          "label": "บัญชี",
+          "images": [
+            "banks-truewallet/ui/s1-01"
+          ],
+          "text": "ทุกประเภท | รับเงิน | ถอนเงิน | พักเงิน",
+          "options": [
+            "ทุกประเภท",
+            "รับเงิน",
+            "ถอนเงิน",
+            "พักเงิน"
+          ]
+        },
+        {
+          "id": "s1-02",
+          "kind": "select",
+          "label": "บัญชี",
+          "images": [
+            "banks-truewallet/ui/s1-02"
+          ],
+          "text": "ทุกระบบ | สลิป | SMS | GATEWAY | บอท | แมนนวล | API",
+          "options": [
+            "ทุกระบบ",
+            "สลิป",
+            "SMS",
+            "GATEWAY",
+            "บอท",
+            "แมนนวล",
+            "API"
+          ]
+        },
+        {
+          "id": "s1-03",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "banks-truewallet/ui/s1-03"
+          ],
+          "text": "10 | 20 | 50 | 100",
+          "options": [
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "s1-04",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "banks-truewallet/ui/s1-04"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s1-05",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s1-06",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s1-card01",
+          "kind": "region",
+          "label": "ธนาคาร",
+          "images": [
+            "banks-truewallet/ui/s1-card01"
+          ],
+          "text": "ธนาคาร\n\nยอดคงเหลือรวม\n\n฿0.00\n\nทุกบัญชี\n\nบัญชีรับเงิน\n\n0 / 0\n\nเปิดใช้งาน / ทั้งหมด\n\nบัญชีถอนเงิน\n\n0 / 0\n\nเปิดใช้งาน / ทั้งหมด\n\nบัญชีทั้งหมด\n\n0"
+        },
+        {
+          "id": "s1-card02",
+          "kind": "region",
+          "label": "บัญชี",
+          "images": [
+            "banks-truewallet/ui/s1-card02"
+          ],
+          "text": "บัญชี\nใช้งาน\nคลังจัดเก็บ\nทุกประเภท\nทุกระบบ\n#\t\nธนาคาร\n\t\nเลขบัญชี\n\t\nชื่อบัญชี\n\t\nประเภท\n\t\nระบบ\n\t\nยอดคงเหลือ\n\t\nวันที่สร้าง\n\t\nแสดงผล\n\t\nสถานะ\n\t\n\n\nไม่มีบัญชีในคลังจัดเก็บ\n\n0-0 จาก 0\n20"
+        }
+      ]
+    },
+    {
+      "view": "s2",
+      "label": "เมนูย่อย: ธนาคาร",
+      "items": [
+        {
+          "id": "s2-01",
+          "kind": "select",
+          "label": "บัญชี",
+          "images": [
+            "banks-truewallet/ui/s2-01"
+          ],
+          "text": "ทุกประเภท | รับเงิน | ถอนเงิน | พักเงิน",
+          "options": [
+            "ทุกประเภท",
+            "รับเงิน",
+            "ถอนเงิน",
+            "พักเงิน"
+          ]
+        },
+        {
+          "id": "s2-02",
+          "kind": "select",
+          "label": "บัญชี",
+          "images": [
+            "banks-truewallet/ui/s2-02"
+          ],
+          "text": "ทุกระบบ | สลิป | SMS | GATEWAY | บอท | แมนนวล | API",
+          "options": [
+            "ทุกระบบ",
+            "สลิป",
+            "SMS",
+            "GATEWAY",
+            "บอท",
+            "แมนนวล",
+            "API"
+          ]
+        },
+        {
+          "id": "s2-03",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "banks-truewallet/ui/s2-03"
+          ],
+          "text": "10 | 20 | 50 | 100",
+          "options": [
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "s2-04",
+          "kind": "menu",
+          "label": "เมนู ธนาคารกสิกรไทย 0611287194",
+          "images": [
+            "banks-truewallet/ui/s2-04"
+          ],
+          "text": "ดูรายละเอียด | แก้ไข | ปรับยอดคงเหลือ | สเตทเม้นต์ | จัดเก็บ | ปิดใช้งานก่อนจึงจัดเก็บได้",
+          "options": [
+            "ดูรายละเอียด",
+            "แก้ไข",
+            "ปรับยอดคงเหลือ",
+            "สเตทเม้นต์",
+            "จัดเก็บ ปิดใช้งานก่อนจึงจัดเก็บได้"
+          ]
+        },
+        {
+          "id": "s2-05",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "banks-truewallet/ui/s2-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s2-07",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s2-08",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s2-09",
+          "kind": "switch",
+          "label": "แสดงผล ธนาคารกสิกรไทย 0611287194",
+          "images": [
+            "banks-truewallet/ui/s2-09"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s2-10",
+          "kind": "action",
+          "label": "เพิ่มบัญชี",
+          "images": [
+            "banks-truewallet/ui/s2-10-dialog",
+            "banks-truewallet/ui/s2-10-zoom",
+            "banks-truewallet/ui/s2-10-sel1"
+          ],
+          "text": "- dialog \"เพิ่มบัญชี\":\n  - banner:\n    - heading \"เพิ่มบัญชี\" [level=2]\n    - paragraph: บัญชีธนาคารของบริษัทสำหรับรับเงินฝาก จ่ายเงินถอน หรือพักเงิน\n  - heading \"ประเภทบัญชี\" [level=4]\n  - radiogroup \"ประเภทบัญชี\":\n    - radio \"รับเงิน รับเงินฝากจากลูกค้า\" [checked]\n    - radio \"ถอนเงิน จ่ายเงินถอนให้ลูกค้า\"\n    - radio \"พักเงิน พักเงินระหว่างบัญชี ไม่แสดงให้ลูกค้า\"\n  - heading \"ธนาคาร\" [level=4]\n  - button \"ธนาคารไทยพาณิชย์ SCB\":\n    - img \"ธนาคารไทยพาณิชย์\"\n    - text: SCB\n  - button \"ธนาคารกสิกรไทย KBANK\":\n    - img \"ธนาคารกสิกรไทย\"\n    - text: KBANK\n  - button \"ธนาคารกรุงไทย KTB\":\n    - img \"ธนาคารกรุงไทย\"\n    - text: KTB\n  - button \"ธนาคารกรุงศรีอยุธยา BAY\":\n    - img \"ธนาคารกรุงศรีอยุธยา\"\n    - text: BAY\n  - button \"ธนาคารซีไอเอ็มบี CIMBT\":\n    - img \"ธนาคารซีไอเอ็มบี\"\n    - text: CIMBT\n  - button \"ธนาคารทหารไทยธนชาต TTB\":\n    - img \"ธนาคารทหารไทยธนชาต\"\n    - text: TTB\n  - button \"ธนาคารกรุงเทพ BBL\":\n    - img \"ธนาคารกรุงเทพ\"\n    - text: BBL\n  - button \"ธนาคารยูโอบี UOBT\":\n    - img \"ธนาคารยูโอบี\"\n    - text: UOBT\n  - button \"ธนาคารแลนด์ แอนด์ เฮ้าส์ LHFG\":\n    - img \"ธนาคารแลนด์ แอนด์ เฮ้าส์\"\n    - text: LHFG\n  - button \"ธนาคารสแตนดาร์ดชาร์เตอร์ด SCBT\":\n    - img \"ธนาคารสแตนดาร์ดชาร์เตอร์ด\"\n    - text: SCBT\n  - button \"ธนาคารออมสิน GSB\":\n    - img \"ธนาคารออมสิน\"\n    - text: GSB\n  - button \"ธนาคารเกียรตินาคินภัทร KKP\":\n    - img \"ธนาคารเกียรตินาคินภัทร\"\n    - text: KKP\n  - button \"ธนาคารซิตี้แบงก์ CITI\":\n    - img \"ธนาคารซิตี้แบงก์\"\n    - text: CITI\n  - button \"ธนาคารอาคารสงเคราะห์ GHB\":\n    - img \"ธนาคารอาคารสงเคราะห์\"\n    - text: GHB\n  - button \"ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร BAAC\":\n    - img \"ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร\"\n    - text: BAAC\n  - button \"ธนาคารอิสลามแห่งประเทศไทย ISBT\":\n    - img \"ธนาคารอิสลามแห่งประเทศไทย\"\n    - text: ISBT\n  - button \"ธนาคารทิสโก้ TISCO\":\n    - img \"ธนาคารทิสโก้\"\n    - text: TISCO\n  - button \"ธนาคารไทยเครดิตเพื่อรายย่อย CREDIT\":\n    - img \"ธนาคารไทยเครดิตเพื่อรายย่อย\"\n    - text: CREDIT\n  - button \"ทรูวอลเล็ต TRUEWALLET\":\n    - img \"ทรูวอลเล็ต\"\n    - text: TRUEWALLET\n  - paragraph: \"รหัสธนาคาร: —\"\n  - heading \"ข้อมูลบัญชี\" [level=4]\n  - group:\n    - text: ชื่อบัญชี\n    - textbox \"ชื่อบัญชี\":\n      - /placeholder: เช่น สมชาย ใจดี\n  - group:\n    - text: เลขบัญชี\n    - button \"คำอธิบาย\"\n    - textbox \"เลขบัญชี คำอธิบาย\":\n      - /placeholder: \"1234567890\"\n  - heading \"ระบบ\" [level=4]\n  - radiogroup \"ระบบ\":\n    - radio \"สลิป ลูกค้าอัปโหลดสลิป\" [checked]\n  - heading \"ชั้นบัญชี คำอธิบาย\" [level=4]:\n    - text: ชั้นบัญชี\n    - button \"คำอธิบาย\"\n  - combobox \"ชั้นบัญชี\": ชั้น 1\n  - heading \"วงเงิน คำอธิบาย\" [level=4]:\n    - text: วงเงิน\n    - button \"คำอธิบาย\"\n  - group:\n    - text: ขั้นต่ำต่อรายการ\n    - textbox \"ขั้นต่ำต่อรายการ\":\n      - /placeholder: ไม่จำกัด\n  - group:\n    - text: สูงสุดต่อรายการ\n    - textbox \"สูงสุดต่อรายการ\":\n      - /placeholder: ไม่จำกัด\n  - group:\n    - text: ออเดอร์ต่อชั่วโมง (60 นาทีล่าสุด)\n    - textbox \"ออเดอร์ต่อชั่วโมง (60 นาทีล่าสุด)\":\n      - /placeholder: ไม่จำกัด\n  - group:\n    - text: ออเดอร์ต่อวัน\n    - textbox \"ออเดอร์ต่อวัน\":\n      - /placeholder: ไม่จำกัด\n  - group:\n    - text: ยอดฝากต่อวัน\n    - textbox \"ยอดฝากต่อวัน\":\n      - /placeholder: ไม่จำกัด\n  - heading \"สถานะ\" [level=4]\n  - text: เปิดใช้งาน\n  - button \"คำอธิบาย\"\n  - switch \"เปิดใช้งาน\" [checked]\n  - text: แสดงบนหน้าเว็บ\n  - button \"คำอธิบาย\"\n  - switch \"แสดงบนหน้าเว็บ\" [checked]\n  - group:\n    - text: รหัสยืนยัน\n    - textbox \"รหัสยืนยัน\"\n  - button \"ยกเลิก\"\n  - button \"บันทึก\" [disabled]\n  - button \"Close\"",
+          "options": [
+            "ชั้นบัญชี: ชั้น 5 | ชั้น 4 | ชั้น 3 | ชั้น 2 | ชั้น 1 | ยังไม่จัด"
+          ]
+        },
+        {
+          "id": "s2-card01",
+          "kind": "region",
+          "label": "ธนาคาร",
+          "images": [
+            "banks-truewallet/ui/s2-card01"
+          ],
+          "text": "ธนาคาร\n\nยอดคงเหลือรวม\n\n฿100.00\n\nทุกบัญชี\n\nบัญชีรับเงิน\n\n1 / 1\n\nเปิดใช้งาน / ทั้งหมด\n\nบัญชีถอนเงิน\n\n0 / 0\n\nเปิดใช้งาน / ทั้งหมด\n\nบัญชีทั้งหมด\n\n1"
+        },
+        {
+          "id": "s2-card02",
+          "kind": "region",
+          "label": "บัญชี",
+          "images": [
+            "banks-truewallet/ui/s2-card02"
+          ],
+          "text": "บัญชี\nเพิ่มบัญชี\nใช้งาน\nคลังจัดเก็บ\nทุกประเภท\nทุกระบบ\n#\t\nธนาคาร\n\t\nเลขบัญชี\n\t\nชื่อบัญชี\n\t\nประเภท\n\t\nระบบ\n\t\nยอดคงเหลือ\n\t\nวันที่สร้าง\n\t\nแสดงผล\n\t\nสถานะ\n\t\n1\t\nธนาคารกสิกรไทย\nKBANK\n\t\n0611287194\n\tปฏิภาน แผนสมบูรณ์\tรับเงิน\tสลิป\t\n฿100.00\n\t06 ธ.ค. 2569 04:52:17\t\n\tเปิดใช้งาน\t\n1-1 จาก 1\n20"
+        }
+      ]
+    },
+    {
+      "view": "s2-1",
+      "label": "ธนาคาร › แท็บ: คลังจัดเก็บ",
+      "items": [
+        {
+          "id": "s2-1-01",
+          "kind": "select",
+          "label": "บัญชี",
+          "images": [
+            "banks-truewallet/ui/s2-1-01"
+          ],
+          "text": "ทุกประเภท | รับเงิน | ถอนเงิน | พักเงิน",
+          "options": [
+            "ทุกประเภท",
+            "รับเงิน",
+            "ถอนเงิน",
+            "พักเงิน"
+          ]
+        },
+        {
+          "id": "s2-1-02",
+          "kind": "select",
+          "label": "บัญชี",
+          "images": [
+            "banks-truewallet/ui/s2-1-02"
+          ],
+          "text": "ทุกระบบ | สลิป | SMS | GATEWAY | บอท | แมนนวล | API",
+          "options": [
+            "ทุกระบบ",
+            "สลิป",
+            "SMS",
+            "GATEWAY",
+            "บอท",
+            "แมนนวล",
+            "API"
+          ]
+        },
+        {
+          "id": "s2-1-03",
+          "kind": "select",
+          "label": "จำนวนต่อหน้า",
+          "images": [
+            "banks-truewallet/ui/s2-1-03"
+          ],
+          "text": "10 | 20 | 50 | 100",
+          "options": [
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        },
+        {
+          "id": "s2-1-04",
+          "kind": "icon",
+          "label": "รีเฟรช",
+          "images": [
+            "banks-truewallet/ui/s2-1-04"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s2-1-05",
+          "kind": "icon",
+          "label": "หน้าก่อนหน้า",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s2-1-06",
+          "kind": "icon",
+          "label": "หน้าถัดไป",
+          "images": [],
+          "text": "ข้าม: locator.hover: Timeout 3000ms exceeded."
+        },
+        {
+          "id": "s2-1-card01",
+          "kind": "region",
+          "label": "ธนาคาร",
+          "images": [
+            "banks-truewallet/ui/s2-1-card01"
+          ],
+          "text": "ธนาคาร\n\nยอดคงเหลือรวม\n\n฿100.00\n\nทุกบัญชี\n\nบัญชีรับเงิน\n\n1 / 1\n\nเปิดใช้งาน / ทั้งหมด\n\nบัญชีถอนเงิน\n\n0 / 0\n\nเปิดใช้งาน / ทั้งหมด\n\nบัญชีทั้งหมด\n\n1"
+        },
+        {
+          "id": "s2-1-card02",
+          "kind": "region",
+          "label": "บัญชี",
+          "images": [
+            "banks-truewallet/ui/s2-1-card02"
+          ],
+          "text": "บัญชี\nใช้งาน\nคลังจัดเก็บ\nทุกประเภท\nทุกระบบ\n#\t\nธนาคาร\n\t\nเลขบัญชี\n\t\nชื่อบัญชี\n\t\nประเภท\n\t\nระบบ\n\t\nยอดคงเหลือ\n\t\nวันที่สร้าง\n\t\nแสดงผล\n\t\nสถานะ\n\t\n\n\nไม่มีบัญชีในคลังจัดเก็บ\n\n0-0 จาก 0\n20"
+        }
+      ]
+    },
+    {
+      "view": "s3",
+      "label": "เมนูย่อย: เพย์เมนต์",
+      "items": [
+        {
+          "id": "s3-01",
+          "kind": "select",
+          "label": "ประเภท",
+          "images": [
+            "banks-truewallet/ui/s3-01"
+          ],
+          "text": "ทุกประเภท | ธนาคาร | ทรูวอลเล็ท | P2P | เพย์เมนต์เกตเวย์",
+          "options": [
+            "ทุกประเภท",
+            "ธนาคาร",
+            "ทรูวอลเล็ท",
+            "P2P",
+            "เพย์เมนต์เกตเวย์"
+          ]
+        },
+        {
+          "id": "s3-card01",
+          "kind": "region",
+          "label": "เพย์เมนต์",
+          "images": [
+            "banks-truewallet/ui/s3-card01"
+          ],
+          "text": "เพย์เมนต์\nรับ-จ่ายผ่านผู้ให้บริการภายนอก · ตั้งค่าที่ Central หน้านี้ดูอย่างเดียว\nอัปเดตล่าสุด 09 ธ.ค. 2569 22:42:41\nรีเฟรช\nMyP2P (linkdeepcode)\nMYP2P\nP2P\nฝาก เปิด\nถอน เปิด\nยอดคงเหลือ\n฿48.40\nอ่านเมื่อ 09 ธ.ค. 2569 22:42:33\nไม่ได้ตั้งแจ้งเตือน\nตั้งแจ้งเตือนยอด\nวงเงินฝาก\n฿100.00 – ฿50,000.00\nวงเงินถอน\n฿50.00 – ฿50,000.00\nรับสลิปผ่าน API\nใช่\nธนาคารที่รองรับ\nฝาก 17\nถอน 10\n\nมีช่องฝากแล้ว\nดูที่ลำดับการฝาก\n\nOnePayy\nONEPAYY\nเพย์เมนต์เกตเวย์\nฝาก เปิด\nถอน เปิด\nยอดคงเหลือ\n฿441.90\nอ่านเมื่อ 09 ธ.ค. 2569 22:42:34\nไม่ได้ตั้งแจ้งเตือน\nตั้งแจ้งเตือนยอด\nวงเงินฝาก\n฿100.00 – ฿50,000.00\nวงเงินถอน\n฿100.00 – ฿50,00"
+        },
+        {
+          "id": "s3-card02",
+          "kind": "region",
+          "label": "ผู้ให้บริการทั้งหมด",
+          "images": [
+            "banks-truewallet/ui/s3-card02"
+          ],
+          "text": "ผู้ให้บริการทั้งหมด\nแยกตามประเภท · ขอเปิดใช้ได้ เจ้าของระบบอนุมัติและตั้งค่าให้\nทุกประเภท\nP2P\nJinlipay\nJINLIPAY\nรออนุมัติ\n\nขอเมื่อ 09 ธ.ค. 2569 05:05:28\n\nMyP2P (linkdeepcode)\nMYP2P\nใช้งานอยู่\nP2Pay\nP2PAY\nใช้งานอยู่\nเพย์เมนต์เกตเวย์\nOnePayy\nONEPAYY\nใช้งานอยู่"
+        }
+      ]
+    },
+    {
+      "view": "s4",
+      "label": "เมนูย่อย: ลำดับการฝาก",
+      "items": [
+        {
+          "id": "s4-01",
+          "kind": "menu",
+          "label": "เพิ่มเติม",
+          "images": [
+            "banks-truewallet/ui/s4-01"
+          ],
+          "text": "ลบ pool",
+          "options": [
+            "ลบ pool"
+          ]
+        },
+        {
+          "id": "s4-02",
+          "kind": "action",
+          "label": "เพิ่มช่อง gateway",
+          "images": [
+            "banks-truewallet/ui/s4-02-dialog",
+            "banks-truewallet/ui/s4-02-zoom"
+          ],
+          "text": "- dialog \"เพิ่มช่อง gateway\":\n  - banner:\n    - heading \"เพิ่มช่อง gateway\" [level=2]\n    - paragraph: เลือก gateway ที่เปิดฝากไว้ ช่องใหม่จะเข้า pool ชั้น 1 ให้เองและรับฝากได้ทันที\n  - group:\n    - text: Gateway\n    - button \"คำอธิบาย\"\n    - paragraph: ไม่มี gateway ที่เปิดฝากและยังไม่มีช่อง\n  - group:\n    - text: ชื่อช่อง\n    - textbox \"ชื่อช่อง\"\n  - group:\n    - text: รหัสยืนยัน\n    - textbox \"รหัสยืนยัน\"\n  - button \"ยกเลิก\"\n  - button \"เพิ่มช่อง gateway\" [disabled]\n  - button \"Close\"",
+          "options": []
+        },
+        {
+          "id": "s4-03",
+          "kind": "action",
+          "label": "สร้าง pool",
+          "images": [
+            "banks-truewallet/ui/s4-03-dialog",
+            "banks-truewallet/ui/s4-03-zoom",
+            "banks-truewallet/ui/s4-03-sel1"
+          ],
+          "text": "- dialog \"สร้าง pool\":\n  - banner:\n    - heading \"สร้าง pool\" [level=2]\n    - paragraph: ตั้งชื่อ ลำดับความสำคัญ โหมด ระดับ VIP และกลุ่มผู้เล่น ที่ pool นี้รับ\n  - group:\n    - text: ชื่อ pool\n    - textbox \"ชื่อ pool\"\n  - group:\n    - text: โหมดเลือกช่อง\n    - button \"คำอธิบาย\"\n    - combobox \"โหมดเลือกช่อง คำอธิบาย\": ตามลำดับ\n  - group:\n    - text: ระดับ VIP\n    - button \"คำอธิบาย\"\n    - checkbox \"0\"\n    - text: \"0\"\n    - checkbox \"1\"\n    - text: \"1\"\n    - checkbox \"2\"\n    - text: \"2\"\n    - checkbox \"3\"\n    - text: \"3\"\n    - checkbox \"4\"\n    - text: \"4\"\n    - checkbox \"5\"\n    - text: \"5\"\n    - checkbox \"6\"\n    - text: \"6\"\n    - checkbox \"7\"\n    - text: \"7\"\n    - checkbox \"8\"\n    - text: \"8\"\n    - checkbox \"9\"\n    - text: \"9\"\n    - checkbox \"10\"\n    - text: \"10\"\n    - paragraph: ทุกระดับ\n  - group:\n    - text: กลุ่มผู้เล่น\n    - button \"คำอธิบาย\"\n    - checkbox \"ชั้น 5\"\n    - text: ชั้น 5\n    - checkbox \"ชั้น 4\"\n    - text: ชั้น 4\n    - checkbox \"ชั้น 3\"\n    - text: ชั้น 3\n    - checkbox \"ชั้น 2\"\n    - text: ชั้น 2\n    - checkbox \"ชั้น 1\"\n    - text: ชั้น 1\n    - paragraph: ทุกกลุ่ม\n  - text: เปิดใช้งาน pool\n  - button \"คำอธิบาย\"\n  - switch \"เปิดใช้งาน pool\" [checked]\n  - group:\n    - text: รหัสยืนยัน\n    - textbox \"รหัสยืนยัน\"\n  - button \"ยกเลิก\"\n  - button \"บันทึก\" [disabled]\n  - button \"Close\"",
+          "options": [
+            "ตามลำดับ: ตามลำดับ | ถัวเฉลี่ย"
+          ]
+        },
+        {
+          "id": "s4-04",
+          "kind": "action",
+          "label": "แก้ไข pool",
+          "images": [
+            "banks-truewallet/ui/s4-04-dialog",
+            "banks-truewallet/ui/s4-04-zoom",
+            "banks-truewallet/ui/s4-04-sel1"
+          ],
+          "text": "- dialog \"แก้ไข pool\":\n  - banner:\n    - heading \"แก้ไข pool\" [level=2]\n    - paragraph: ตั้งชื่อ ลำดับความสำคัญ โหมด ระดับ VIP และกลุ่มผู้เล่น ที่ pool นี้รับ\n  - group:\n    - text: ชื่อ pool\n    - textbox \"ชื่อ pool\": ชั้น 1\n  - group:\n    - text: โหมดเลือกช่อง\n    - button \"คำอธิบาย\"\n    - combobox \"โหมดเลือกช่อง คำอธิบาย\": ตามลำดับ\n  - group:\n    - text: ระดับ VIP\n    - button \"คำอธิบาย\"\n    - checkbox \"0\"\n    - text: \"0\"\n    - checkbox \"1\"\n    - text: \"1\"\n    - checkbox \"2\"\n    - text: \"2\"\n    - checkbox \"3\"\n    - text: \"3\"\n    - checkbox \"4\"\n    - text: \"4\"\n    - checkbox \"5\"\n    - text: \"5\"\n    - checkbox \"6\"\n    - text: \"6\"\n    - checkbox \"7\"\n    - text: \"7\"\n    - checkbox \"8\"\n    - text: \"8\"\n    - checkbox \"9\"\n    - text: \"9\"\n    - checkbox \"10\"\n    - text: \"10\"\n    - paragraph: ทุกระดับ\n  - group:\n    - text: กลุ่มผู้เล่น\n    - button \"คำอธิบาย\"\n    - checkbox \"ชั้น 5\"\n    - text: ชั้น 5\n    - checkbox \"ชั้น 4\"\n    - text: ชั้น 4\n    - checkbox \"ชั้น 3\"\n    - text: ชั้น 3\n    - checkbox \"ชั้น 2\"\n    - text: ชั้น 2\n    - checkbox \"ชั้น 1\"\n    - text: ชั้น 1\n    - paragraph: ทุกกลุ่ม\n  - text: เปิดใช้งาน pool\n  - button \"คำอธิบาย\"\n  - switch \"เปิดใช้งาน pool\" [checked]\n  - group:\n    - text: รหัสยืนยัน\n    - textbox \"รหัสยืนยัน\"\n  - button \"ยกเลิก\"\n  - button \"บันทึก\" [disabled]\n  - button \"Close\"",
+          "options": [
+            "ตามลำดับ: ตามลำดับ | ถัวเฉลี่ย"
+          ]
+        },
+        {
+          "id": "s4-05",
+          "kind": "action",
+          "label": "เพิ่มบัญชีหรือ gateway ใหม่ต้องทำอะไรต่อ",
+          "images": [],
+          "text": "ไม่มีหน้าต่างเปิดขึ้น"
+        },
+        {
+          "id": "s4-card01",
+          "kind": "region",
+          "label": "ชั้น 1",
+          "images": [
+            "banks-truewallet/ui/s4-card01"
+          ],
+          "text": "ชั้น 1\nแก้ไข pool\nจัดช่องใน pool\nเงื่อนไขชั้น\nลูกค้าใหม่และคนที่เหลือ\nลูกค้าในชั้นนี้\nลูกค้า 3 คน\nระบบลอง\nชั้น 1 (หยุดที่ pool แรกที่มีช่องพร้อม)\nโหมดเลือกช่อง\nตามลำดับ\nระดับ VIP\nทุกระดับ\nสถานะ\nเปิด\nช่องใน pool นี้ (เรียงตามลำดับที่ใช้)\n#\tช่อง\tต่อรายการ\tวันนี้\tเพดาน/วัน\tสถานะ\t\n1\t\nOnePayy\nเพย์เมนต์เกตเวย์\nOnePayy\n\tไม่จำกัด – ไม่จำกัด\t\n฿100.00\n1 รายการ · ชม.นี้ 0\n\t\nไม่จำกัด\n\t\nเปิด\n\tแก้วงเงิน\n2\t\nMyP2P (linkdeepcode)\nP2P\nMyP2P (linkdeepcode)\n\t฿10.00 – ฿50,000.00\t\n฿100.00\n1 รายการ · ชม.นี้ 0\n\t\nไม่จำกัด\n\t\nเปิด\n\tแก้วงเงิน\n3\t\nKBANK 0611287194\nธนาคาร\nKBANK · 0611287194\n\tไม่จำกัด – ไม่จำกัด\t\n฿0.00\n0 ราย"
+        },
+        {
+          "id": "s4-card02",
+          "kind": "region",
+          "label": "บัญชีที่ยังไม่อยู่ใน pool",
+          "images": [
+            "banks-truewallet/ui/s4-card02"
+          ],
+          "text": "บัญชีที่ยังไม่อยู่ใน pool\nบัญชีเหล่านี้ยังไม่ถูกเสนอให้ผู้เล่น จัดเข้า pool ก่อนจึงจะรับฝากได้\nP2Pay\nเปิด\nP2P\n\nP2Pay · P2PAY\n\nแก้วงเงิน\nออเดอร์ 60 นาทีล่าสุด\n0 / ไม่จำกัด\nออเดอร์วันนี้\n0 / ไม่จำกัด\nยอดฝากวันนี้\n฿0.00 / ไม่จำกัด\n\nต่อรายการ: ขั้นต่ำ ไม่จำกัด · สูงสุด ไม่จำกัด"
+        },
+        {
+          "id": "s4-card03",
+          "kind": "region",
+          "label": "คำถามที่พบบ่อย",
+          "images": [
+            "banks-truewallet/ui/s4-card03"
+          ],
+          "text": "คำถามที่พบบ่อย\nPool คืออะไร\nแต่ละชั้นคืออะไร ลูกค้าอยู่ชั้นไหน\nทำไมต้องมีระบบนี้\nชั้นที่ไม่มีช่อง ลูกค้าฝากได้ไหม\nใน pool ระบบเลือกบัญชีไหนก่อน\nเพิ่มบัญชีหรือ gateway ใหม่ต้องทำอะไรต่อ\nไม่ต้องทำอะไร ช่องใหม่เข้าชั้น 1 ให้เองและรับฝากได้ทันที ส่วนบัญชีที่อยู่ใน \"บัญชีที่ยังไม่อยู่ใน pool\" ลูกค้าจะไม่เห็นจนกว่าจะจัดเข้า pool\nลูกค้าที่ปักหมุดคืออะไร"
+        }
+      ]
+    },
+    {
+      "view": "s4-1",
+      "label": "ลำดับการฝาก › แท็บ: แผนผัง",
+      "items": [
+        {
+          "id": "s4-1-01",
+          "kind": "select",
+          "label": "ระดับ VIP",
+          "images": [
+            "banks-truewallet/ui/s4-1-01"
+          ],
+          "text": "VIP 0 · VIP 0 | VIP 1 · VIP 1 | VIP 2 · VIP 2 | VIP 3 · VIP 3 | VIP 4 · VIP 4 | VIP 5 · VIP 5 | VIP 6 · VIP 6 | VIP 7 · VIP 7 | VIP 8 · VIP 8 | VIP 9 · VIP 9 | VIP 10 · VIP 10",
+          "options": [
+            "VIP 0 · VIP 0",
+            "VIP 1 · VIP 1",
+            "VIP 2 · VIP 2",
+            "VIP 3 · VIP 3",
+            "VIP 4 · VIP 4",
+            "VIP 5 · VIP 5",
+            "VIP 6 · VIP 6",
+            "VIP 7 · VIP 7",
+            "VIP 8 · VIP 8",
+            "VIP 9 · VIP 9",
+            "VIP 10 · VIP 10"
+          ]
+        },
+        {
+          "id": "s4-1-02",
+          "kind": "select",
+          "label": "กลุ่มผู้เล่น",
+          "images": [
+            "banks-truewallet/ui/s4-1-02"
+          ],
+          "text": "ชั้น 5 | ชั้น 4 | ชั้น 3 | ชั้น 2 | ชั้น 1 | ยังไม่มีกลุ่ม",
+          "options": [
+            "ชั้น 5",
+            "ชั้น 4",
+            "ชั้น 3",
+            "ชั้น 2",
+            "ชั้น 1",
+            "ยังไม่มีกลุ่ม"
+          ]
+        },
+        {
+          "id": "s4-1-03",
+          "kind": "select",
+          "label": "ธนาคารผู้เล่น",
+          "images": [
+            "banks-truewallet/ui/s4-1-03"
+          ],
+          "text": "SCB | KBANK | KTB | BAY | CIMBT | TTB | BBL | UOBT | LHFG | SCBT | GSB | KKP | CITI | GHB | BAAC | ISBT | TISCO | CREDIT | TRUEWALLET",
+          "options": [
+            "SCB",
+            "KBANK",
+            "KTB",
+            "BAY",
+            "CIMBT",
+            "TTB",
+            "BBL",
+            "UOBT",
+            "LHFG",
+            "SCBT",
+            "GSB",
+            "KKP",
+            "CITI",
+            "GHB",
+            "BAAC",
+            "ISBT",
+            "TISCO",
+            "CREDIT",
+            "TRUEWALLET"
+          ]
+        },
+        {
+          "id": "s4-1-04",
+          "kind": "select",
+          "label": "ปักหมุด pool",
+          "images": [
+            "banks-truewallet/ui/s4-1-04"
+          ],
+          "text": "ไม่ปักหมุด | ชั้น 5 | ชั้น 4 | ชั้น 3 | ชั้น 2 | ชั้น 1",
+          "options": [
+            "ไม่ปักหมุด",
+            "ชั้น 5",
+            "ชั้น 4",
+            "ชั้น 3",
+            "ชั้น 2",
+            "ชั้น 1"
+          ]
+        },
+        {
+          "id": "s4-1-05",
+          "kind": "icon",
+          "label": "Zoom In",
+          "images": [
+            "banks-truewallet/ui/s4-1-05"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s4-1-06",
+          "kind": "icon",
+          "label": "Fit View",
+          "images": [
+            "banks-truewallet/ui/s4-1-06"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s4-1-07",
+          "kind": "switch",
+          "label": "แสดงบนแผนผัง",
+          "images": [
+            "banks-truewallet/ui/s4-1-07"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s4-1-card01",
+          "kind": "region",
+          "label": "เส้นทางเงินฝาก",
+          "images": [
+            "banks-truewallet/ui/s4-1-card01"
+          ],
+          "text": "เส้นทางเงินฝาก\nลากจากจุดสีม่วงด้านขวาของ pool ไปที่ช่องเพื่อเพิ่มช่อง เลือกเส้นแล้วกด Delete เพื่อเอาออก คลิกการ์ดเพื่อดูและแก้ไข\nจัดเรียงอัตโนมัติ\nพอดีจอ\nทั้งหมด\nธนาคาร\nGateway\nมีปัญหา (5)\n1\n2\n3\nVIP 0\nVIP 0\nVIP 1\nVIP 1\nVIP 2\nVIP 2\nVIP 3\nVIP 3\nVIP 4\nVIP 4\nVIP 5\nVIP 5\nVIP 6\nVIP 6\nVIP 7\nVIP 7\nVIP 8\nVIP 8\nVIP 9\nVIP 9\nVIP 10\nVIP 10\nชั้น 5\nอันดับ 1 · 0 คน\nชั้น 4\nอันดับ 2 · 0 คน\nชั้น 3\nอันดับ 3 · 0 คน\nชั้น 2\nอันดับ 4 · 0 คน\nชั้น 1\nค่าเริ่มต้น · 3 คน\nชั้น 5\nเปิด\nลำดับ 10\nตามลำดับ\nทุกระดับ · ชั้น 5\n0 ช่อง\nชั้น 4\nเปิด\nลำดับ 20\nตามลำดับ\nทุกระดับ · ชั้น 5, ชั้น 4\n0 ช่อง\nชั้น 3\nเปิด\nลำดับ 30\nตามลำดับ\nทุกร"
+        },
+        {
+          "id": "s4-1-card02",
+          "kind": "region",
+          "label": "ทดสอบเส้นทาง",
+          "images": [
+            "banks-truewallet/ui/s4-1-card02"
+          ],
+          "text": "ทดสอบเส้นทาง\nเลือกผู้เล่นตัวอย่าง แล้วดูว่าระบบจะให้ฝากเข้าช่องไหน รวมการแก้ที่ยังไม่บันทึก\nแสดงบนแผนผัง\nระดับ VIP\nVIP 0 · VIP 0\nกลุ่มผู้เล่น\nชั้น 1\nยอดฝาก\nธนาคารผู้เล่น\nKBANK\nปักหมุด pool\nไม่ปักหมุด\nฝากเข้า OnePayy\nผ่าน pool ชั้น 1 · ONEPAYY\nลำดับที่ระบบพิจารณา\nชั้น 1\nOnePayy\nเลือกช่องนี้\nMyP2P (linkdeepcode)\nรับได้\nKBANK 0611287194\nรับได้"
+        },
+        {
+          "id": "s4-1-card03",
+          "kind": "region",
+          "label": "ปัญหา (5)",
+          "images": [
+            "banks-truewallet/ui/s4-1-card03"
+          ],
+          "text": "ปัญหา (5)\nชั้น 5 ไม่มีช่องรับฝาก\nชั้น 4 ไม่มีช่องรับฝาก\nชั้น 3 ไม่มีช่องรับฝาก\nชั้น 2 ไม่มีช่องรับฝาก\nP2Pay ไม่อยู่ใน pool ใด ผู้เล่นจะไม่ได้ช่องนี้"
+        }
+      ]
+    },
+    {
+      "view": "s5",
+      "label": "เมนูย่อย: ตั้งค่า",
+      "items": [
+        {
+          "id": "s5-01",
+          "kind": "switch",
+          "label": "เปิดรับฝาก",
+          "images": [
+            "banks-truewallet/ui/s5-01"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s5-02",
+          "kind": "switch",
+          "label": "เปิดรับถอน",
+          "images": [
+            "banks-truewallet/ui/s5-02"
+          ],
+          "text": ""
+        },
+        {
+          "id": "s5-03",
+          "kind": "hover",
+          "label": "คำอธิบาย",
+          "images": [
+            "banks-truewallet/ui/s5-03"
+          ],
+          "text": "ยอดฝากต่ำสุดของระบบคือ 100 ค่านี้ใช้ได้เมื่อสูงกว่า 100 เท่านั้น และตั้งได้ไม่เกิน 1,000,000"
+        },
+        {
+          "id": "s5-card01",
+          "kind": "region",
+          "label": "ฝาก-ถอนของผู้เล่น",
+          "images": [
+            "banks-truewallet/ui/s5-card01"
+          ],
+          "text": "ฝาก-ถอนของผู้เล่น\nใช้กับการทำรายการของผู้เล่นเท่านั้น ไม่กระทบรายการที่แอดมินทำ\nเปิดรับฝาก\nยอดฝากขั้นต่ำ\n\n0 = ไม่กำหนดขั้นต่ำของแบรนด์\n\nเปิดรับถอน\nยอดถอนขั้นต่ำ\n\n0 = ไม่กำหนดขั้นต่ำของแบรนด์"
+        },
+        {
+          "id": "s5-card02",
+          "kind": "region",
+          "label": "เติมอัตโนมัติจากสลิปในแชท",
+          "images": [
+            "banks-truewallet/ui/s5-card02"
+          ],
+          "text": "เติมอัตโนมัติจากสลิปในแชท\nเพดานที่ระบบเติมเองเมื่อไม่มีออเดอร์ฝาก · เกินเพดานส่งให้แอดมินตรวจ\nเพดานเติมอัตโนมัติ\n\nเติมอัตโนมัติไม่เกิน ฿5,000.00\n\nตั้งได้สูงสุด ฿5,000.00 ตามที่เจ้าของระบบกำหนด"
+        },
+        {
+          "id": "s5-card03",
+          "kind": "region",
+          "label": "เติมอัตโนมัติ TrueWallet",
+          "images": [
+            "banks-truewallet/ui/s5-card03"
+          ],
+          "text": "เติมอัตโนมัติ TrueWallet\nเกินเพดานรอแอดมินตรวจ\nเพดานเติมอัตโนมัติ TrueWallet\n\nเติมอัตโนมัติไม่เกิน ฿5,000.00"
+        }
+      ]
+    }
+  ]
+}

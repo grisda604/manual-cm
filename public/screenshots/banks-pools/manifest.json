@@ -1,0 +1,53 @@
+{
+  "slug": "banks-pools",
+  "path": "/banks/pools",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-12-09T15:38:19.793Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "แผนผัง",
+      "kind": "tab"
+    },
+    {
+      "key": "s2",
+      "label": "ทรูวอลเล็ท",
+      "kind": "link",
+      "href": "/banks/truewallet"
+    },
+    {
+      "key": "s2-1",
+      "label": "ทรูวอลเล็ท › คลังจัดเก็บ",
+      "kind": "tab",
+      "href": "/banks/truewallet",
+      "parent": "s2"
+    },
+    {
+      "key": "s3",
+      "label": "ธนาคาร",
+      "kind": "link",
+      "href": "/banks"
+    },
+    {
+      "key": "s3-1",
+      "label": "ธนาคาร › คลังจัดเก็บ",
+      "kind": "tab",
+      "href": "/banks",
+      "parent": "s3"
+    },
+    {
+      "key": "s4",
+      "label": "เพย์เมนต์",
+      "kind": "link",
+      "href": "/banks/gateways"
+    },
+    {
+      "key": "s5",
+      "label": "ตั้งค่า",
+      "kind": "link",
+      "href": "/banks/settings"
+    }
+  ]
+}

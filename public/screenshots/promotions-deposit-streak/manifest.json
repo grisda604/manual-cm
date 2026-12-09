@@ -1,0 +1,40 @@
+{
+  "slug": "promotions-deposit-streak",
+  "path": "/promotions/deposit-streak",
+  "themes": [
+    "dark"
+  ],
+  "capturedAt": "2026-12-09T15:39:55.586Z",
+  "subpages": [
+    {
+      "key": "s1",
+      "label": "รายการโปรโมชั่น",
+      "kind": "link",
+      "href": "/promotions"
+    },
+    {
+      "key": "s2",
+      "label": "สถิติ",
+      "kind": "link",
+      "href": "/promotions/stats"
+    },
+    {
+      "key": "s3",
+      "label": "รายงาน",
+      "kind": "link",
+      "href": "/promotions/report"
+    },
+    {
+      "key": "s4",
+      "label": "ประวัติการรับโปร",
+      "kind": "link",
+      "href": "/promotions/claims"
+    },
+    {
+      "key": "s5",
+      "label": "ตั้งค่า",
+      "kind": "link",
+      "href": "/promotions/settings"
+    }
+  ]
+}

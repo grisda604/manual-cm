@@ -1,6 +1,6 @@
 export const CONFIG = {
   /** Back office to capture from — override with TOUR_BASE_URL */
-  baseURL: process.env.TOUR_BASE_URL ?? "https://callmebro.io",
+  baseURL: process.env.TOUR_BASE_URL ?? "https://cm-staging.dev",
   /** Page opened by `npm run tour:login` (and captured as the "login" page) */
   loginPath: process.env.TOUR_LOGIN_PATH ?? "/auth/login",
   authFile: ".auth/state.json",
